@@ -1,18 +1,44 @@
-import { Component, inject, signal, computed } from '@angular/core';
+import {
+  Component,
+  inject,
+  signal,
+  computed
+} from '@angular/core';
+
 import { FormsModule } from '@angular/forms';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 
 import { AnalysisService } from '../../services/analysis';
 import { AnalysisResponse } from '../../models/analysis_resonpse';
 
+import {
+  EvaluationHistoryService
+} from '../../../dashboard/services/evaluation-history';
+
 @Component({
   selector: 'app-new-evaluation',
-  imports: [FormsModule],
+  imports: [
+    FormsModule,
+    RouterLink
+  ],
   templateUrl: './new-evaluation.html',
   styleUrl: './new-evaluation.scss'
 })
 export class NewEvaluation {
 
-  private readonly analysisService = inject(AnalysisService);
+  // Servicios
+
+  private readonly route = inject(ActivatedRoute);
+
+  private readonly historyService =
+    inject(EvaluationHistoryService);
+
+  private readonly analysisService =
+    inject(AnalysisService);
+
+  // Modo historial
+
+  protected readonly historyMode = signal(false);
 
   // Datos del expediente
 
@@ -70,11 +96,68 @@ export class NewEvaluation {
     );
   });
 
+  // Constructor
+
+  constructor() {
+
+    const id = this.route.snapshot.paramMap.get('id');
+
+    if (id !== null) {
+
+      this.historyMode.set(true);
+      this.currentStep.set(3);
+
+      const evaluationId = Number(id);
+
+      if (
+        !Number.isSafeInteger(evaluationId) ||
+        evaluationId <= 0
+      ) {
+        this.error.set('Identificador de evaluación inválido');
+        return;
+      }
+
+      this.loadSavedEvaluation(evaluationId);
+    }
+  }
+
+  // Recuperar una evaluación almacenada en PostgreSQL
+
+  private loadSavedEvaluation(id: number): void {
+
+    this.loading.set(true);
+    this.error.set('');
+    this.result.set(null);
+    this.currentStep.set(3);
+
+    this.historyService.getEvaluation(id).subscribe({
+
+      next: response => {
+
+        this.result.set(response);
+        this.filter.set('ALL');
+        this.loading.set(false);
+      },
+
+      error: err => {
+
+        this.error.set(
+          err.status === 404
+            ? 'Evaluación no encontrada'
+            : 'No se pudo recuperar la evaluación'
+        );
+
+        this.loading.set(false);
+      }
+
+    });
+  }
+
   // Avanzar a la siguiente etapa
 
   protected nextStep(): void {
 
-    if (this.loading()) {
+    if (this.loading() || this.historyMode()) {
       return;
     }
 
@@ -99,14 +182,17 @@ export class NewEvaluation {
 
   protected previousStep(): void {
 
-    if (this.loading()) {
+    if (this.loading() || this.historyMode()) {
       return;
     }
 
     if (this.currentStep() > 1) {
 
       this.error.set('');
-      this.currentStep.update(step => step - 1);
+
+      this.currentStep.update(
+        step => step - 1
+      );
     }
   }
 
@@ -116,6 +202,10 @@ export class NewEvaluation {
     event: Event,
     type: 'pliego' | 'oferta'
   ): void {
+
+    if (this.loading() || this.historyMode()) {
+      return;
+    }
 
     const input = event.target as HTMLInputElement;
     const file = input.files?.[0];
@@ -157,7 +247,7 @@ export class NewEvaluation {
 
   protected analyze(): void {
 
-    if (this.loading()) {
+    if (this.loading() || this.historyMode()) {
       return;
     }
 
@@ -198,8 +288,6 @@ export class NewEvaluation {
 
         this.result.set(response);
         this.loading.set(false);
-
-        // Avanzar automáticamente a los resultados
 
         this.currentStep.set(3);
       },

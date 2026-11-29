@@ -1,55 +1,119 @@
 <main class="evaluation-page">
 
+  <!-- ENCABEZADO -->
+
   <header class="page-header">
 
-    <h1>Nueva evaluación</h1>
+    <h1>
+      {{ historyMode()
+        ? 'Detalle de evaluación'
+        : 'Nueva evaluación' }}
+    </h1>
 
-    <p>Plataforma de evaluación técnica biomédica</p>
+    <p>
+      {{ historyMode()
+        ? 'Consulta de resultados almacenados'
+        : 'Plataforma de evaluación técnica biomédica' }}
+    </p>
 
   </header>
 
-  <!-- INDICADOR DE ETAPAS -->
+  <!-- CARGA Y ERRORES DEL HISTORIAL -->
 
-  <div class="stepper">
+  @if (historyMode()) {
 
-    @for (step of steps; track step.number) {
+    @if (loading()) {
 
-      <div
-        class="step-item"
-        [class.active]="currentStep() === step.number"
-        [class.completed]="currentStep() > step.number"
-        [attr.aria-current]="currentStep() === step.number ? 'step' : null">
+      <section class="panel">
 
-        <div class="step-circle">
+        <div class="loading-panel" role="status">
 
-          @if (currentStep() > step.number) {
-            ✓
-          } @else {
-            {{ step.number }}
-          }
+          <div class="spinner"></div>
+
+          <h3>Recuperando evaluación</h3>
+
+          <p>Consultando los resultados almacenados.</p>
 
         </div>
 
-        <span>{{ step.label }}</span>
-
-      </div>
-
-      @if (step.number < steps.length) {
-
-        <div
-          class="step-line"
-          [class.completed]="currentStep() > step.number">
-        </div>
-
-      }
+      </section>
 
     }
 
-  </div>
+    @if (error()) {
+
+      <section class="panel">
+
+        <p class="error" role="alert">
+          {{ error() }}
+        </p>
+
+        <div class="wizard-actions">
+
+          <a
+            class="secondary-button"
+            routerLink="/dashboard">
+
+            ← Volver al Dashboard
+
+          </a>
+
+        </div>
+
+      </section>
+
+    }
+
+  }
+
+  <!-- INDICADOR DE ETAPAS -->
+
+  @if (!historyMode()) {
+
+    <div class="stepper">
+
+      @for (step of steps; track step.number) {
+
+        <div
+          class="step-item"
+          [class.active]="currentStep() === step.number"
+          [class.completed]="currentStep() > step.number"
+          [attr.aria-current]="
+            currentStep() === step.number ? 'step' : null
+          ">
+
+          <div class="step-circle">
+
+            @if (currentStep() > step.number) {
+              ✓
+            } @else {
+              {{ step.number }}
+            }
+
+          </div>
+
+          <span>{{ step.label }}</span>
+
+        </div>
+
+        @if (step.number < steps.length) {
+
+          <div
+            class="step-line"
+            [class.completed]="currentStep() > step.number">
+          </div>
+
+        }
+
+      }
+
+    </div>
+
+  }
 
   <!-- PASO 1: DATOS DEL EXPEDIENTE -->
 
-  @if (currentStep() === 1) {
+  @if (!historyMode() && currentStep() === 1) {
 
     <section class="panel">
 
@@ -67,43 +131,55 @@
       <div class="form-grid">
 
         <label>
+
           Código del expediente
+
           <input
             [(ngModel)]="expediente"
             placeholder="SIE-2026-001"
             [disabled]="loading()"
             required
           />
+
         </label>
 
         <label>
+
           Entidad contratante
+
           <input
             [(ngModel)]="entidad"
             placeholder="Nombre de la institución"
             [disabled]="loading()"
             required
           />
+
         </label>
 
         <label>
+
           Familia de equipo
+
           <input
             [(ngModel)]="familia"
             placeholder="Bomba de infusión"
             [disabled]="loading()"
             required
           />
+
         </label>
 
         <label>
+
           Proveedor
+
           <input
             [(ngModel)]="proveedor"
             placeholder="Nombre del proveedor"
             [disabled]="loading()"
             required
           />
+
         </label>
 
       </div>
@@ -117,6 +193,14 @@
       }
 
       <div class="wizard-actions">
+
+        <a
+          class="secondary-button"
+          routerLink="/dashboard">
+
+          Cancelar
+
+        </a>
 
         <button
           type="button"
@@ -135,7 +219,7 @@
 
   <!-- PASO 2: CARGA DOCUMENTAL -->
 
-  @if (currentStep() === 2) {
+  @if (!historyMode() && currentStep() === 2) {
 
     <section class="panel">
 
@@ -176,6 +260,8 @@
 
       </div>
 
+      <!-- CARGA DE ARCHIVOS -->
+
       <div class="upload-grid">
 
         <!-- PLIEGO -->
@@ -194,7 +280,9 @@
 
           </div>
 
-          <strong>Pliego de especificaciones</strong>
+          <strong>
+            Pliego de especificaciones
+          </strong>
 
           <small>
             Documento de requisitos técnicos
@@ -230,11 +318,15 @@
               {{ file.name }}
             </span>
 
-            <small>Documento seleccionado</small>
+            <small>
+              Documento seleccionado
+            </small>
 
           } @else {
 
-            <small>PDF · Máximo 25 MB</small>
+            <small>
+              PDF · Máximo 25 MB
+            </small>
 
           }
 
@@ -256,7 +348,9 @@
 
           </div>
 
-          <strong>Oferta técnica del proveedor</strong>
+          <strong>
+            Oferta técnica del proveedor
+          </strong>
 
           <small>
             Documento con las características
@@ -292,11 +386,15 @@
               {{ file.name }}
             </span>
 
-            <small>Documento seleccionado</small>
+            <small>
+              Documento seleccionado
+            </small>
 
           } @else {
 
-            <small>PDF · Máximo 25 MB</small>
+            <small>
+              PDF · Máximo 25 MB
+            </small>
 
           }
 
@@ -384,7 +482,11 @@
       <section class="panel results-panel">
 
         <span class="step">
-          03 — RESULTADOS
+
+          {{ historyMode()
+            ? 'RESULTADOS ALMACENADOS'
+            : '03 — RESULTADOS' }}
+
         </span>
 
         <h2>Evaluación de cumplimiento</h2>
@@ -394,17 +496,37 @@
           {{ response.proveedor }}
         </p>
 
+        <!-- CONFIRMACIÓN DEL ANÁLISIS -->
+
         <div class="analysis-completed">
 
           <span>✓</span>
 
           <div>
 
-            <strong>Análisis completado</strong>
+            <strong>
+
+              {{ historyMode()
+                ? 'Evaluación recuperada'
+                : 'Análisis completado' }}
+
+            </strong>
 
             <small>
-              El motor de inteligencia artificial ha
-              finalizado el procesamiento documental.
+
+              @if (historyMode()) {
+
+                Los resultados han sido recuperados
+                de la base de datos sin ejecutar
+                nuevamente la inteligencia artificial.
+
+              } @else {
+
+                El motor de inteligencia artificial ha
+                finalizado el procesamiento documental.
+
+              }
+
             </small>
 
           </div>
@@ -417,7 +539,7 @@
 
           <div class="stat">
 
-            <small>Total de evaluaciones</small>
+            <small>Total de requisitos</small>
 
             <strong>
               {{ response.total_results }}
@@ -455,7 +577,7 @@
 
           </div>
 
-          <div class="stat not-found">
+          <div class="stat ambiguous">
 
             <small>Ambiguos</small>
 
@@ -465,7 +587,7 @@
 
           </div>
 
-          <div class="stat not-found">
+          <div class="stat review">
 
             <small>Revisión humana</small>
 
@@ -477,10 +599,14 @@
 
         </div>
 
+        <!-- ADVERTENCIA -->
+
         <p class="disclaimer">
+
           Resultados automáticos sujetos a revisión humana.
           La ausencia de evidencia no implica necesariamente
           un incumplimiento técnico.
+
         </p>
 
         <!-- FILTROS -->
@@ -559,7 +685,7 @@
 
               @for (
                 row of filteredResults();
-                track row.offer_id + '-' + row.req_id
+                track row
               ) {
 
                 <tr>
@@ -664,18 +790,30 @@
 
         </div>
 
-        <!-- NAVEGACIÓN -->
+        <!-- BOTONES DE NAVEGACIÓN -->
 
         <div class="wizard-actions">
 
-          <button
-            type="button"
+          @if (!historyMode()) {
+
+            <button
+              type="button"
+              class="secondary-button"
+              (click)="previousStep()">
+
+              ← Volver a documentos
+
+            </button>
+
+          }
+
+          <a
             class="secondary-button"
-            (click)="previousStep()">
+            routerLink="/dashboard">
 
-            ← Volver a documentos
+            Volver al Dashboard
 
-          </button>
+          </a>
 
         </div>
 

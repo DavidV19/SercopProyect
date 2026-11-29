@@ -1,85 +1,22 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import {
-  LucideAngularModule,
-  ScanText,
-  LayoutDashboard,
-  FolderOpen,
-  CirclePlus,
-  Files,
-  ClipboardCheck,
-  ChartColumn,
-  History,
-  Settings
-} from 'lucide-angular';
+import { Sidebar } from './sidebar';
 
-@Component({
-  selector: 'app-sidebar',
-  imports: [
-    RouterLink,
-    RouterLinkActive,
-    LucideAngularModule
-  ],
-  templateUrl: './sidebar.html',
-  styleUrl: './sidebar.scss'
-})
-export class Sidebar {
+describe('Sidebar', () => {
+  let component: Sidebar;
+  let fixture: ComponentFixture<Sidebar>;
 
-  protected readonly ScanText = ScanText;
-  protected readonly Settings = Settings;
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [Sidebar],
+    }).compileComponents();
 
-  protected readonly generalItems = [
-    {
-      label: 'Inicio',
-      icon: LayoutDashboard,
-      route: '/dashboard',
-      enabled: false
-    },
-    {
-      label: 'Expedientes',
-      icon: FolderOpen,
-      route: '/procurement',
-      enabled: false
-    },
-    {
-      label: 'Nueva evaluación',
-      icon: CirclePlus,
-      route: '/evaluations/new',
-      enabled: true
-    }
-  ];
+    fixture = TestBed.createComponent(Sidebar);
+    component = fixture.componentInstance;
+    await fixture.whenStable();
+  });
 
-  protected readonly analysisItems = [
-    {
-      label: 'Extracción de requisitos',
-      icon: ScanText,
-      route: '/requirements',
-      enabled: false
-    },
-    {
-      label: 'Evidencias técnicas',
-      icon: Files,
-      route: '/evidence',
-      enabled: false
-    },
-    {
-      label: 'Cumplimiento',
-      icon: ClipboardCheck,
-      route: '/compliance',
-      enabled: false
-    },
-    {
-      label: 'Reportes',
-      icon: ChartColumn,
-      route: '/reports',
-      enabled: false
-    },
-    {
-      label: 'Historial',
-      icon: History,
-      route: '/history',
-      enabled: false
-    }
-  ];
-}
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

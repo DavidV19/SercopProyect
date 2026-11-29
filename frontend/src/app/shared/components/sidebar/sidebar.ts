@@ -31,10 +31,10 @@ export class Sidebar {
 
   protected readonly generalItems = [
     {
-      label: 'Inicio',
-      icon: LayoutDashboard,
-      route: '/dashboard',
-      enabled: false
+  label: 'Dashboard',
+  icon: LayoutDashboard,
+  route: '/dashboard',
+  enabled: true
     },
     {
       label: 'Expedientes',
@@ -47,7 +47,13 @@ export class Sidebar {
       icon: CirclePlus,
       route: '/evaluations/new',
       enabled: true
-    }
+    },
+    {
+  label: 'Historial',
+  icon: History,
+  route: '/history',
+  enabled: true
+},
   ];
 
   protected readonly analysisItems = [

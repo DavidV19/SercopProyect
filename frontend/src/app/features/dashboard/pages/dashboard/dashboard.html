@@ -1,0 +1,267 @@
+<div class="dashboard">
+
+  <header class="dashboard-header">
+
+    <div>
+      <h1>Dashboard</h1>
+      <p>Panel de control de TenderVision AI</p>
+    </div>
+
+    <a
+      class="primary-button"
+      routerLink="/evaluations/new">
+
+      + Nueva evaluación
+
+    </a>
+
+  </header>
+
+  @if (loading()) {
+
+    <div class="panel">
+      Cargando estadísticas...
+    </div>
+
+  } @else if (error()) {
+
+    <div class="panel error">
+
+      <p>{{ error() }}</p>
+
+      <button
+        class="primary-button"
+        (click)="loadDashboard()">
+
+        Reintentar
+
+      </button>
+
+    </div>
+
+  } @else if (stats(); as data) {
+
+    <!-- ESTADÍSTICAS -->
+
+    <div class="stats-grid">
+
+      <div class="stat-card">
+        <small>Evaluaciones realizadas</small>
+        <strong>{{ data.total_evaluations }}</strong>
+        <span>Procesos registrados</span>
+      </div>
+
+      <div class="stat-card">
+        <small>Requisitos evaluados</small>
+        <strong>{{ data.total_results }}</strong>
+        <span>Especificaciones analizadas</span>
+      </div>
+
+      <div class="stat-card compliant">
+        <small>Cumple</small>
+        <strong>{{ data.compliant }}</strong>
+        <span>Cumplimiento detectado</span>
+      </div>
+
+      <div class="stat-card non-compliant">
+        <small>No cumple</small>
+        <strong>{{ data.non_compliant }}</strong>
+        <span>Incumplimientos detectados</span>
+      </div>
+
+      <div class="stat-card not-found">
+        <small>No encontrado</small>
+        <strong>{{ data.not_found }}</strong>
+        <span>Sin evidencia recuperada</span>
+      </div>
+
+      <div class="stat-card ambiguous">
+        <small>Ambiguos</small>
+        <strong>{{ data.ambiguous }}</strong>
+        <span>Resultados ambiguos</span>
+      </div>
+
+      <div class="stat-card review">
+        <small>Revisión humana</small>
+        <strong>{{ data.human_review }}</strong>
+        <span>Revisión requerida</span>
+      </div>
+
+    </div>
+
+    <!-- GRÁFICO -->
+
+    <section class="panel">
+
+      <h2>Distribución de cumplimiento</h2>
+
+      <p class="description">
+        Resultados acumulados de las evaluaciones técnicas.
+      </p>
+
+      <div class="chart-layout">
+
+        <div
+          class="donut-chart"
+          [style.background]="chartBackground()">
+
+          <div class="donut-center">
+            <strong>{{ data.total_results }}</strong>
+            <small>Requisitos</small>
+          </div>
+
+        </div>
+
+        <div class="chart-legend">
+
+          @for (item of distribution(); track item.label) {
+
+            <div class="legend-row">
+
+              <span
+                class="legend-color"
+                [style.background]="item.color">
+              </span>
+
+              <span>{{ item.label }}</span>
+
+              <strong>{{ item.value }}</strong>
+
+            </div>
+
+          }
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- HISTORIAL -->
+
+    <section class="panel">
+
+      <div class="section-header">
+
+        <div>
+
+          <h2>Historial de evaluaciones</h2>
+
+          <p class="description">
+            Consulta los procesos analizados anteriormente.
+          </p>
+
+        </div>
+
+        <button
+          class="secondary-button"
+          (click)="loadDashboard()">
+
+          Actualizar
+
+        </button>
+
+      </div>
+
+      <div class="search-bar">
+
+        <input
+          type="search"
+          aria-label="Buscar evaluaciones"
+          placeholder="Buscar expediente, proveedor o entidad..."
+          [ngModel]="search()"
+          (ngModelChange)="search.set($event)"
+        />
+
+        <span>
+          {{ filteredHistory().length }} evaluaciones
+        </span>
+
+      </div>
+
+      <div class="table-container">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>Expediente</th>
+              <th>Entidad</th>
+              <th>Proveedor</th>
+              <th>Familia</th>
+              <th>Fecha</th>
+              <th>Requisitos</th>
+              <th>Estado</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            @for (
+              evaluation of filteredHistory();
+              track evaluation.id
+            ) {
+
+              <tr>
+
+                <td>
+                  <strong>{{ evaluation.expediente }}</strong>
+                </td>
+
+                <td>{{ evaluation.entidad }}</td>
+
+                <td>{{ evaluation.proveedor }}</td>
+
+                <td>{{ evaluation.familia }}</td>
+
+                <td>
+                  {{ evaluation.created_at | date:'dd/MM/yyyy HH:mm' }}
+                </td>
+
+                <td>{{ evaluation.total_results }}</td>
+
+                <td>
+                  <span class="completed-status">
+                    Analizado
+                  </span>
+                </td>
+
+                <td>
+
+                  <a
+                    class="detail-link"
+                    [routerLink]="[
+                      '/evaluations',
+                      evaluation.id
+                    ]">
+
+                    Ver resultados
+
+                  </a>
+
+                </td>
+
+              </tr>
+
+            } @empty {
+
+              <tr>
+                <td colspan="8" class="empty-state">
+                  No se encontraron evaluaciones.
+                </td>
+              </tr>
+
+            }
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  }
+
+</div>

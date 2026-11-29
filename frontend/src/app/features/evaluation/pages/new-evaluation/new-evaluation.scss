@@ -2,6 +2,11 @@
    1. ESTRUCTURA GENERAL
 ========================================= */
 
+:host {
+  display: block;
+  min-width: 0;
+}
+
 .evaluation-page {
   max-width: 1500px;
   margin: auto;
@@ -12,41 +17,43 @@
   margin-bottom: 28px;
 
   h1 {
-    color: var(--navy);
-    margin-bottom: 8px;
+    color: var(--navy, #123a63);
     font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px;
   }
 
   p {
-    color: var(--muted);
+    color: var(--muted, #6b7d90);
     font-size: 14px;
+    margin: 0;
   }
 }
 
 .panel {
-  background: var(--white);
-  border: 1px solid var(--border);
+  background: var(--white, #ffffff);
+  border: 1px solid var(--border, #dce6ef);
   border-radius: 14px;
   padding: 28px;
   min-width: 0;
   box-shadow: 0 8px 30px rgba(23, 58, 92, 0.07);
 
   h2 {
-    color: var(--navy);
+    color: var(--navy, #123a63);
     font-size: 22px;
     margin: 16px 0 8px;
   }
 }
 
 .step {
-  color: var(--blue);
+  color: var(--blue, #168bd2);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 1px;
 }
 
 .step-description {
-  color: var(--muted);
+  color: var(--muted, #6b7d90);
   font-size: 14px;
   line-height: 1.6;
   margin-bottom: 24px;
@@ -60,7 +67,7 @@
 .stepper {
   display: flex;
   align-items: flex-start;
-  background: var(--white);
+  background: white;
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 24px;
@@ -99,10 +106,7 @@
   font-size: 15px;
   font-weight: 600;
 
-  transition:
-    background 0.2s,
-    color 0.2s,
-    border-color 0.2s;
+  transition: all 0.2s ease;
 }
 
 .step-item.active {
@@ -135,7 +139,6 @@
   height: 2px;
   background: var(--border);
   margin-top: 20px;
-  transition: background 0.2s;
 }
 
 .step-line.completed {
@@ -151,7 +154,7 @@
 .upload-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 24px;
   margin: 24px 0;
 }
 
@@ -163,6 +166,7 @@ label {
   color: var(--text);
   font-size: 14px;
   font-weight: 600;
+
   min-width: 0;
 }
 
@@ -170,14 +174,17 @@ input,
 select {
   box-sizing: border-box;
   min-width: 0;
-  padding: 12px;
+
+  padding: 13px 14px;
 
   border: 1px solid var(--border);
   border-radius: 8px;
 
   background: white;
   color: var(--text);
-  font: inherit;
+
+  font-family: inherit;
+  font-size: 14px;
 
   transition: border-color 0.2s;
 
@@ -246,9 +253,11 @@ hr {
 ========================================= */
 
 .upload-zone {
-  padding: 30px 20px;
+  padding: 32px 20px;
+
   border: 2px dashed var(--border);
   border-radius: 12px;
+
   background: var(--bg);
 
   display: flex;
@@ -285,6 +294,7 @@ hr {
 
   width: 48px;
   height: 48px;
+
   border-radius: 10px;
 
   display: grid;
@@ -293,8 +303,6 @@ hr {
   font-size: 28px;
   font-weight: 600;
 }
-
-/* Documento seleccionado correctamente */
 
 .upload-zone.file-ready {
   background: #f3fbf7;
@@ -309,9 +317,11 @@ hr {
 .selected-file {
   display: block;
   max-width: 100%;
+
   color: var(--green);
   font-size: 13px;
   font-weight: 600;
+
   overflow-wrap: anywhere;
 }
 
@@ -323,11 +333,15 @@ hr {
 .select-button,
 .analyze-button,
 .secondary-button {
-  font: inherit;
+  box-sizing: border-box;
+
+  font-family: inherit;
   font-size: 14px;
   font-weight: 600;
+
   border-radius: 8px;
   padding: 12px 20px;
+
   cursor: pointer;
 
   transition:
@@ -347,9 +361,7 @@ hr {
 }
 
 .analyze-button {
-  width: 100%;
   background: var(--navy);
-  margin-top: 12px;
   padding: 14px 24px;
 
   &:hover:not(:disabled) {
@@ -368,12 +380,21 @@ hr {
   }
 }
 
+a.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+}
+
 button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
 
-button:focus-visible {
+button:focus-visible,
+a:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
@@ -387,6 +408,7 @@ button:focus-visible {
 
   margin-top: 28px;
   padding-top: 22px;
+
   border-top: 1px solid var(--border);
 
   .analyze-button {
@@ -406,6 +428,7 @@ button:focus-visible {
 
   background: #fff1f1;
   color: var(--red);
+
   border: 1px solid #f4c9c9;
   border-radius: 8px;
 
@@ -415,7 +438,7 @@ button:focus-visible {
 
 
 /* =========================================
-   8. PROCESAMIENTO DE LA IA
+   8. PROCESAMIENTO Y CARGA
 ========================================= */
 
 .loading-panel {
@@ -424,6 +447,7 @@ button:focus-visible {
 
   text-align: center;
   color: var(--muted);
+
   background: var(--bg);
 
   border: 1px solid var(--border);
@@ -455,6 +479,7 @@ button:focus-visible {
   border-radius: 50%;
 
   margin: auto;
+
   animation: spin 1s linear infinite;
 }
 
@@ -484,9 +509,10 @@ button:focus-visible {
   > span {
     width: 38px;
     height: 38px;
-    flex-shrink: 0;
 
+    flex-shrink: 0;
     border-radius: 50%;
+
     background: var(--green);
     color: white;
 
@@ -535,22 +561,28 @@ button:focus-visible {
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+
   gap: 16px;
   margin: 24px 0;
 }
 
 .stat {
   min-width: 0;
-  padding: 20px;
+  padding: 22px;
 
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: var(--white);
+
+  background: white;
+
+  box-shadow: 0 3px 12px rgba(23, 58, 92, 0.04);
 
   small {
     display: block;
+
     color: var(--muted);
     font-size: 13px;
+
     margin-bottom: 12px;
   }
 
@@ -561,40 +593,56 @@ button:focus-visible {
   }
 }
 
-.compliant {
-  border-left: 3px solid var(--green);
+.stat.compliant {
+  border-left: 4px solid var(--green);
 
   strong {
     color: var(--green);
   }
 }
 
-.non-compliant {
-  border-left: 3px solid var(--red);
+.stat.non-compliant {
+  border-left: 4px solid var(--red);
 
   strong {
     color: var(--red);
   }
 }
 
-.not-found {
-  border-left: 3px solid var(--amber);
+.stat.not-found {
+  border-left: 4px solid var(--amber);
 
   strong {
     color: var(--amber);
   }
 }
 
+.stat.ambiguous {
+  border-left: 4px solid #6941c6;
+
+  strong {
+    color: #6941c6;
+  }
+}
+
+.stat.review {
+  border-left: 4px solid #175fa8;
+
+  strong {
+    color: #175fa8;
+  }
+}
+
 .disclaimer {
   padding: 14px 16px;
+  margin: 20px 0;
+
   border-left: 3px solid var(--amber);
   background: #fffaf0;
 
   color: var(--muted);
   font-size: 13px;
   line-height: 1.6;
-
-  margin: 20px 0;
 }
 
 
@@ -635,9 +683,9 @@ button:focus-visible {
 
 table {
   width: 100%;
-  min-width: 800px;
-  border-collapse: collapse;
+  min-width: 850px;
 
+  border-collapse: collapse;
   font-size: 13px;
 }
 
@@ -647,12 +695,13 @@ th {
 
   text-align: left;
   font-weight: 600;
-  padding: 14px;
+
+  padding: 16px;
   white-space: nowrap;
 }
 
 td {
-  padding: 14px;
+  padding: 16px;
   border-bottom: 1px solid var(--border);
 
   vertical-align: top;
@@ -668,6 +717,10 @@ td {
     color: var(--text);
     font-weight: 500;
   }
+}
+
+th:nth-child(2) {
+  min-width: 240px;
 }
 
 tbody tr {
@@ -694,6 +747,7 @@ tbody tr {
   border-radius: 6px;
   font-size: 12px;
   font-weight: 600;
+
   white-space: nowrap;
 }
 
@@ -746,14 +800,17 @@ details[open] {
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 8px;
+
   padding: 12px;
 }
 
 details p {
   margin: 10px 0;
+
   color: var(--text);
   font-size: 12px;
   line-height: 1.6;
+
   overflow-wrap: anywhere;
 }
 
@@ -763,6 +820,7 @@ details p {
 ========================================= */
 
 @media (max-width: 1100px) {
+
   .stats-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -819,8 +877,14 @@ details p {
 
   .wizard-actions {
     flex-direction: column;
+    align-items: stretch;
 
-    button {
+    button,
+    a.secondary-button {
+      width: 100%;
+    }
+
+    .analyze-button {
       width: 100%;
     }
   }
