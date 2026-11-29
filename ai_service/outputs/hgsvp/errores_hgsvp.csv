@@ -1,0 +1,13 @@
+pair_id,offer_id,req_id,gold,pred,rule,normalization,evidence_text
+V0043,HGSVP-FIRTS,V1-11,COMPLIANT,AMBIGUOUS,fila_sin_valor,valor ofertado no verificable,"[fila 11] ofertado: Precisión, Estandar, Macro, Bipolar Blanda | Pág. 8 - Ficha Técnica"
+V0112,HGSVP-MEDICORSA,V1-28,AMBIGUOUS,COMPLIANT,fila_declarada,caracteristica declarada en la fila de la ficha,[fila 28] ofertado: Dos (2) pinzas bipolares rectas con punta micro de 11.5 cm o mas a 0.5mm. | X | PAG 6 PINZAS BIPOLARES
+V0127,HGSVP-FIRTS,V1-32,COMPLIANT,NON_COMPLIANT,fila_numerica,"120 v = 120 v ; requerido cubre [110, 127] v ; NO cumple",[fila 32] ofertado: 120 V -50-60 Hz | Pág. 2 - Ficha Técnica
+V0163,HGSVP-FIRTS,V2-07,COMPLIANT,AMBIGUOUS,fila_sin_valor,valor ofertado no verificable,[fila 7] ofertado: 4.350 °K | Pág. 6 - Catálogo
+V0164,HGSVP-MEDICORSA,V2-07,COMPLIANT,AMBIGUOUS,fila_sin_valor,valor ofertado no verificable,[fila 7] ofertado: Temperatura de color: 4.350 °K | X | PAG 6 CATÁLOGO C5
+V0171,HGSVP-FIRTS,V2-09,COMPLIANT,NON_COMPLIANT,fila_numerica,140 - 270mm = 14-27 cm ; requerido >= 18 cm ; NO cumple,[fila 9] ofertado: 140 - 270mm | Pág. 6 - Catálogo
+V0307,HGSVP-FIRTS,V3-25,COMPLIANT,NON_COMPLIANT,fila_cantidad,cantidad ofertada 12 ; requerido gt 12,[fila 25] ofertado: Requerido mayor a 12 Amperios hora | Pág. 6 - Catálogo
+V0308,HGSVP-MEDICORSA,V3-25,AMBIGUOUS,NON_COMPLIANT,fila_cantidad,cantidad ofertada 12 ; requerido gt 12,[fila 25] ofertado: Batería de 12 V que proporciona al menos 12 Amperios hora | X | PAG A-2 (84) MANUAL
+V0317,HGSVP-ALEM,V3-28,COMPLIANT,AMBIGUOUS,fila_sin_cantidad,cantidad no verificable,[fila 28] ofertado: SI | Catálogo accesorio
+V0381,HGSVP-ALEM,V4-03,AMBIGUOUS,COMPLIANT,fila_declarada,caracteristica declarada en la fila de la ficha,[fila 3] ofertado: Electrohidráulico | SI | Carta certificación de fábrica Manual Pág 6
+V0470,HGSVP-DT-MEDICAL,V4-25,COMPLIANT,NOT_FOUND,no_encontrado,no se localizo evidencia de la caracteristica,
+V0485,HGSVP-ALEM,V4-29,NOT_FOUND,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,un (1) placa para pie derecho/izquierdo | si | catalogo accesorio

@@ -1,0 +1,8 @@
+{
+  "_descripcion": "Anclas gold por item para verificar que la evidencia recuperada pertenece al producto correcto (se buscan en el fragmento o en su bloque de tabla, texto normalizado).",
+  "1-Bolsa nutricion enteral": ["nutricion enteral", "amika", "bolsa eva"],
+  "2-Equipo infusion 250-350 cm": ["250 cm a 350 cm", "vl st 02"],
+  "3-Equipo infusion fotosensible": ["fotosensible"],
+  "4-Equipo microgotero": ["microgotero", "vl pa 92"],
+  "5-Equipo transfusion sanguinea": ["transfusion", "tr22"]
+}

@@ -1,0 +1,553 @@
+pair_id,expediente,req_id,item,offer_id
+V0001,SIE-HGSVP-2026-06,V1-01,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0002,SIE-HGSVP-2026-06,V1-01,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0003,SIE-HGSVP-2026-06,V1-01,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0004,SIE-HGSVP-2026-06,V1-01,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0005,SIE-HGSVP-2026-06,V1-02,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0006,SIE-HGSVP-2026-06,V1-02,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0007,SIE-HGSVP-2026-06,V1-02,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0008,SIE-HGSVP-2026-06,V1-02,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0009,SIE-HGSVP-2026-06,V1-03,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0010,SIE-HGSVP-2026-06,V1-03,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0011,SIE-HGSVP-2026-06,V1-03,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0012,SIE-HGSVP-2026-06,V1-03,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0013,SIE-HGSVP-2026-06,V1-04,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0014,SIE-HGSVP-2026-06,V1-04,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0015,SIE-HGSVP-2026-06,V1-04,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0016,SIE-HGSVP-2026-06,V1-04,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0017,SIE-HGSVP-2026-06,V1-05,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0018,SIE-HGSVP-2026-06,V1-05,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0019,SIE-HGSVP-2026-06,V1-05,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0020,SIE-HGSVP-2026-06,V1-05,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0021,SIE-HGSVP-2026-06,V1-06,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0022,SIE-HGSVP-2026-06,V1-06,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0023,SIE-HGSVP-2026-06,V1-06,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0024,SIE-HGSVP-2026-06,V1-06,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0025,SIE-HGSVP-2026-06,V1-07,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0026,SIE-HGSVP-2026-06,V1-07,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0027,SIE-HGSVP-2026-06,V1-07,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0028,SIE-HGSVP-2026-06,V1-07,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0029,SIE-HGSVP-2026-06,V1-08,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0030,SIE-HGSVP-2026-06,V1-08,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0031,SIE-HGSVP-2026-06,V1-08,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0032,SIE-HGSVP-2026-06,V1-08,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0033,SIE-HGSVP-2026-06,V1-09,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0034,SIE-HGSVP-2026-06,V1-09,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0035,SIE-HGSVP-2026-06,V1-09,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0036,SIE-HGSVP-2026-06,V1-09,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0037,SIE-HGSVP-2026-06,V1-10,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0038,SIE-HGSVP-2026-06,V1-10,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0039,SIE-HGSVP-2026-06,V1-10,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0040,SIE-HGSVP-2026-06,V1-10,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0041,SIE-HGSVP-2026-06,V1-11,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0042,SIE-HGSVP-2026-06,V1-11,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0043,SIE-HGSVP-2026-06,V1-11,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0044,SIE-HGSVP-2026-06,V1-11,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0045,SIE-HGSVP-2026-06,V1-12,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0046,SIE-HGSVP-2026-06,V1-12,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0047,SIE-HGSVP-2026-06,V1-12,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0048,SIE-HGSVP-2026-06,V1-12,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0049,SIE-HGSVP-2026-06,V1-13,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0050,SIE-HGSVP-2026-06,V1-13,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0051,SIE-HGSVP-2026-06,V1-13,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0052,SIE-HGSVP-2026-06,V1-13,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0053,SIE-HGSVP-2026-06,V1-14,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0054,SIE-HGSVP-2026-06,V1-14,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0055,SIE-HGSVP-2026-06,V1-14,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0056,SIE-HGSVP-2026-06,V1-14,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0057,SIE-HGSVP-2026-06,V1-15,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0058,SIE-HGSVP-2026-06,V1-15,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0059,SIE-HGSVP-2026-06,V1-15,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0060,SIE-HGSVP-2026-06,V1-15,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0061,SIE-HGSVP-2026-06,V1-16,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0062,SIE-HGSVP-2026-06,V1-16,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0063,SIE-HGSVP-2026-06,V1-16,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0064,SIE-HGSVP-2026-06,V1-16,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0065,SIE-HGSVP-2026-06,V1-17,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0066,SIE-HGSVP-2026-06,V1-17,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0067,SIE-HGSVP-2026-06,V1-17,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0068,SIE-HGSVP-2026-06,V1-17,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0069,SIE-HGSVP-2026-06,V1-18,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0070,SIE-HGSVP-2026-06,V1-18,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0071,SIE-HGSVP-2026-06,V1-18,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0072,SIE-HGSVP-2026-06,V1-18,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0073,SIE-HGSVP-2026-06,V1-19,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0074,SIE-HGSVP-2026-06,V1-19,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0075,SIE-HGSVP-2026-06,V1-19,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0076,SIE-HGSVP-2026-06,V1-19,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0077,SIE-HGSVP-2026-06,V1-20,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0078,SIE-HGSVP-2026-06,V1-20,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0079,SIE-HGSVP-2026-06,V1-20,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0080,SIE-HGSVP-2026-06,V1-20,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0081,SIE-HGSVP-2026-06,V1-21,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0082,SIE-HGSVP-2026-06,V1-21,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0083,SIE-HGSVP-2026-06,V1-21,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0084,SIE-HGSVP-2026-06,V1-21,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0085,SIE-HGSVP-2026-06,V1-22,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0086,SIE-HGSVP-2026-06,V1-22,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0087,SIE-HGSVP-2026-06,V1-22,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0088,SIE-HGSVP-2026-06,V1-22,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0089,SIE-HGSVP-2026-06,V1-23,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0090,SIE-HGSVP-2026-06,V1-23,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0091,SIE-HGSVP-2026-06,V1-23,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0092,SIE-HGSVP-2026-06,V1-23,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0093,SIE-HGSVP-2026-06,V1-24,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0094,SIE-HGSVP-2026-06,V1-24,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0095,SIE-HGSVP-2026-06,V1-24,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0096,SIE-HGSVP-2026-06,V1-24,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0097,SIE-HGSVP-2026-06,V1-25,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0098,SIE-HGSVP-2026-06,V1-25,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0099,SIE-HGSVP-2026-06,V1-25,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0100,SIE-HGSVP-2026-06,V1-25,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0101,SIE-HGSVP-2026-06,V1-26,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0102,SIE-HGSVP-2026-06,V1-26,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0103,SIE-HGSVP-2026-06,V1-26,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0104,SIE-HGSVP-2026-06,V1-26,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0105,SIE-HGSVP-2026-06,V1-27,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0106,SIE-HGSVP-2026-06,V1-27,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0107,SIE-HGSVP-2026-06,V1-27,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0108,SIE-HGSVP-2026-06,V1-27,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0109,SIE-HGSVP-2026-06,V1-28,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0110,SIE-HGSVP-2026-06,V1-28,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0111,SIE-HGSVP-2026-06,V1-28,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0112,SIE-HGSVP-2026-06,V1-28,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0113,SIE-HGSVP-2026-06,V1-29,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0114,SIE-HGSVP-2026-06,V1-29,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0115,SIE-HGSVP-2026-06,V1-29,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0116,SIE-HGSVP-2026-06,V1-29,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0117,SIE-HGSVP-2026-06,V1-30,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0118,SIE-HGSVP-2026-06,V1-30,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0119,SIE-HGSVP-2026-06,V1-30,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0120,SIE-HGSVP-2026-06,V1-30,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0121,SIE-HGSVP-2026-06,V1-31,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0122,SIE-HGSVP-2026-06,V1-31,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0123,SIE-HGSVP-2026-06,V1-31,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0124,SIE-HGSVP-2026-06,V1-31,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0125,SIE-HGSVP-2026-06,V1-32,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0126,SIE-HGSVP-2026-06,V1-32,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0127,SIE-HGSVP-2026-06,V1-32,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0128,SIE-HGSVP-2026-06,V1-32,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0129,SIE-HGSVP-2026-06,V1-33,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0130,SIE-HGSVP-2026-06,V1-33,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0131,SIE-HGSVP-2026-06,V1-33,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0132,SIE-HGSVP-2026-06,V1-33,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0133,SIE-HGSVP-2026-06,V1-34,1-Electrobisturi monopolar-bipolar,HGSVP-ALEM
+V0134,SIE-HGSVP-2026-06,V1-34,1-Electrobisturi monopolar-bipolar,HGSVP-DT-MEDICAL
+V0135,SIE-HGSVP-2026-06,V1-34,1-Electrobisturi monopolar-bipolar,HGSVP-FIRTS
+V0136,SIE-HGSVP-2026-06,V1-34,1-Electrobisturi monopolar-bipolar,HGSVP-MEDICORSA
+V0137,SIE-HGSVP-2026-06,V2-01,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0138,SIE-HGSVP-2026-06,V2-01,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0139,SIE-HGSVP-2026-06,V2-01,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0140,SIE-HGSVP-2026-06,V2-01,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0141,SIE-HGSVP-2026-06,V2-02,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0142,SIE-HGSVP-2026-06,V2-02,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0143,SIE-HGSVP-2026-06,V2-02,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0144,SIE-HGSVP-2026-06,V2-02,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0145,SIE-HGSVP-2026-06,V2-03,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0146,SIE-HGSVP-2026-06,V2-03,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0147,SIE-HGSVP-2026-06,V2-03,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0148,SIE-HGSVP-2026-06,V2-03,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0149,SIE-HGSVP-2026-06,V2-04,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0150,SIE-HGSVP-2026-06,V2-04,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0151,SIE-HGSVP-2026-06,V2-04,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0152,SIE-HGSVP-2026-06,V2-04,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0153,SIE-HGSVP-2026-06,V2-05,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0154,SIE-HGSVP-2026-06,V2-05,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0155,SIE-HGSVP-2026-06,V2-05,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0156,SIE-HGSVP-2026-06,V2-05,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0157,SIE-HGSVP-2026-06,V2-06,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0158,SIE-HGSVP-2026-06,V2-06,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0159,SIE-HGSVP-2026-06,V2-06,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0160,SIE-HGSVP-2026-06,V2-06,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0161,SIE-HGSVP-2026-06,V2-07,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0162,SIE-HGSVP-2026-06,V2-07,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0163,SIE-HGSVP-2026-06,V2-07,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0164,SIE-HGSVP-2026-06,V2-07,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0165,SIE-HGSVP-2026-06,V2-08,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0166,SIE-HGSVP-2026-06,V2-08,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0167,SIE-HGSVP-2026-06,V2-08,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0168,SIE-HGSVP-2026-06,V2-08,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0169,SIE-HGSVP-2026-06,V2-09,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0170,SIE-HGSVP-2026-06,V2-09,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0171,SIE-HGSVP-2026-06,V2-09,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0172,SIE-HGSVP-2026-06,V2-09,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0173,SIE-HGSVP-2026-06,V2-10,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0174,SIE-HGSVP-2026-06,V2-10,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0175,SIE-HGSVP-2026-06,V2-10,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0176,SIE-HGSVP-2026-06,V2-10,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0177,SIE-HGSVP-2026-06,V2-11,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0178,SIE-HGSVP-2026-06,V2-11,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0179,SIE-HGSVP-2026-06,V2-11,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0180,SIE-HGSVP-2026-06,V2-11,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0181,SIE-HGSVP-2026-06,V2-12,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0182,SIE-HGSVP-2026-06,V2-12,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0183,SIE-HGSVP-2026-06,V2-12,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0184,SIE-HGSVP-2026-06,V2-12,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0185,SIE-HGSVP-2026-06,V2-13,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0186,SIE-HGSVP-2026-06,V2-13,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0187,SIE-HGSVP-2026-06,V2-13,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0188,SIE-HGSVP-2026-06,V2-13,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0189,SIE-HGSVP-2026-06,V2-14,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0190,SIE-HGSVP-2026-06,V2-14,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0191,SIE-HGSVP-2026-06,V2-14,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0192,SIE-HGSVP-2026-06,V2-14,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0193,SIE-HGSVP-2026-06,V2-15,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0194,SIE-HGSVP-2026-06,V2-15,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0195,SIE-HGSVP-2026-06,V2-15,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0196,SIE-HGSVP-2026-06,V2-15,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0197,SIE-HGSVP-2026-06,V2-16,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0198,SIE-HGSVP-2026-06,V2-16,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0199,SIE-HGSVP-2026-06,V2-16,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0200,SIE-HGSVP-2026-06,V2-16,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0201,SIE-HGSVP-2026-06,V2-17,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0202,SIE-HGSVP-2026-06,V2-17,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0203,SIE-HGSVP-2026-06,V2-17,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0204,SIE-HGSVP-2026-06,V2-17,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0205,SIE-HGSVP-2026-06,V2-18,2-Lampara cielitica dos cupulas,HGSVP-ALEM
+V0206,SIE-HGSVP-2026-06,V2-18,2-Lampara cielitica dos cupulas,HGSVP-DT-MEDICAL
+V0207,SIE-HGSVP-2026-06,V2-18,2-Lampara cielitica dos cupulas,HGSVP-FIRTS
+V0208,SIE-HGSVP-2026-06,V2-18,2-Lampara cielitica dos cupulas,HGSVP-MEDICORSA
+V0209,SIE-HGSVP-2026-06,V3-01,3-Mesa cirugia general,HGSVP-ALEM
+V0210,SIE-HGSVP-2026-06,V3-01,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0211,SIE-HGSVP-2026-06,V3-01,3-Mesa cirugia general,HGSVP-FIRTS
+V0212,SIE-HGSVP-2026-06,V3-01,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0213,SIE-HGSVP-2026-06,V3-02,3-Mesa cirugia general,HGSVP-ALEM
+V0214,SIE-HGSVP-2026-06,V3-02,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0215,SIE-HGSVP-2026-06,V3-02,3-Mesa cirugia general,HGSVP-FIRTS
+V0216,SIE-HGSVP-2026-06,V3-02,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0217,SIE-HGSVP-2026-06,V3-03,3-Mesa cirugia general,HGSVP-ALEM
+V0218,SIE-HGSVP-2026-06,V3-03,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0219,SIE-HGSVP-2026-06,V3-03,3-Mesa cirugia general,HGSVP-FIRTS
+V0220,SIE-HGSVP-2026-06,V3-03,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0221,SIE-HGSVP-2026-06,V3-04,3-Mesa cirugia general,HGSVP-ALEM
+V0222,SIE-HGSVP-2026-06,V3-04,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0223,SIE-HGSVP-2026-06,V3-04,3-Mesa cirugia general,HGSVP-FIRTS
+V0224,SIE-HGSVP-2026-06,V3-04,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0225,SIE-HGSVP-2026-06,V3-05,3-Mesa cirugia general,HGSVP-ALEM
+V0226,SIE-HGSVP-2026-06,V3-05,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0227,SIE-HGSVP-2026-06,V3-05,3-Mesa cirugia general,HGSVP-FIRTS
+V0228,SIE-HGSVP-2026-06,V3-05,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0229,SIE-HGSVP-2026-06,V3-06,3-Mesa cirugia general,HGSVP-ALEM
+V0230,SIE-HGSVP-2026-06,V3-06,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0231,SIE-HGSVP-2026-06,V3-06,3-Mesa cirugia general,HGSVP-FIRTS
+V0232,SIE-HGSVP-2026-06,V3-06,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0233,SIE-HGSVP-2026-06,V3-07,3-Mesa cirugia general,HGSVP-ALEM
+V0234,SIE-HGSVP-2026-06,V3-07,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0235,SIE-HGSVP-2026-06,V3-07,3-Mesa cirugia general,HGSVP-FIRTS
+V0236,SIE-HGSVP-2026-06,V3-07,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0237,SIE-HGSVP-2026-06,V3-08,3-Mesa cirugia general,HGSVP-ALEM
+V0238,SIE-HGSVP-2026-06,V3-08,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0239,SIE-HGSVP-2026-06,V3-08,3-Mesa cirugia general,HGSVP-FIRTS
+V0240,SIE-HGSVP-2026-06,V3-08,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0241,SIE-HGSVP-2026-06,V3-09,3-Mesa cirugia general,HGSVP-ALEM
+V0242,SIE-HGSVP-2026-06,V3-09,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0243,SIE-HGSVP-2026-06,V3-09,3-Mesa cirugia general,HGSVP-FIRTS
+V0244,SIE-HGSVP-2026-06,V3-09,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0245,SIE-HGSVP-2026-06,V3-10,3-Mesa cirugia general,HGSVP-ALEM
+V0246,SIE-HGSVP-2026-06,V3-10,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0247,SIE-HGSVP-2026-06,V3-10,3-Mesa cirugia general,HGSVP-FIRTS
+V0248,SIE-HGSVP-2026-06,V3-10,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0249,SIE-HGSVP-2026-06,V3-11,3-Mesa cirugia general,HGSVP-ALEM
+V0250,SIE-HGSVP-2026-06,V3-11,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0251,SIE-HGSVP-2026-06,V3-11,3-Mesa cirugia general,HGSVP-FIRTS
+V0252,SIE-HGSVP-2026-06,V3-11,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0253,SIE-HGSVP-2026-06,V3-12,3-Mesa cirugia general,HGSVP-ALEM
+V0254,SIE-HGSVP-2026-06,V3-12,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0255,SIE-HGSVP-2026-06,V3-12,3-Mesa cirugia general,HGSVP-FIRTS
+V0256,SIE-HGSVP-2026-06,V3-12,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0257,SIE-HGSVP-2026-06,V3-13,3-Mesa cirugia general,HGSVP-ALEM
+V0258,SIE-HGSVP-2026-06,V3-13,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0259,SIE-HGSVP-2026-06,V3-13,3-Mesa cirugia general,HGSVP-FIRTS
+V0260,SIE-HGSVP-2026-06,V3-13,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0261,SIE-HGSVP-2026-06,V3-14,3-Mesa cirugia general,HGSVP-ALEM
+V0262,SIE-HGSVP-2026-06,V3-14,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0263,SIE-HGSVP-2026-06,V3-14,3-Mesa cirugia general,HGSVP-FIRTS
+V0264,SIE-HGSVP-2026-06,V3-14,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0265,SIE-HGSVP-2026-06,V3-15,3-Mesa cirugia general,HGSVP-ALEM
+V0266,SIE-HGSVP-2026-06,V3-15,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0267,SIE-HGSVP-2026-06,V3-15,3-Mesa cirugia general,HGSVP-FIRTS
+V0268,SIE-HGSVP-2026-06,V3-15,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0269,SIE-HGSVP-2026-06,V3-16,3-Mesa cirugia general,HGSVP-ALEM
+V0270,SIE-HGSVP-2026-06,V3-16,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0271,SIE-HGSVP-2026-06,V3-16,3-Mesa cirugia general,HGSVP-FIRTS
+V0272,SIE-HGSVP-2026-06,V3-16,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0273,SIE-HGSVP-2026-06,V3-17,3-Mesa cirugia general,HGSVP-ALEM
+V0274,SIE-HGSVP-2026-06,V3-17,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0275,SIE-HGSVP-2026-06,V3-17,3-Mesa cirugia general,HGSVP-FIRTS
+V0276,SIE-HGSVP-2026-06,V3-17,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0277,SIE-HGSVP-2026-06,V3-18,3-Mesa cirugia general,HGSVP-ALEM
+V0278,SIE-HGSVP-2026-06,V3-18,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0279,SIE-HGSVP-2026-06,V3-18,3-Mesa cirugia general,HGSVP-FIRTS
+V0280,SIE-HGSVP-2026-06,V3-18,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0281,SIE-HGSVP-2026-06,V3-19,3-Mesa cirugia general,HGSVP-ALEM
+V0282,SIE-HGSVP-2026-06,V3-19,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0283,SIE-HGSVP-2026-06,V3-19,3-Mesa cirugia general,HGSVP-FIRTS
+V0284,SIE-HGSVP-2026-06,V3-19,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0285,SIE-HGSVP-2026-06,V3-20,3-Mesa cirugia general,HGSVP-ALEM
+V0286,SIE-HGSVP-2026-06,V3-20,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0287,SIE-HGSVP-2026-06,V3-20,3-Mesa cirugia general,HGSVP-FIRTS
+V0288,SIE-HGSVP-2026-06,V3-20,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0289,SIE-HGSVP-2026-06,V3-21,3-Mesa cirugia general,HGSVP-ALEM
+V0290,SIE-HGSVP-2026-06,V3-21,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0291,SIE-HGSVP-2026-06,V3-21,3-Mesa cirugia general,HGSVP-FIRTS
+V0292,SIE-HGSVP-2026-06,V3-21,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0293,SIE-HGSVP-2026-06,V3-22,3-Mesa cirugia general,HGSVP-ALEM
+V0294,SIE-HGSVP-2026-06,V3-22,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0295,SIE-HGSVP-2026-06,V3-22,3-Mesa cirugia general,HGSVP-FIRTS
+V0296,SIE-HGSVP-2026-06,V3-22,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0297,SIE-HGSVP-2026-06,V3-23,3-Mesa cirugia general,HGSVP-ALEM
+V0298,SIE-HGSVP-2026-06,V3-23,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0299,SIE-HGSVP-2026-06,V3-23,3-Mesa cirugia general,HGSVP-FIRTS
+V0300,SIE-HGSVP-2026-06,V3-23,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0301,SIE-HGSVP-2026-06,V3-24,3-Mesa cirugia general,HGSVP-ALEM
+V0302,SIE-HGSVP-2026-06,V3-24,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0303,SIE-HGSVP-2026-06,V3-24,3-Mesa cirugia general,HGSVP-FIRTS
+V0304,SIE-HGSVP-2026-06,V3-24,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0305,SIE-HGSVP-2026-06,V3-25,3-Mesa cirugia general,HGSVP-ALEM
+V0306,SIE-HGSVP-2026-06,V3-25,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0307,SIE-HGSVP-2026-06,V3-25,3-Mesa cirugia general,HGSVP-FIRTS
+V0308,SIE-HGSVP-2026-06,V3-25,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0309,SIE-HGSVP-2026-06,V3-26,3-Mesa cirugia general,HGSVP-ALEM
+V0310,SIE-HGSVP-2026-06,V3-26,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0311,SIE-HGSVP-2026-06,V3-26,3-Mesa cirugia general,HGSVP-FIRTS
+V0312,SIE-HGSVP-2026-06,V3-26,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0313,SIE-HGSVP-2026-06,V3-27,3-Mesa cirugia general,HGSVP-ALEM
+V0314,SIE-HGSVP-2026-06,V3-27,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0315,SIE-HGSVP-2026-06,V3-27,3-Mesa cirugia general,HGSVP-FIRTS
+V0316,SIE-HGSVP-2026-06,V3-27,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0317,SIE-HGSVP-2026-06,V3-28,3-Mesa cirugia general,HGSVP-ALEM
+V0318,SIE-HGSVP-2026-06,V3-28,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0319,SIE-HGSVP-2026-06,V3-28,3-Mesa cirugia general,HGSVP-FIRTS
+V0320,SIE-HGSVP-2026-06,V3-28,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0321,SIE-HGSVP-2026-06,V3-29,3-Mesa cirugia general,HGSVP-ALEM
+V0322,SIE-HGSVP-2026-06,V3-29,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0323,SIE-HGSVP-2026-06,V3-29,3-Mesa cirugia general,HGSVP-FIRTS
+V0324,SIE-HGSVP-2026-06,V3-29,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0325,SIE-HGSVP-2026-06,V3-30,3-Mesa cirugia general,HGSVP-ALEM
+V0326,SIE-HGSVP-2026-06,V3-30,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0327,SIE-HGSVP-2026-06,V3-30,3-Mesa cirugia general,HGSVP-FIRTS
+V0328,SIE-HGSVP-2026-06,V3-30,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0329,SIE-HGSVP-2026-06,V3-31,3-Mesa cirugia general,HGSVP-ALEM
+V0330,SIE-HGSVP-2026-06,V3-31,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0331,SIE-HGSVP-2026-06,V3-31,3-Mesa cirugia general,HGSVP-FIRTS
+V0332,SIE-HGSVP-2026-06,V3-31,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0333,SIE-HGSVP-2026-06,V3-32,3-Mesa cirugia general,HGSVP-ALEM
+V0334,SIE-HGSVP-2026-06,V3-32,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0335,SIE-HGSVP-2026-06,V3-32,3-Mesa cirugia general,HGSVP-FIRTS
+V0336,SIE-HGSVP-2026-06,V3-32,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0337,SIE-HGSVP-2026-06,V3-33,3-Mesa cirugia general,HGSVP-ALEM
+V0338,SIE-HGSVP-2026-06,V3-33,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0339,SIE-HGSVP-2026-06,V3-33,3-Mesa cirugia general,HGSVP-FIRTS
+V0340,SIE-HGSVP-2026-06,V3-33,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0341,SIE-HGSVP-2026-06,V3-34,3-Mesa cirugia general,HGSVP-ALEM
+V0342,SIE-HGSVP-2026-06,V3-34,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0343,SIE-HGSVP-2026-06,V3-34,3-Mesa cirugia general,HGSVP-FIRTS
+V0344,SIE-HGSVP-2026-06,V3-34,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0345,SIE-HGSVP-2026-06,V3-35,3-Mesa cirugia general,HGSVP-ALEM
+V0346,SIE-HGSVP-2026-06,V3-35,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0347,SIE-HGSVP-2026-06,V3-35,3-Mesa cirugia general,HGSVP-FIRTS
+V0348,SIE-HGSVP-2026-06,V3-35,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0349,SIE-HGSVP-2026-06,V3-36,3-Mesa cirugia general,HGSVP-ALEM
+V0350,SIE-HGSVP-2026-06,V3-36,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0351,SIE-HGSVP-2026-06,V3-36,3-Mesa cirugia general,HGSVP-FIRTS
+V0352,SIE-HGSVP-2026-06,V3-36,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0353,SIE-HGSVP-2026-06,V3-37,3-Mesa cirugia general,HGSVP-ALEM
+V0354,SIE-HGSVP-2026-06,V3-37,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0355,SIE-HGSVP-2026-06,V3-37,3-Mesa cirugia general,HGSVP-FIRTS
+V0356,SIE-HGSVP-2026-06,V3-37,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0357,SIE-HGSVP-2026-06,V3-38,3-Mesa cirugia general,HGSVP-ALEM
+V0358,SIE-HGSVP-2026-06,V3-38,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0359,SIE-HGSVP-2026-06,V3-38,3-Mesa cirugia general,HGSVP-FIRTS
+V0360,SIE-HGSVP-2026-06,V3-38,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0361,SIE-HGSVP-2026-06,V3-39,3-Mesa cirugia general,HGSVP-ALEM
+V0362,SIE-HGSVP-2026-06,V3-39,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0363,SIE-HGSVP-2026-06,V3-39,3-Mesa cirugia general,HGSVP-FIRTS
+V0364,SIE-HGSVP-2026-06,V3-39,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0365,SIE-HGSVP-2026-06,V3-40,3-Mesa cirugia general,HGSVP-ALEM
+V0366,SIE-HGSVP-2026-06,V3-40,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0367,SIE-HGSVP-2026-06,V3-40,3-Mesa cirugia general,HGSVP-FIRTS
+V0368,SIE-HGSVP-2026-06,V3-40,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0369,SIE-HGSVP-2026-06,V3-41,3-Mesa cirugia general,HGSVP-ALEM
+V0370,SIE-HGSVP-2026-06,V3-41,3-Mesa cirugia general,HGSVP-DT-MEDICAL
+V0371,SIE-HGSVP-2026-06,V3-41,3-Mesa cirugia general,HGSVP-FIRTS
+V0372,SIE-HGSVP-2026-06,V3-41,3-Mesa cirugia general,HGSVP-MEDICORSA
+V0373,SIE-HGSVP-2026-06,V4-01,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0374,SIE-HGSVP-2026-06,V4-01,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0375,SIE-HGSVP-2026-06,V4-01,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0376,SIE-HGSVP-2026-06,V4-01,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0377,SIE-HGSVP-2026-06,V4-02,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0378,SIE-HGSVP-2026-06,V4-02,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0379,SIE-HGSVP-2026-06,V4-02,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0380,SIE-HGSVP-2026-06,V4-02,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0381,SIE-HGSVP-2026-06,V4-03,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0382,SIE-HGSVP-2026-06,V4-03,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0383,SIE-HGSVP-2026-06,V4-03,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0384,SIE-HGSVP-2026-06,V4-03,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0385,SIE-HGSVP-2026-06,V4-04,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0386,SIE-HGSVP-2026-06,V4-04,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0387,SIE-HGSVP-2026-06,V4-04,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0388,SIE-HGSVP-2026-06,V4-04,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0389,SIE-HGSVP-2026-06,V4-05,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0390,SIE-HGSVP-2026-06,V4-05,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0391,SIE-HGSVP-2026-06,V4-05,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0392,SIE-HGSVP-2026-06,V4-05,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0393,SIE-HGSVP-2026-06,V4-06,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0394,SIE-HGSVP-2026-06,V4-06,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0395,SIE-HGSVP-2026-06,V4-06,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0396,SIE-HGSVP-2026-06,V4-06,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0397,SIE-HGSVP-2026-06,V4-07,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0398,SIE-HGSVP-2026-06,V4-07,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0399,SIE-HGSVP-2026-06,V4-07,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0400,SIE-HGSVP-2026-06,V4-07,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0401,SIE-HGSVP-2026-06,V4-08,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0402,SIE-HGSVP-2026-06,V4-08,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0403,SIE-HGSVP-2026-06,V4-08,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0404,SIE-HGSVP-2026-06,V4-08,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0405,SIE-HGSVP-2026-06,V4-09,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0406,SIE-HGSVP-2026-06,V4-09,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0407,SIE-HGSVP-2026-06,V4-09,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0408,SIE-HGSVP-2026-06,V4-09,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0409,SIE-HGSVP-2026-06,V4-10,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0410,SIE-HGSVP-2026-06,V4-10,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0411,SIE-HGSVP-2026-06,V4-10,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0412,SIE-HGSVP-2026-06,V4-10,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0413,SIE-HGSVP-2026-06,V4-11,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0414,SIE-HGSVP-2026-06,V4-11,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0415,SIE-HGSVP-2026-06,V4-11,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0416,SIE-HGSVP-2026-06,V4-11,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0417,SIE-HGSVP-2026-06,V4-12,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0418,SIE-HGSVP-2026-06,V4-12,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0419,SIE-HGSVP-2026-06,V4-12,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0420,SIE-HGSVP-2026-06,V4-12,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0421,SIE-HGSVP-2026-06,V4-13,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0422,SIE-HGSVP-2026-06,V4-13,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0423,SIE-HGSVP-2026-06,V4-13,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0424,SIE-HGSVP-2026-06,V4-13,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0425,SIE-HGSVP-2026-06,V4-14,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0426,SIE-HGSVP-2026-06,V4-14,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0427,SIE-HGSVP-2026-06,V4-14,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0428,SIE-HGSVP-2026-06,V4-14,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0429,SIE-HGSVP-2026-06,V4-15,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0430,SIE-HGSVP-2026-06,V4-15,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0431,SIE-HGSVP-2026-06,V4-15,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0432,SIE-HGSVP-2026-06,V4-15,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0433,SIE-HGSVP-2026-06,V4-16,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0434,SIE-HGSVP-2026-06,V4-16,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0435,SIE-HGSVP-2026-06,V4-16,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0436,SIE-HGSVP-2026-06,V4-16,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0437,SIE-HGSVP-2026-06,V4-17,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0438,SIE-HGSVP-2026-06,V4-17,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0439,SIE-HGSVP-2026-06,V4-17,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0440,SIE-HGSVP-2026-06,V4-17,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0441,SIE-HGSVP-2026-06,V4-18,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0442,SIE-HGSVP-2026-06,V4-18,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0443,SIE-HGSVP-2026-06,V4-18,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0444,SIE-HGSVP-2026-06,V4-18,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0445,SIE-HGSVP-2026-06,V4-19,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0446,SIE-HGSVP-2026-06,V4-19,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0447,SIE-HGSVP-2026-06,V4-19,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0448,SIE-HGSVP-2026-06,V4-19,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0449,SIE-HGSVP-2026-06,V4-20,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0450,SIE-HGSVP-2026-06,V4-20,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0451,SIE-HGSVP-2026-06,V4-20,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0452,SIE-HGSVP-2026-06,V4-20,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0453,SIE-HGSVP-2026-06,V4-21,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0454,SIE-HGSVP-2026-06,V4-21,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0455,SIE-HGSVP-2026-06,V4-21,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0456,SIE-HGSVP-2026-06,V4-21,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0457,SIE-HGSVP-2026-06,V4-22,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0458,SIE-HGSVP-2026-06,V4-22,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0459,SIE-HGSVP-2026-06,V4-22,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0460,SIE-HGSVP-2026-06,V4-22,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0461,SIE-HGSVP-2026-06,V4-23,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0462,SIE-HGSVP-2026-06,V4-23,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0463,SIE-HGSVP-2026-06,V4-23,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0464,SIE-HGSVP-2026-06,V4-23,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0465,SIE-HGSVP-2026-06,V4-24,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0466,SIE-HGSVP-2026-06,V4-24,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0467,SIE-HGSVP-2026-06,V4-24,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0468,SIE-HGSVP-2026-06,V4-24,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0469,SIE-HGSVP-2026-06,V4-25,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0470,SIE-HGSVP-2026-06,V4-25,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0471,SIE-HGSVP-2026-06,V4-25,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0472,SIE-HGSVP-2026-06,V4-25,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0473,SIE-HGSVP-2026-06,V4-26,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0474,SIE-HGSVP-2026-06,V4-26,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0475,SIE-HGSVP-2026-06,V4-26,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0476,SIE-HGSVP-2026-06,V4-26,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0477,SIE-HGSVP-2026-06,V4-27,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0478,SIE-HGSVP-2026-06,V4-27,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0479,SIE-HGSVP-2026-06,V4-27,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0480,SIE-HGSVP-2026-06,V4-27,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0481,SIE-HGSVP-2026-06,V4-28,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0482,SIE-HGSVP-2026-06,V4-28,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0483,SIE-HGSVP-2026-06,V4-28,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0484,SIE-HGSVP-2026-06,V4-28,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0485,SIE-HGSVP-2026-06,V4-29,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0486,SIE-HGSVP-2026-06,V4-29,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0487,SIE-HGSVP-2026-06,V4-29,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0488,SIE-HGSVP-2026-06,V4-29,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0489,SIE-HGSVP-2026-06,V4-30,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0490,SIE-HGSVP-2026-06,V4-30,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0491,SIE-HGSVP-2026-06,V4-30,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0492,SIE-HGSVP-2026-06,V4-30,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0493,SIE-HGSVP-2026-06,V4-31,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0494,SIE-HGSVP-2026-06,V4-31,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0495,SIE-HGSVP-2026-06,V4-31,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0496,SIE-HGSVP-2026-06,V4-31,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0497,SIE-HGSVP-2026-06,V4-32,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0498,SIE-HGSVP-2026-06,V4-32,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0499,SIE-HGSVP-2026-06,V4-32,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0500,SIE-HGSVP-2026-06,V4-32,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0501,SIE-HGSVP-2026-06,V4-33,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0502,SIE-HGSVP-2026-06,V4-33,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0503,SIE-HGSVP-2026-06,V4-33,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0504,SIE-HGSVP-2026-06,V4-33,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0505,SIE-HGSVP-2026-06,V4-34,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0506,SIE-HGSVP-2026-06,V4-34,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0507,SIE-HGSVP-2026-06,V4-34,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0508,SIE-HGSVP-2026-06,V4-34,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0509,SIE-HGSVP-2026-06,V4-35,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0510,SIE-HGSVP-2026-06,V4-35,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0511,SIE-HGSVP-2026-06,V4-35,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0512,SIE-HGSVP-2026-06,V4-35,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0513,SIE-HGSVP-2026-06,V4-36,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0514,SIE-HGSVP-2026-06,V4-36,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0515,SIE-HGSVP-2026-06,V4-36,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0516,SIE-HGSVP-2026-06,V4-36,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0517,SIE-HGSVP-2026-06,V4-37,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0518,SIE-HGSVP-2026-06,V4-37,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0519,SIE-HGSVP-2026-06,V4-37,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0520,SIE-HGSVP-2026-06,V4-37,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0521,SIE-HGSVP-2026-06,V4-38,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0522,SIE-HGSVP-2026-06,V4-38,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0523,SIE-HGSVP-2026-06,V4-38,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0524,SIE-HGSVP-2026-06,V4-38,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0525,SIE-HGSVP-2026-06,V4-39,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0526,SIE-HGSVP-2026-06,V4-39,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0527,SIE-HGSVP-2026-06,V4-39,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0528,SIE-HGSVP-2026-06,V4-39,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0529,SIE-HGSVP-2026-06,V4-40,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0530,SIE-HGSVP-2026-06,V4-40,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0531,SIE-HGSVP-2026-06,V4-40,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0532,SIE-HGSVP-2026-06,V4-40,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0533,SIE-HGSVP-2026-06,V4-41,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0534,SIE-HGSVP-2026-06,V4-41,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0535,SIE-HGSVP-2026-06,V4-41,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0536,SIE-HGSVP-2026-06,V4-41,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0537,SIE-HGSVP-2026-06,V4-42,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0538,SIE-HGSVP-2026-06,V4-42,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0539,SIE-HGSVP-2026-06,V4-42,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0540,SIE-HGSVP-2026-06,V4-42,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0541,SIE-HGSVP-2026-06,V4-43,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0542,SIE-HGSVP-2026-06,V4-43,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0543,SIE-HGSVP-2026-06,V4-43,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0544,SIE-HGSVP-2026-06,V4-43,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0545,SIE-HGSVP-2026-06,V4-44,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0546,SIE-HGSVP-2026-06,V4-44,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0547,SIE-HGSVP-2026-06,V4-44,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0548,SIE-HGSVP-2026-06,V4-44,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA
+V0549,SIE-HGSVP-2026-06,V4-45,4-Mesa cirugia traumatologia,HGSVP-ALEM
+V0550,SIE-HGSVP-2026-06,V4-45,4-Mesa cirugia traumatologia,HGSVP-DT-MEDICAL
+V0551,SIE-HGSVP-2026-06,V4-45,4-Mesa cirugia traumatologia,HGSVP-FIRTS
+V0552,SIE-HGSVP-2026-06,V4-45,4-Mesa cirugia traumatologia,HGSVP-MEDICORSA

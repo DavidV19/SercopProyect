@@ -1,0 +1,38 @@
+pair_id,offer_id,req_id,gold,pred,rule,normalization,evidence_text
+V0043,HGSVP-FIRTS,V1-11,COMPLIANT,AMBIGUOUS,fila_sin_valor,valor ofertado no verificable,"[fila 11] ofertado: Precisión, Estandar, Macro, Bipolar Blanda | Pág. 8 - Ficha Técnica"
+V0046,HGSVP-DT-MEDICAL,V1-12,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,puertos o salidas | puertos o salidas | mayor o igual que: dos (2) salidas monopolares | dos (2) salidas monopolares | pag. 2 catalogo
+V0094,HGSVP-DT-MEDICAL,V1-24,COMPLIANT,NON_COMPLIANT,negacion,mencion negada, de electrodos neutros descartables sin cable de conexion adulto/pediatrico | caja de electrodos neutros descartables sin cable de conexion adult
+V0112,HGSVP-MEDICORSA,V1-28,AMBIGUOUS,COMPLIANT,fila_declarada,caracteristica declarada en la fila de la ficha,[fila 28] ofertado: Dos (2) pinzas bipolares rectas con punta micro de 11.5 cm o mas a 0.5mm. | X | PAG 6 PINZAS BIPOLARES
+V0127,HGSVP-FIRTS,V1-32,COMPLIANT,NON_COMPLIANT,fila_numerica,"120 v -50 v = 50-120 v ; requerido en [110, 127] v ; NO cumple",[fila 32] ofertado: 120 V -50-60 Hz | Pág. 2 - Ficha Técnica
+V0150,HGSVP-DT-MEDICAL,V2-04,NON_COMPLIANT,COMPLIANT,regla_numerica,160.000 lux = 160000 lux ; requerido >= 160000 lux ; cumple,iluminacion a 1 metro (lux) | iluminacion a 1 metro (lux) | mayor a 160.000 lux | 160.000 lux
+V0163,HGSVP-FIRTS,V2-07,COMPLIANT,AMBIGUOUS,fila_sin_valor,valor ofertado no verificable,[fila 7] ofertado: 4.350 °K | Pág. 6 - Catálogo
+V0164,HGSVP-MEDICORSA,V2-07,COMPLIANT,AMBIGUOUS,fila_sin_valor,valor ofertado no verificable,[fila 7] ofertado: Temperatura de color: 4.350 °K | X | PAG 6 CATÁLOGO C5
+V0166,HGSVP-DT-MEDICAL,V2-08,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,indices de color | indices de color | ra mayor o igual que: 93 | ra: 96
+V0187,HGSVP-FIRTS,V2-13,COMPLIANT,NON_COMPLIANT,fila_numerica,"100 v - 240 vac = 100-240 v ; requerido en [110, 127] v ; NO cumple",[fila 13] ofertado: Voltaje de Alimentación: 100 - 240 VAC (Voltios Corriente Alterna) Frecuencia: 50/60 Hz (Herzios) | 87 - Manual de uso
+V0283,HGSVP-FIRTS,V3-19,COMPLIANT,NON_COMPLIANT,fila_numerica,49.8 cm = 49.8 cm ; requerido >= 60 cm ; NO cumple,[fila 19] ofertado: 49.8 cm | Pág. 1 - Catálogo
+V0286,HGSVP-DT-MEDICAL,V3-20,COMPLIANT,NON_COMPLIANT,regla_numerica,213 cm = 213 cm ; requerido <= 100 cm ; NO cumple,medidas de la mesa [cm] | medidas de la mesa [cm] | longitud total mayor igual a 200 | longitud total 213 cm
+V0308,HGSVP-MEDICORSA,V3-25,AMBIGUOUS,COMPLIANT,fila_cantidad,cantidad ofertada 12 ; requerido ge 12,[fila 25] ofertado: Batería de 12 V que proporciona al menos 12 Amperios hora | X | PAG A-2 (84) MANUAL
+V0309,HGSVP-ALEM,V3-26,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,cabecero de articulacion simple | cabecero de articulacion simple ( 1 und ) | si | catalogo accesorio
+V0310,HGSVP-DT-MEDICAL,V3-26,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,cabecero de articulacion simple | cabecero de articulacion simple | uno (1) (verificacion al momento de la entrega) | uno (1) (verificacion al momento de la entrega) incluido
+V0314,HGSVP-DT-MEDICAL,V3-27,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,cabecero de articulacion doble | cabecero de articulacion doble | uno (1) (verificacion al momento de la entrega) | uno (1) (verificacion al momento de la entrega) incluido
+V0315,HGSVP-FIRTS,V3-27,COMPLIANT,AMBIGUOUS,fila_sin_cantidad,cantidad no verificable,[fila 27] ofertado: Cabecero de articulación doble | Pág. 1 - Catálogo Accesorios
+V0317,HGSVP-ALEM,V3-28,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,adaptador de cabecero | si | catalogo accesorio
+V0325,HGSVP-ALEM,V3-30,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,unidad de control por cable | unidad de control por cable (1 und ) | si | manual de instrucciones pag 31
+V0327,HGSVP-FIRTS,V3-30,COMPLIANT,AMBIGUOUS,fila_sin_cantidad,cantidad no verificable,[fila 30] ofertado: Unidad de control por cable | Pág. 1 - Catálogo Accesorios
+V0342,HGSVP-DT-MEDICAL,V3-34,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,correa corporal con tensador | correa corporal con tensador | uno (1) (verificacion al momento de la entrega) | uno (1) (verificacion al momento de la entrega) incluido
+V0343,HGSVP-FIRTS,V3-34,COMPLIANT,AMBIGUOUS,fila_sin_cantidad,cantidad no verificable,[fila 34] ofertado: Correa corporal con tensador | Pág. 2 - Catálogo Accesorios
+V0345,HGSVP-ALEM,V3-35,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,piernera tipo goepel | piernera tipo goepel (2 und ) | si | catalogo accesorio
+V0350,HGSVP-DT-MEDICAL,V3-36,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,soporte porta chasis | soporte porta chasis | dos (2) (verificacion al momento de la entrega) | dos (2) (verificacion al momento de la entrega) incluido
+V0355,HGSVP-FIRTS,V3-37,COMPLIANT,AMBIGUOUS,fila_sin_cantidad,cantidad no verificable,[fila 37] ofertado: Soporte porta brazos | Pág. 1 - Catálogo Accesorios
+V0381,HGSVP-ALEM,V4-03,AMBIGUOUS,COMPLIANT,fila_declarada,caracteristica declarada en la fila de la ficha,[fila 3] ofertado: Electrohidráulico | SI | Carta certificación de fábrica Manual Pág 6
+V0414,HGSVP-DT-MEDICAL,V4-11,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,sistema de movilidad | sistema de movilidad | con cuatro (4) ruedas | con cuatro (4) ruedas
+V0442,HGSVP-DT-MEDICAL,V4-18,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,medidas de la mesa [cm] | medidas de la mesa [cm] | longitud total mayor igual a 200 | longitud total 213
+V0449,HGSVP-ALEM,V4-20,COMPLIANT,NON_COMPLIANT,fila_numerica,1020 mm = 102 cm ; requerido <= 100 cm ; NO cumple,[fila 20] ofertado: Alto regulable máximo -1020 mm | SI | Catálogo pág 9
+V0470,HGSVP-DT-MEDICAL,V4-25,COMPLIANT,NOT_FOUND,no_encontrado,no se localizo evidencia de la caracteristica,
+V0478,HGSVP-DT-MEDICAL,V4-27,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,correa para tronco | correa para tronco | uno (1) (verificacion al momento de la entrega) | uno (1) (incluido)
+V0485,HGSVP-ALEM,V4-29,NOT_FOUND,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,un (1) placa para pie derecho/izquierdo | si | catalogo accesorio
+V0498,HGSVP-DT-MEDICAL,V4-32,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,reposacabeza de herradura ajustable | reposacabeza de herradura ajustable | uno (1) (verificacion al momento de la entrega) | uno (1) (incluido)
+V0505,HGSVP-ALEM,V4-34,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,una (1) almohadilla para intervecniones intervertebrales | si | catalogo accesorio
+V0513,HGSVP-ALEM,V4-36,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,"una (1) extension de tibia en posicion en decubito supino, acceso arco en c | si | accesorios ortopedia y traumatologia"
+V0517,HGSVP-ALEM,V4-37,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,"una (1) extension de tibia en posicion en decubito supino, acceso arco en c | si | accesorios ortopedia y traumatologia"
+V0525,HGSVP-ALEM,V4-39,COMPLIANT,AMBIGUOUS,sin_valor,mencion sin valor numerico verificable,dos (2) pierneras tipo goepel | si | catalogo accesorio

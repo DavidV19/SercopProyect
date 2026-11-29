@@ -1,0 +1,14 @@
+pdfplumber>=0.11
+pandas>=2.0
+numpy
+scikit-learn>=1.3
+scipy
+matplotlib
+openpyxl
+pytesseract     
+fastapi
+uvicorn
+python-multipart   # opcional: OCR de PDF escaneados (requiere tesseract-ocr + tesseract-ocr-spa)
+# sentence-transformers  # opcional: embeddings densos reales en lugar de LSA
+# anthropic              # opcional: baseline 4 (RAG generico)
+# Sistema: LibreOffice (conversion de .doc/.docx a PDF)

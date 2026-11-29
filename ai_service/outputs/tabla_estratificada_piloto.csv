@@ -1,0 +1,37 @@
+system,estrato,valor,n,accuracy,macro_f1,recall_nc
+TenderVision (Full),familia,Bomba de infusion,392,0.9974489795918368,0.9979561694143947,
+TenderVision (Full),familia,Monitor,162,1.0,1.0,1.0
+TenderVision (Full),type,Categorical,285,0.9964912280701754,0.9860365469439194,
+TenderVision (Full),type,Documentary,28,1.0,1.0,
+TenderVision (Full),type,Functional,80,1.0,1.0,
+TenderVision (Full),type,Numeric,161,1.0,1.0,1.0
+TenderVision (Full),evidence_type,AUSENTE,117,1.0,1.0,
+TenderVision (Full),evidence_type,COPIA_LITERAL,210,1.0,1.0,
+TenderVision (Full),evidence_type,DICTAMEN_EXPLICITO,22,1.0,1.0,1.0
+TenderVision (Full),evidence_type,DICTAMEN_GLOBAL,96,1.0,1.0,
+TenderVision (Full),evidence_type,DICTAMEN_IMPLICITO,44,1.0,1.0,
+TenderVision (Full),evidence_type,DIRECTA,65,0.9846153846153847,0.995575221238938,
+B2 TF-IDF/BM25 + Numeric Rules,familia,Bomba de infusion,392,0.7244897959183674,0.4885957483457017,
+B2 TF-IDF/BM25 + Numeric Rules,familia,Monitor,162,0.12962962962962962,0.20699815837937385,0.25
+B2 TF-IDF/BM25 + Numeric Rules,type,Categorical,285,0.5368421052631579,0.26800407230001505,
+B2 TF-IDF/BM25 + Numeric Rules,type,Documentary,28,0.6428571428571429,0.4024767801857585,
+B2 TF-IDF/BM25 + Numeric Rules,type,Functional,80,0.5625,0.3847506042627994,
+B2 TF-IDF/BM25 + Numeric Rules,type,Numeric,161,0.5527950310559007,0.4251089324618736,0.25
+B2 TF-IDF/BM25 + Numeric Rules,evidence_type,AUSENTE,117,0.8803418803418803,0.9363636363636364,
+B2 TF-IDF/BM25 + Numeric Rules,evidence_type,COPIA_LITERAL,210,0.6761904761904762,0.8068181818181819,
+B2 TF-IDF/BM25 + Numeric Rules,evidence_type,DICTAMEN_EXPLICITO,22,0.7272727272727273,0.41111111111111115,0.25
+B2 TF-IDF/BM25 + Numeric Rules,evidence_type,DICTAMEN_GLOBAL,96,0.020833333333333332,0.04081632653061225,
+B2 TF-IDF/BM25 + Numeric Rules,evidence_type,DICTAMEN_IMPLICITO,44,0.06818181818181818,0.1276595744680851,
+B2 TF-IDF/BM25 + Numeric Rules,evidence_type,DIRECTA,65,0.6,0.38613861386138615,
+B3 Dense Retrieval + Classifier,familia,Bomba de infusion,392,0.6785714285714286,0.2699137493658042,
+B3 Dense Retrieval + Classifier,familia,Monitor,162,0.043209876543209874,0.02828282828282828,0.0
+B3 Dense Retrieval + Classifier,type,Categorical,285,0.7719298245614035,0.29042904290429045,
+B3 Dense Retrieval + Classifier,type,Documentary,28,0.25,0.13333333333333333,
+B3 Dense Retrieval + Classifier,type,Functional,80,0.0,0.0,
+B3 Dense Retrieval + Classifier,type,Numeric,161,0.2857142857142857,0.15181518151815182,0.0
+B3 Dense Retrieval + Classifier,evidence_type,AUSENTE,117,0.0,0.0,
+B3 Dense Retrieval + Classifier,evidence_type,COPIA_LITERAL,210,0.9952380952380953,0.9976133651551313,
+B3 Dense Retrieval + Classifier,evidence_type,DICTAMEN_EXPLICITO,22,0.3181818181818182,0.18666666666666668,0.0
+B3 Dense Retrieval + Classifier,evidence_type,DICTAMEN_GLOBAL,96,0.0,0.0,
+B3 Dense Retrieval + Classifier,evidence_type,DICTAMEN_IMPLICITO,44,0.0,0.0,
+B3 Dense Retrieval + Classifier,evidence_type,DIRECTA,65,0.8769230769230769,0.4672131147540984,

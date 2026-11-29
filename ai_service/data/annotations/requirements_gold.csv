@@ -1,0 +1,202 @@
+req_id,expediente,familia,item,seccion,texto,feature,type,operator,value,unit,source_doc
+M01,SIE-MIMG-057-2022,Monitor,Monitor,Caracteristicas,"PANTALLA 10"" A 12"" LED COLOR",pantalla_tamano,Numeric,range_within,10;12,in,28289957
+M02,SIE-MIMG-057-2022,Monitor,Monitor,Caracteristicas,"PANTALLA 10"" A 12"" LED COLOR",pantalla_tipo,Categorical,contains_all,led;color,,28289957
+M03,SIE-MIMG-057-2022,Monitor,Monitor,Caracteristicas,"QUE PUEDA SER UTILIZADOS EN PACIENTES ADULTO, PEDIATRICO Y NEONATAL",tipo_paciente,Categorical,contains_all,adulto;pediatrico;neonatal,,28289957
+M04,SIE-MIMG-057-2022,Monitor,Monitor,Caracteristicas,"DEBE TENER TECNOLOGIA LAN, WI-FI INCORPORADO",conectividad_lan,Functional,required,,,28289957
+M05,SIE-MIMG-057-2022,Monitor,Monitor,Caracteristicas,"DEBE TENER TECNOLOGIA LAN, WI-FI INCORPORADO",conectividad_wifi,Functional,required,,,28289957
+M06,SIE-MIMG-057-2022,Monitor,Monitor,ECG,ECG DETECCION AUTOMATICA CON CABLE DE 3 O 5 LEADS,ecg_cable_leads,Categorical,contains_all,3;5,leads,28289957
+M07,SIE-MIMG-057-2022,Monitor,Monitor,ECG,CON PROTECCION DESCARGAS ELECTRO QUIRURGICAS,ecg_proteccion_electrobisturi,Functional,required,,,28289957
+M08,SIE-MIMG-057-2022,Monitor,Monitor,ECG,CON PROTECCION ... Y DESFIBRINACION,ecg_proteccion_desfibrilacion,Functional,required,,,28289957
+M09,SIE-MIMG-057-2022,Monitor,Monitor,ECG,PERMITIR REALIZAR AUTOMATICAMENTE EL ANALISIS DEL SEGMENTO ST,ecg_analisis_st,Functional,required,,,28289957
+M10,SIE-MIMG-057-2022,Monitor,Monitor,ECG,"DETECCION DE ARRITMIA PROGRAMABLE (BRADICARDIA, TAQUICARDIA, ASISTOLE, IRREGULARES Y SKIPPED BEAT)",ecg_arritmias,Functional,contains_all,bradicardia;taquicardia;asistole;irregular;skipped beat,,28289957
+M11,SIE-MIMG-057-2022,Monitor,Monitor,ECG,"SELECCION DE LEADS 3 LEADS (I, II, III) 5 LEADS (I, II, III, AVR, AVL, AVF, V1)",ecg_derivaciones,Categorical,contains_all,i;ii;iii;avr;avl;avf;v1,,28289957
+M12,SIE-MIMG-057-2022,Monitor,Monitor,ECG,SELECCION DE GANANCIA X0.125; X0.25: X0.5; X1; X2,ecg_ganancia,Numeric,contains_all,0.125;0.25;0.5;1;2,x,28289957
+M13,SIE-MIMG-057-2022,Monitor,Monitor,ECG,SELECCION DE GANANCIA ... AUTO,ecg_ganancia_auto,Functional,required,,,28289957
+M14,SIE-MIMG-057-2022,Monitor,Monitor,ECG,"SELECCION VELOCIDAD 6.25 MM/S; 12.5 MM/S; 25 MM/S, 50 MM/S",ecg_velocidad_barrido,Numeric,contains_all,6.25;12.5;25;50,mm/s,28289957
+M15,SIE-MIMG-057-2022,Monitor,Monitor,ECG,RANGO FREC. CARDIACA AL MENOS DE 15 A 300 BPM,fc_rango,Numeric,range_includes,15;300,bpm,28289957
+M16,SIE-MIMG-057-2022,Monitor,Monitor,ECG,ALARMAS AUDIBLES Y VISUALES,alarmas_audiovisuales,Functional,required,,,28289957
+M17,SIE-MIMG-057-2022,Monitor,Monitor,Respiracion,METODO IMPEDANCIA TRANSTORAXICA,resp_metodo,Categorical,contains_all,impedancia,,28289957
+M18,SIE-MIMG-057-2022,Monitor,Monitor,Respiracion,RANGO DE MEDIDA 0- 120 RESP/MIN EN ADULTO,resp_rango_adulto,Numeric,range_includes,0;120,rpm,28289957
+M19,SIE-MIMG-057-2022,Monitor,Monitor,Respiracion,0 - 150 RPM NEONATOS Y PEDIATRICOS,resp_rango_neonatal,Numeric,range_includes,0;150,rpm,28289957
+M20,SIE-MIMG-057-2022,Monitor,Monitor,Respiracion,DEBE TENER ALARMA DE APNEA,resp_alarma_apnea,Functional,required,,,28289957
+M21,SIE-MIMG-057-2022,Monitor,Monitor,Respiracion,"VELOCIDAD DE BARRIDO 6.25 MM/S; 12.5 MM/S; 25 MM/S, 50 MM/S",resp_velocidad_barrido,Numeric,contains_all,6.25;12.5;25;50,mm/s,28289957
+M22,SIE-MIMG-057-2022,Monitor,Monitor,PANI,METODO OSCILOMETRICO,pani_metodo,Categorical,contains_all,oscilometrico,,28289957
+M23,SIE-MIMG-057-2022,Monitor,Monitor,PANI,"DEBE MOSTRAR EN PANTALLA LAS PRESIONES (SISTOLICA, DIASTOLICA Y MEDIA)",pani_presiones,Functional,contains_all,sistolica;diastolica;media,,28289957
+M24,SIE-MIMG-057-2022,Monitor,Monitor,PANI,ALARMAS SISTOLICA / DIASTOLICA / MEDIA PROGRAMABLES,pani_alarmas,Functional,required,,,28289957
+M25,SIE-MIMG-057-2022,Monitor,Monitor,PANI,PRESICION +/- 3 LMP O 3 % CUAL SEA MAYOR,pani_precision,Numeric,le,3,mmhg,28289957
+M26,SIE-MIMG-057-2022,Monitor,Monitor,SpO2,RANGO DE MEDIDA 0 - 100%,spo2_rango,Numeric,range_includes,0;100,%,28289957
+M27,SIE-MIMG-057-2022,Monitor,Monitor,SpO2,MUESTRAR EN PANTALLA EL PULSO Y LA ONDA PLESTIMOGRAFICA Y SUS VALORES DE SPO2,spo2_pletismografia,Functional,required,,,28289957
+M28,SIE-MIMG-057-2022,Monitor,Monitor,SpO2,PRESICION 100 A 70% (+/-2 DIGITOS),spo2_precision,Numeric,le,2,%,28289957
+M29,SIE-MIMG-057-2022,Monitor,Monitor,SpO2,RANGO DE ALARMA 0 - 100%,spo2_rango_alarma,Numeric,range_includes,0;100,%,28289957
+M30,SIE-MIMG-057-2022,Monitor,Monitor,SpO2,FRECUENCIA DE PULSO AL MENOS 25 - 250 BPM,pulso_rango,Numeric,range_includes,25;250,bpm,28289957
+M31,SIE-MIMG-057-2022,Monitor,Monitor,Temperatura,TEMPERATURA DOBLE CANAL T1 / T2,temp_canales,Numeric,ge,2,canales,28289957
+M32,SIE-MIMG-057-2022,Monitor,Monitor,Temperatura,RANGO DE MEDIDA 0 - 50 C,temp_rango,Numeric,range_includes,0;50,c,28289957
+M33,SIE-MIMG-057-2022,Monitor,Monitor,Temperatura,PRESICION (+/- 0.1 C),temp_precision,Numeric,le,0.1,c,28289957
+M34,SIE-MIMG-057-2022,Monitor,Monitor,Temperatura,ALARMAS 0 - 50 C,temp_rango_alarma,Numeric,range_includes,0;50,c,28289957
+M35,SIE-MIMG-057-2022,Monitor,Monitor,Bateria,BATERIA RECARGABLE: CON CAPACIDAD DE FUNCIONAR AL MENOS 7 HORAS,bateria_autonomia,Numeric,ge,7,h,28289957
+M36,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 CABLE DE ECG 3/5 LEADS,acc_cable_ecg,Categorical,required,,,28289957
+M37,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 MANGUERA PARA PANI,acc_manguera_pani,Categorical,required,,,28289957
+M38,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 BRAZALETE REUTILIZABLE ADULTO,acc_brazalete_adulto,Categorical,required,,,28289957
+M39,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 BRAZALETE REUTILIZABLE ADULTO GRANDE,acc_brazalete_adulto_grande,Categorical,required,,,28289957
+M40,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 CABLE EXTENSOR SPO2,acc_extensor_spo2,Categorical,required,,,28289957
+M41,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 SENSOR DE OXIMETRIA ADULTO REUTILIZABLE,acc_sensor_spo2,Categorical,required,,,28289957
+M42,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 SENSOR DE TEMPERATURA PIEL REUTILIZABLE,acc_sensor_temp,Categorical,required,,,28289957
+M43,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 BATERIA LITTIUM,acc_bateria_litio,Categorical,required,,,28289957
+M44,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,1 BRAZO DE PARED CON CANASTILLA,acc_brazo_pared,Categorical,required,,,28289957
+M45,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,MANUAL DE OPERACION,acc_manual,Documentary,required,,,28289957
+M46,SIE-MIMG-057-2022,Monitor,Monitor,Accesorios,INSTALACION SIN COSTO EN LOS HOSPITALES DESIGNADOS,instalacion_sin_costo,Documentary,required,,,28289957
+M47,SIE-MIMG-057-2022,Monitor,Monitor,Garantia,GARANTIA TECNICA 24 MESES A PARTIR DE LA ENTREGA RECEPCION,garantia_tecnica,Numeric,ge,24,meses,28289957
+M48,SIE-MIMG-057-2022,Monitor,Monitor,Garantia,MANTENIMIENTO PREVENTIVO CUATRIMESTRAL ... SIN COSTO,mantenimiento_preventivo,Documentary,required,,,28289957
+M49,SIE-MIMG-057-2022,Monitor,Monitor,Garantia,"MANTENIMIENTO CORRECTIVO ... REPUESTOS, PARTES, Y PIEZAS INCLUIDAS",mantenimiento_correctivo,Documentary,required,,,28289957
+M50,SIE-MIMG-057-2022,Monitor,Monitor,Garantia,GARANTIZAR LA DISPONIBILIDAD DE REPUESTOS AL MENOS POR 6 ANOS,repuestos_disponibilidad,Numeric,ge,6,anios,28289957
+M51,SIE-MIMG-057-2022,Monitor,Monitor,Certificaciones,EL EQUIPO DEBE DE SER APROBADO POR LA FDA O CE,cert_fda_ce,Documentary,required,,,28289957
+M52,SIE-MIMG-057-2022,Monitor,Monitor,Certificaciones,"CERTIFICACION CE, ISO 13485 O EQUIVALENTE O SUPERIOR",cert_iso13485,Documentary,required,,,28289957
+M53,SIE-MIMG-057-2022,Monitor,Monitor,Otros parametros,SE DEBERA PRESENTAR EL PERMISO DE FUNCIONAMIENTO VIGENTE,permiso_funcionamiento,Documentary,required,,,28289957
+M54,SIE-MIMG-057-2022,Monitor,Monitor,Otros parametros,COPIA CERTIFICADA ... DE SER DISTRIBUIDOR AUTORIZADO,distribuidor_autorizado,Documentary,required,,,28289957
+H1-01,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,Bolsa de 1000 ml - 1500 ml,capacidad_bolsa,Numeric,range_within,1000;1500,ml,45038321
+H1-02,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,45038321
+H1-03,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,libre de latex,libre_latex,Categorical,required,,,45038321
+H1-04,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,linea total de infusion de 225 cm a 250 cm,longitud_linea,Numeric,range_within,225;250,cm,45038321
+H1-05,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,de PVC grado medico,material,Categorical,contains_all,pvc,,45038321
+H1-06,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,con tapa en extremo superior distal,tapa_distal,Categorical,required,,,45038321
+H1-07,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,con camara cuentagotas transparente,camara_cuentagotas_transparente,Categorical,required,,,45038321
+H1-08,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,regulador de flujo roller,regulador_roller,Categorical,required,,,45038321
+H1-09,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,con segmento de silicon de 8 a 9 cm,segmento_silicona,Numeric,range_within,8;9,cm,45038321
+H1-10,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,clip de seguridad para bomba,clip_seguridad,Categorical,required,,,45038321
+H1-11,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,puerto de inyeccion libre de aguja,puerto_sin_aguja,Categorical,required,,,45038321
+H1-12,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,conector adaptable a la sonda para alimentacion enteral,conector_enteral,Categorical,required,,,45038321
+H1-13,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,esteril,esteril,Categorical,required,,,45038321
+H1-14,SIE-HGSF-2025-058,Bomba de infusion,1-Bolsa nutricion enteral,Especificacion item,descartable,descartable,Categorical,required,,,45038321
+H2-01,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,Poliuretano o PVC grado medico,material,Categorical,contains_any,poliuretano;pvc,,45038321
+H2-02,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,45038321
+H2-03,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,libre de latex,libre_latex,Categorical,required,,,45038321
+H2-04,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,transparente,linea_transparente,Categorical,required,,,45038321
+H2-05,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,linea de 250 cm - 350 cm,longitud_linea,Numeric,range_within,250;350,cm,45038321
+H2-06,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,segmento de bombeo de silicona de 8 a 10 cm,segmento_silicona,Numeric,range_within,8;10,cm,45038321
+H2-07,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,camara de entrada de aire con filtro antibacterial y tapa,entrada_aire_filtro,Categorical,required,,,45038321
+H2-08,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,"camara cuentagotas, transparente",camara_cuentagotas_transparente,Categorical,required,,,45038321
+H2-09,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,regulador de flujo,regulador_flujo,Categorical,required,,,45038321
+H2-10,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,clip de seguridad para la bomba,clip_seguridad,Categorical,required,,,45038321
+H2-11,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,inyector lateral en Y con conector Luer Lock,inyector_y_luer,Categorical,required,,,45038321
+H2-12,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,esteril,esteril,Categorical,required,,,45038321
+H2-13,SIE-HGSF-2025-058,Bomba de infusion,2-Equipo infusion 250-350 cm,Especificacion item,descartable,descartable,Categorical,required,,,45038321
+H3-01,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,Poliuretano,material,Categorical,contains_all,poliuretano,,45038321
+H3-02,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,45038321
+H3-03,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,libre de latex,libre_latex,Categorical,required,,,45038321
+H3-04,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,de color ambar,color_ambar,Categorical,required,,,45038321
+H3-05,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,linea de 250 cm - 350 cm,longitud_linea,Numeric,range_within,250;350,cm,45038321
+H3-06,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,segmento de bombeo de silicona de 8 cm a 10 cm,segmento_silicona,Numeric,range_within,8;10,cm,45038321
+H3-07,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,camara de entrada de aire con filtro antibacterial y tapa,entrada_aire_filtro,Categorical,required,,,45038321
+H3-08,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,"camara cuentagotas, transparente",camara_cuentagotas_transparente,Categorical,required,,,45038321
+H3-09,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,regulador de flujo,regulador_flujo,Categorical,required,,,45038321
+H3-10,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,clip de seguridad para la bomba,clip_seguridad,Categorical,required,,,45038321
+H3-11,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,sin puerto de inyeccion,sin_puerto_inyeccion,Categorical,absent,,,45038321
+H3-12,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,conector Luer Lock,conector_luer,Categorical,required,,,45038321
+H3-13,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,funda fotosensible para cubrir la solucion,funda_fotosensible,Categorical,required,,,45038321
+H3-14,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,esteril,esteril,Categorical,required,,,45038321
+H3-15,SIE-HGSF-2025-058,Bomba de infusion,3-Equipo infusion fotosensible,Especificacion item,descartable,descartable,Categorical,required,,,45038321
+H4-01,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,Poliuretano o PVC grado medico,material,Categorical,contains_any,poliuretano;pvc,,45038321
+H4-02,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,45038321
+H4-03,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,libre de latex,libre_latex,Categorical,required,,,45038321
+H4-04,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,con bureta de 100 ml a 150 ml,capacidad_bureta,Numeric,range_within,100;150,ml,45038321
+H4-05,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,camara entrada de aire con filtro,entrada_aire_filtro,Categorical,required,,,45038321
+H4-06,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,cuentagotas transparente,camara_cuentagotas_transparente,Categorical,required,,,45038321
+H4-07,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,linea de 250 a 300 cm de largo,longitud_linea,Numeric,range_within,250;300,cm,45038321
+H4-08,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,con segmento de silicon de 8 a 10 cm,segmento_silicona,Numeric,range_within,8;10,cm,45038321
+H4-09,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,regulador de flujo roller,regulador_roller,Categorical,required,,,45038321
+H4-10,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,clip de seguridad para bomba,clip_seguridad,Categorical,required,,,45038321
+H4-11,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,inyector lateral en Y con conector Luer- Lock,inyector_y_luer,Categorical,required,,,45038321
+H4-12,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,esteril,esteril,Categorical,required,,,45038321
+H4-13,SIE-HGSF-2025-058,Bomba de infusion,4-Equipo microgotero,Especificacion item,descartable,descartable,Categorical,required,,,45038321
+H5-01,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,Poliuretano o PVC grado medico,material,Categorical,contains_any,poliuretano;pvc,,45038321
+H5-02,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,45038321
+H5-03,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,libre de latex,libre_latex,Categorical,required,,,45038321
+H5-04,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,transparente,linea_transparente,Categorical,required,,,45038321
+H5-05,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,linea total de infusion 270 cm (+/- 20 cm),longitud_linea,Numeric,range_within,250;290,cm,45038321
+H5-06,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,entrada de aire con filtro antibacteriano y tapa,entrada_aire_filtro,Categorical,required,,,45038321
+H5-07,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,filtro de sangre de 200 micras,filtro_sangre,Numeric,range_within,200;200,um,45038321
+H5-08,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,abrazadera de seguridad,abrazadera_seguridad,Categorical,required,,,45038321
+H5-09,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,regulador de flujo roller,regulador_roller,Categorical,required,,,45038321
+H5-10,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,con segmento de bombeo de silicona,segmento_silicona_presente,Categorical,required,,,45038321
+H5-11,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,clip de seguridad para bomba,clip_seguridad,Categorical,required,,,45038321
+H5-12,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,conector Luer Lock,conector_luer,Categorical,required,,,45038321
+H5-13,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,linea de extencion,linea_extension,Categorical,required,,,45038321
+H5-14,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,esteril,esteril,Categorical,required,,,45038321
+H5-15,SIE-HGSF-2025-058,Bomba de infusion,5-Equipo transfusion sanguinea,Especificacion item,descartable,descartable,Categorical,required,,,45038321
+HB-01,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,EQUIPO MINIMO: 250 bombas de infusion volumetrica,bombas_cantidad,Numeric,ge,250,unidades,45038321
+HB-02,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,con 20 torres de monitoreo,torres_cantidad,Numeric,ge,20,unidades,45038321
+HB-03,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,5 perfusores para la administracion de medicacion,perfusores_cantidad,Numeric,ge,5,unidades,45038321
+HB-04,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,26 cables cuatro en uno,cables_4en1_cantidad,Numeric,ge,26,unidades,45038321
+HB-05,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,28 porta sueros con 4 o 5 garruchas y 5 patas,portasueros_cantidad,Numeric,ge,28,unidades,45038321
+HB-06,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,El equipo estara operativo 24 horas al dia,operativo_24h,Functional,required,,,45038321
+HB-07,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,mantenimiento preventivo de acuerdo al fabricante,mantenimiento_preventivo,Documentary,required,,,45038321
+HB-08,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,En caso de parada total la respuesta debera ser en menos de 4 horas,tiempo_respuesta,Numeric,le,4,h,45038321
+HB-09,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,software flexible a programacion de lista de medicamentos,biblioteca_farmacos,Functional,required,,,45038321
+HB-10,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,deben realizar todas las terapias parenterales,terapia_parenteral,Functional,required,,,45038321
+HB-11,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Deben realizar Terapias enterales,terapia_enteral,Functional,required,,,45038321
+HB-12,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,"Flujos de infusion: >0,1ml/h hasta 2500ml/h",flujo_rango,Numeric,range_includes,0.1;2500,ml/h,45038321
+HB-13,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Volumen a infundir: 1ml/h hasta 999ml/h,volumen_rango,Numeric,range_includes,1;999,ml,45038321
+HB-14,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,porcentaje de error +/-5%,precision_flujo,Numeric,le,5,%,45038321
+HB-15,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Seleccion del tiempo para infundir volumen: 00:01 a 99:59h,tiempo_infusion_rango,Numeric,range_includes,0.0167;99.98,h,45038321
+HB-16,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Alarmas audiovisuales con iconos,alarmas_audiovisuales,Functional,required,,,45038321
+HB-17,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,bloqueo de pantalla,bloqueo_pantalla,Functional,required,,,45038321
+HB-18,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,alarma de aire de precision: <=10 ul,deteccion_aire,Numeric,le,10,ul,45038321
+HB-19,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,alarma de presion de oclusion,alarma_oclusion,Functional,required,,,45038321
+HB-20,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,"Otras: error de flujo; puerta (clavija) abierta, bateria baja",alarmas_otras,Functional,contains_all,error de flujo;puerta;bateria baja,,45038321
+HB-21,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Funcion de standby,standby,Functional,required,,,45038321
+HB-22,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Purgado manual o automatico,purgado,Functional,required,,,45038321
+HB-23,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Oclusion de libre flujo al retirar el set,anti_flujo_libre,Functional,required,,,45038321
+HB-24,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,El registro de datos debe tener un minimo de 24 horas,registro_datos,Numeric,ge,24,h,45038321
+HB-25,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,La bateria de la bomba cargada debe durar como minimo quince (15) horas a una velocidad de 25ml/h,bateria_autonomia,Numeric,ge,15,h,45038321
+HB-26,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Peso liviano que permita apilar hasta 16 bombas,apilamiento,Numeric,ge,16,unidades,45038321
+HB-27,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Cada bomba ... debera disponer de cable de poder,cable_poder,Categorical,required,,,45038321
+HB-28,SIE-HGSF-2025-058,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Asa de sujecion incorporada,asa_sujecion,Categorical,required,,,45038321
+C1-01,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,Poliuretano o PVC grado medico,material,Categorical,contains_any,poliuretano;pvc,,36101926
+C1-02,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,36101926
+C1-03,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,libre de latex,libre_latex,Categorical,required,,,36101926
+C1-04,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,transparente,linea_transparente,Categorical,required,,,36101926
+C1-05,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,linea de 250 cm - 350 cm (titulo del item: 250 cm a 300 cm),longitud_linea,Numeric,range_within,250;350,cm,36101926
+C1-06,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,segmento de bombeo de silicona de 8 a 10 cm,segmento_silicona,Numeric,range_within,8;10,cm,36101926
+C1-07,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,camara de entrada de aire con filtro antibacterial y tapa,entrada_aire_filtro,Categorical,required,,,36101926
+C1-08,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,"camara cuentagotas, transparente",camara_cuentagotas_transparente,Categorical,required,,,36101926
+C1-09,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,regulador de flujo,regulador_flujo,Categorical,required,,,36101926
+C1-10,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,clip de seguridad para la bomba,clip_seguridad,Categorical,required,,,36101926
+C1-11,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,inyector lateral en Y,inyector_y_luer,Categorical,required,,,36101926
+C1-12,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,conector Luer Lock,conector_luer,Categorical,required,,,36101926
+C1-13,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,esteril,esteril,Categorical,required,,,36101926
+C1-14,SIE-HGNGC-2023-144,Bomba de infusion,1-Equipo infusion 250-300 cm,Especificacion item,descartable,descartable,Categorical,required,,,36101926
+C2-01,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,Poliuretano,material,Categorical,contains_all,poliuretano,,36101926
+C2-02,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,36101926
+C2-03,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,libre de latex,libre_latex,Categorical,required,,,36101926
+C2-04,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,de color ambar,color_ambar,Categorical,required,,,36101926
+C2-05,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,linea de 250 cm - 350 cm,longitud_linea,Numeric,range_within,250;350,cm,36101926
+C2-06,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,segmento de bombeo de silicona de 8 cm a 10 cm,segmento_silicona,Numeric,range_within,8;10,cm,36101926
+C2-07,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,camara de entrada de aire con filtro antibacterial y tapa,entrada_aire_filtro,Categorical,required,,,36101926
+C2-08,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,"camara cuentagotas, transparente",camara_cuentagotas_transparente,Categorical,required,,,36101926
+C2-09,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,regulador de flujo,regulador_flujo,Categorical,required,,,36101926
+C2-10,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,clip de seguridad para la bomba,clip_seguridad,Categorical,required,,,36101926
+C2-11,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,sin puerto de inyeccion,sin_puerto_inyeccion,Categorical,absent,,,36101926
+C2-12,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,conector Luer Lock,conector_luer,Categorical,required,,,36101926
+C2-13,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,funda fotosensible para cubrir la solucion,funda_fotosensible,Categorical,required,,,36101926
+C2-14,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,esteril,esteril,Categorical,required,,,36101926
+C2-15,SIE-HGNGC-2023-144,Bomba de infusion,2-Equipo infusion fotosensible,Especificacion item,descartable,descartable,Categorical,required,,,36101926
+C3-01,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,PVC grado medico,material,Categorical,contains_all,pvc,,36101926
+C3-02,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,libre de DEHP,libre_dehp,Categorical,required,,,36101926
+C3-03,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,libre de latex,libre_latex,Categorical,required,,,36101926
+C3-04,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,con bureta de 100 ml a 150 ml,capacidad_bureta,Numeric,range_within,100;150,ml,36101926
+C3-05,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,camara entrada de aire con filtro,entrada_aire_filtro,Categorical,required,,,36101926
+C3-06,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,cuentagotas transparente,camara_cuentagotas_transparente,Categorical,required,,,36101926
+C3-07,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,linea de 250 a 300 cm de largo (titulo del item: 300 cm +/- 30 cm),longitud_linea,Numeric,range_within,250;300,cm,36101926
+C3-08,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,con segmento de silicon de 8 a 10 cm,segmento_silicona,Numeric,range_within,8;10,cm,36101926
+C3-09,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,regulador de flujo roller,regulador_roller,Categorical,required,,,36101926
+C3-10,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,clip de seguridad para bomba,clip_seguridad,Categorical,required,,,36101926
+C3-11,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,inyector lateral en Y,inyector_y_luer,Categorical,required,,,36101926
+C3-12,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,esteril,esteril,Categorical,required,,,36101926
+C3-13,SIE-HGNGC-2023-144,Bomba de infusion,3-Equipo microgotero,Especificacion item,descartable,descartable,Categorical,required,,,36101926
+CB-01,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,aparatos volumetricos con tecnologia de infusion peristaltica autoadaptable,tecnologia_peristaltica,Categorical,required,,,36101926
+CB-02,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,sistema de conexion entre si ... alimentados con un (1) solo cable,conexion_un_cable,Functional,required,,,36101926
+CB-03,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,"periodo de duracion de bateria 6 horas +/- 2, a 100 - 150ml/h",bateria_autonomia,Numeric,ge,4,h,36101926
+CB-04,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,un rango de flujo de 0.1-2000 ml/h,flujo_rango,Numeric,range_includes,0.1;2000,ml/h,36101926
+CB-05,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Las bombas deben estar operativas en el momento de la entrega,operativo_entrega,Functional,required,,,36101926
+CB-06,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,Dotacion de un equipo back up en caso de dano o averias,equipo_backup,Documentary,required,,,36101926
+CB-07,SIE-HGNGC-2023-144,Bomba de infusion,B-Bombas (apoyo tecnologico),Especificacion item,"Soporte tecnico 24 horas, los 7 dias de la semana, 365 dias del ano",soporte_24_7,Documentary,required,,,36101926

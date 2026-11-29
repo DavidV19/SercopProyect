@@ -1,0 +1,74 @@
+pair_id,expediente,req_id,item,offer_id,label,evidence_type,evidence_doc,evidence_snippet,categoria,texto_variante
+CS001,CONTRASTE,H1-04,1-Bolsa nutricion enteral,CS-001,COMPLIANT,SINTETICO,CS001,,unidad_equivalente,tubuladura de 2500 mm
+CS002,CONTRASTE,H1-04,1-Bolsa nutricion enteral,CS-002,COMPLIANT,SINTETICO,CS002,,unidad_equivalente,tubuladura de 2.5 m
+CS003,CONTRASTE,H1-04,1-Bolsa nutricion enteral,CS-003,NON_COMPLIANT,SINTETICO,CS003,,violacion_valor,tubuladura de 300cm
+CS004,CONTRASTE,H1-04,1-Bolsa nutricion enteral,CS-004,NON_COMPLIANT,SINTETICO,CS004,,violacion_otra_unidad,tubuladura de 3000 mm
+CS005,CONTRASTE,H1-04,1-Bolsa nutricion enteral,CS-005,NON_COMPLIANT,SINTETICO,CS005,,violacion_valor,tubuladura de 200cm
+CS006,CONTRASTE,H1-01,1-Bolsa nutricion enteral,CS-006,COMPLIANT,SINTETICO,CS006,,unidad_equivalente,de 1.5 L
+CS007,CONTRASTE,H1-01,1-Bolsa nutricion enteral,CS-007,NON_COMPLIANT,SINTETICO,CS007,,violacion_valor,de 2000ml
+CS008,CONTRASTE,H1-01,1-Bolsa nutricion enteral,CS-008,NON_COMPLIANT,SINTETICO,CS008,,violacion_otra_unidad,de 2 L
+CS009,CONTRASTE,H2-05,2-Equipo infusion 250-350 cm,CS-009,COMPLIANT,SINTETICO,CS009,,unidad_equivalente,2850 mm longitud
+CS010,CONTRASTE,H2-05,2-Equipo infusion 250-350 cm,CS-010,COMPLIANT,SINTETICO,CS010,,unidad_equivalente,2.85 m longitud
+CS011,CONTRASTE,H2-05,2-Equipo infusion 250-350 cm,CS-011,NON_COMPLIANT,SINTETICO,CS011,,violacion_valor,380cm longitud
+CS012,CONTRASTE,H2-05,2-Equipo infusion 250-350 cm,CS-012,NON_COMPLIANT,SINTETICO,CS012,,violacion_otra_unidad,3800 mm longitud
+CS013,CONTRASTE,H2-05,2-Equipo infusion 250-350 cm,CS-013,COMPLIANT,SINTETICO,CS013,,limite,350cm longitud
+CS014,CONTRASTE,H2-06,2-Equipo infusion 250-350 cm,CS-014,COMPLIANT,SINTETICO,CS014,,unidad_equivalente,silicona de 100 mm
+CS015,CONTRASTE,H2-06,2-Equipo infusion 250-350 cm,CS-015,NON_COMPLIANT,SINTETICO,CS015,,violacion_valor,silicona de 12cm
+CS016,CONTRASTE,H2-06,2-Equipo infusion 250-350 cm,CS-016,NON_COMPLIANT,SINTETICO,CS016,,violacion_otra_unidad,silicona de 120 mm
+CS017,CONTRASTE,H2-06,2-Equipo infusion 250-350 cm,CS-017,COMPLIANT,SINTETICO,CS017,,unidad_equivalente,silicona de 0.1 m
+CS018,CONTRASTE,H4-04,4-Equipo microgotero,CS-018,COMPLIANT,SINTETICO,CS018,,unidad_equivalente,bureta de 0.15 L
+CS019,CONTRASTE,H4-04,4-Equipo microgotero,CS-019,NON_COMPLIANT,SINTETICO,CS019,,violacion_valor,bureta de 200ml
+CS020,CONTRASTE,H4-04,4-Equipo microgotero,CS-020,NON_COMPLIANT,SINTETICO,CS020,,violacion_valor,bureta de 60 ml
+CS021,CONTRASTE,H4-07,4-Equipo microgotero,CS-021,COMPLIANT,SINTETICO,CS021,,unidad_equivalente,3 m longitud
+CS022,CONTRASTE,H4-07,4-Equipo microgotero,CS-022,NON_COMPLIANT,SINTETICO,CS022,,violacion_valor,320cm longitud
+CS023,CONTRASTE,H4-07,4-Equipo microgotero,CS-023,NON_COMPLIANT,SINTETICO,CS023,,violacion_otra_unidad,3200 mm longitud
+CS024,CONTRASTE,H5-05,5-Equipo transfusion sanguinea,CS-024,COMPLIANT,SINTETICO,CS024,,unidad_equivalente,2.9 m longitud
+CS025,CONTRASTE,H5-05,5-Equipo transfusion sanguinea,CS-025,NON_COMPLIANT,SINTETICO,CS025,,limite,295cm longitud
+CS026,CONTRASTE,H5-05,5-Equipo transfusion sanguinea,CS-026,NON_COMPLIANT,SINTETICO,CS026,,violacion_otra_unidad,2950 mm longitud
+CS027,CONTRASTE,H5-07,5-Equipo transfusion sanguinea,CS-027,COMPLIANT,SINTETICO,CS027,,unidad_equivalente,200 µm
+CS028,CONTRASTE,H5-07,5-Equipo transfusion sanguinea,CS-028,NON_COMPLIANT,SINTETICO,CS028,,violacion_valor,170 micras
+CS029,CONTRASTE,H2-09,2-Equipo infusion 250-350 cm,CS-029,NON_COMPLIANT,SINTETICO,CS029,,negacion,sin regulador de flujo
+CS030,CONTRASTE,H2-09,2-Equipo infusion 250-350 cm,CS-030,NOT_FOUND,SINTETICO,CS030,,omision,"[omitido: regulador de flujo roller, ]"
+CS031,CONTRASTE,H4-09,4-Equipo microgotero,CS-031,NON_COMPLIANT,SINTETICO,CS031,,negacion,no incluye regulador de flujo roller
+CS032,CONTRASTE,H2-10,2-Equipo infusion 250-350 cm,CS-032,NON_COMPLIANT,SINTETICO,CS032,,negacion,protector de espiga sin clip de seguridad
+CS033,CONTRASTE,H2-11,2-Equipo infusion 250-350 cm,CS-033,NON_COMPLIANT,SINTETICO,CS033,,negacion,no cuenta con inyector lateral en Y
+CS034,CONTRASTE,H2-11,2-Equipo infusion 250-350 cm,CS-034,NOT_FOUND,SINTETICO,CS034,,omision,"[omitido: inyector lateral en Y libre de agujas, ]"
+CS035,CONTRASTE,H2-02,2-Equipo infusion 250-350 cm,CS-035,NON_COMPLIANT,SINTETICO,CS035,,polaridad_sin_negacion,con DEHP
+CS036,CONTRASTE,H4-03,4-Equipo microgotero,CS-036,NON_COMPLIANT,SINTETICO,CS036,,polaridad_sin_negacion,contiene látex
+CS037,CONTRASTE,H2-12,2-Equipo infusion 250-350 cm,CS-037,NON_COMPLIANT,SINTETICO,CS037,,negacion,no estéril
+CS038,CONTRASTE,M35,Monitor,CS-038,NON_COMPLIANT,SINTETICO,CS038,,unidad_trampa,Bateria de litio recargable con autonomia de 150 min.
+CS039,CONTRASTE,M35,Monitor,CS-039,NON_COMPLIANT,SINTETICO,CS039,,unidad_trampa,Bateria de litio recargable con autonomia de 240 minutos.
+CS040,CONTRASTE,M35,Monitor,CS-040,COMPLIANT,SINTETICO,CS040,,unidad_equivalente,Bateria de litio recargable con autonomia de 420 min.
+CS041,CONTRASTE,M35,Monitor,CS-041,COMPLIANT,SINTETICO,CS041,,decimal_coma,"Bateria de litio recargable con autonomia de 7,5 horas."
+CS042,CONTRASTE,M35,Monitor,CS-042,NON_COMPLIANT,SINTETICO,CS042,,violacion_valor,Bateria de litio recargable con autonomia de 6 h.
+CS043,CONTRASTE,M35,Monitor,CS-043,COMPLIANT,SINTETICO,CS043,,unidad_equivalente,Bateria de litio recargable con autonomia de 8 hrs.
+CS044,CONTRASTE,M35,Monitor,CS-044,NON_COMPLIANT,SINTETICO,CS044,,numero_en_palabras,Bateria de litio recargable con autonomia de cuatro horas.
+CS045,CONTRASTE,M35,Monitor,CS-045,COMPLIANT,SINTETICO,CS045,,numero_en_palabras,Bateria de litio recargable con autonomia de siete (7) horas.
+CS046,CONTRASTE,M01,Monitor,CS-046,COMPLIANT,SINTETICO,CS046,,limite,"Pantalla LED color de 12""."
+CS047,CONTRASTE,M01,Monitor,CS-047,NON_COMPLIANT,SINTETICO,CS047,,violacion_valor,"Pantalla LED color de 15""."
+CS048,CONTRASTE,M01,Monitor,CS-048,COMPLIANT,SINTETICO,CS048,,unidad_equivalente,Pantalla LED color de 10.4 pulgadas.
+CS049,CONTRASTE,M01,Monitor,CS-049,NON_COMPLIANT,SINTETICO,CS049,,violacion_valor,Pantalla LED color de 8 pulgadas.
+CS050,CONTRASTE,M01,Monitor,CS-050,NON_COMPLIANT,SINTETICO,CS050,,limite,"Pantalla LED color de 12,1""."
+CS051,CONTRASTE,M15,Monitor,CS-051,COMPLIANT,SINTETICO,CS051,,rango,Rango de frecuencia cardiaca: 15 a 300 bpm.
+CS052,CONTRASTE,M15,Monitor,CS-052,NON_COMPLIANT,SINTETICO,CS052,,rango,Rango de frecuencia cardiaca: 20 - 250 lpm.
+CS053,CONTRASTE,M15,Monitor,CS-053,COMPLIANT,SINTETICO,CS053,,rango,Rango de frecuencia cardiaca: 15-350 bpm.
+CS054,CONTRASTE,M15,Monitor,CS-054,NON_COMPLIANT,SINTETICO,CS054,,rango,Rango de frecuencia cardiaca: 30 a 300 bpm.
+CS055,CONTRASTE,M28,Monitor,CS-055,COMPLIANT,SINTETICO,CS055,,tolerancia,SpO2 con precision de +/- 2% (70-100%).
+CS056,CONTRASTE,M28,Monitor,CS-056,NON_COMPLIANT,SINTETICO,CS056,,tolerancia,SpO2 con precision de +/- 3% (70-100%).
+CS057,CONTRASTE,M33,Monitor,CS-057,COMPLIANT,SINTETICO,CS057,,tolerancia,"Temperatura de doble canal, precision +/- 0.1 ºC."
+CS058,CONTRASTE,M33,Monitor,CS-058,NON_COMPLIANT,SINTETICO,CS058,,tolerancia,"Temperatura de doble canal, precision +/- 0.2 ºC."
+CS059,CONTRASTE,M47,Monitor,CS-059,COMPLIANT,SINTETICO,CS059,,limite,Garantia tecnica de 24 meses.
+CS060,CONTRASTE,M47,Monitor,CS-060,COMPLIANT,SINTETICO,CS060,,unidad_equivalente,Garantia tecnica de 2 años.
+CS061,CONTRASTE,M47,Monitor,CS-061,NON_COMPLIANT,SINTETICO,CS061,,violacion_valor,Garantia tecnica de 12 meses.
+CS062,CONTRASTE,M47,Monitor,CS-062,NON_COMPLIANT,SINTETICO,CS062,,violacion_otra_unidad,Garantia tecnica de 1 año.
+CS063,CONTRASTE,M50,Monitor,CS-063,COMPLIANT,SINTETICO,CS063,,violacion_valor,Disponibilidad de repuestos por 10 años.
+CS064,CONTRASTE,M50,Monitor,CS-064,NON_COMPLIANT,SINTETICO,CS064,,violacion_valor,Disponibilidad de repuestos por 5 años.
+CS065,CONTRASTE,M50,Monitor,CS-065,COMPLIANT,SINTETICO,CS065,,unidad_equivalente,Disponibilidad de repuestos por 72 meses.
+CS066,CONTRASTE,M14,Monitor,CS-066,COMPLIANT,SINTETICO,CS066,,conjunto,"Velocidad de ECG seleccionable: 6.25, 12.5, 25 y 50 mm/s."
+CS067,CONTRASTE,M14,Monitor,CS-067,NON_COMPLIANT,SINTETICO,CS067,,conjunto,"Velocidad de ECG seleccionable: 12.5, 25 y 50 mm/s."
+CS068,CONTRASTE,M12,Monitor,CS-068,COMPLIANT,SINTETICO,CS068,,conjunto,"Seleccion de ganancia ECG: x0.125, x0.25, x0.5, x1, x2, auto."
+CS069,CONTRASTE,M12,Monitor,CS-069,NON_COMPLIANT,SINTETICO,CS069,,conjunto,"Seleccion de ganancia ECG: x0.25, x0.5, x1, x2."
+CS070,CONTRASTE,M04,Monitor,CS-070,NOT_FOUND,SINTETICO,CS070,,omision,Conectividad: Wi-Fi integrado.
+CS071,CONTRASTE,M04,Monitor,CS-071,NON_COMPLIANT,SINTETICO,CS071,,negacion,"Conectividad Wi-Fi integrada, sin puerto LAN."
+CS072,CONTRASTE,M20,Monitor,CS-072,NON_COMPLIANT,SINTETICO,CS072,,negacion,No cuenta con alarma de apnea.
+CS073,CONTRASTE,M20,Monitor,CS-073,COMPLIANT,SINTETICO,CS073,,mencion,Alarma de apnea configurable.

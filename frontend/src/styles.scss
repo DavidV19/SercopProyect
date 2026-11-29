@@ -1,4 +1,32 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --navy: #123a63;
+  --blue: #168bd2;
+  --pale: #eaf7ff;
+  --bg: #f6f9fc;
+  --text: #243447;
+  --muted: #6b7d90;
+  --border: #dce6ef;
+  --green: #20a67a;
+  --amber: #e6a23c;
+  --red: #d9534f;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
 }

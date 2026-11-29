@@ -1,0 +1,1046 @@
+{
+  "piloto": [
+    {
+      "system": "B1 Lexical + Rule-Based",
+      "n": 554,
+      "accuracy": 0.648014440433213,
+      "macro_f1": 0.32849490538573506,
+      "precision_macro": 0.34329958440180386,
+      "recall_macro": 0.38340590227382676,
+      "recall_nc": 0.0,
+      "precision_nc": 0.0,
+      "fn_nc": 4.0,
+      "n_nc": 4.0,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.15207103526712284,
+        0.6269879075924407
+      ],
+      "accuracy_ci": [
+        0.28199052132701424,
+        0.8395660199994551
+      ],
+      "recall_nc_ci_wilson": [
+        0.0,
+        0.48990002040399916
+      ],
+      "note": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "n": 554,
+      "accuracy": 0.5505415162454874,
+      "macro_f1": 0.3047015689916765,
+      "precision_macro": 0.32689065933808475,
+      "recall_macro": 0.4010996210288663,
+      "recall_nc": 0.25,
+      "precision_nc": 0.08333333333333333,
+      "fn_nc": 3.0,
+      "n_nc": 4.0,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.22076650934929942,
+        0.4921632234846343
+      ],
+      "accuracy_ci": [
+        0.2889810426540284,
+        0.6924379898822013
+      ],
+      "recall_nc_ci_wilson": [
+        0.045586062644636216,
+        0.6993639475573634
+      ],
+      "note": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "n": 554,
+      "accuracy": 0.4927797833935018,
+      "macro_f1": 0.16605839416058393,
+      "precision_macro": 0.17148241206030151,
+      "recall_macro": 0.16096698113207547,
+      "recall_nc": 0.0,
+      "precision_nc": 0.0,
+      "fn_nc": 4.0,
+      "n_nc": 4.0,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.09573980618437687,
+        0.26876371989224757
+      ],
+      "accuracy_ci": [
+        0.2014218009478673,
+        0.6530898340644669
+      ],
+      "recall_nc_ci_wilson": [
+        0.0,
+        0.48990002040399916
+      ],
+      "note": NaN
+    },
+    {
+      "system": "B4 Generic RAG",
+      "n": 554,
+      "accuracy": NaN,
+      "macro_f1": NaN,
+      "precision_macro": NaN,
+      "recall_macro": NaN,
+      "recall_nc": NaN,
+      "precision_nc": NaN,
+      "fn_nc": NaN,
+      "n_nc": NaN,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": NaN,
+      "accuracy_ci": NaN,
+      "recall_nc_ci_wilson": NaN,
+      "note": "NO EJECUTADO: requiere ANTHROPIC_API_KEY (codigo en tendervision/baselines.py)"
+    },
+    {
+      "system": "TenderVision (Full)",
+      "n": 554,
+      "accuracy": 0.9981949458483754,
+      "macro_f1": 0.9986410108266974,
+      "precision_macro": 0.9978813559322034,
+      "recall_macro": 0.9994103773584906,
+      "recall_nc": 1.0,
+      "precision_nc": 1.0,
+      "fn_nc": 0.0,
+      "n_nc": 4.0,
+      "coverage": 0.983754512635379,
+      "accuracy_auto": 0.998165137614679,
+      "human_review": 9.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.9956075070306672,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9945848375451264,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.5100999795960008,
+        1.0
+      ],
+      "note": NaN
+    },
+    {
+      "system": "Full - Deterministic Numeric Reasoning",
+      "n": 554,
+      "accuracy": 0.9981949458483754,
+      "macro_f1": 0.9986410108266974,
+      "precision_macro": 0.9978813559322034,
+      "recall_macro": 0.9994103773584906,
+      "recall_nc": 1.0,
+      "precision_nc": 1.0,
+      "fn_nc": 0.0,
+      "n_nc": 4.0,
+      "coverage": 0.983754512635379,
+      "accuracy_auto": 0.998165137614679,
+      "human_review": 9.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.9956075070306672,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9945848375451264,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.5100999795960008,
+        1.0
+      ],
+      "note": NaN
+    },
+    {
+      "system": "Full - Dense Retrieval",
+      "n": 554,
+      "accuracy": 0.9981949458483754,
+      "macro_f1": 0.9986410108266974,
+      "precision_macro": 0.9978813559322034,
+      "recall_macro": 0.9994103773584906,
+      "recall_nc": 1.0,
+      "precision_nc": 1.0,
+      "fn_nc": 0.0,
+      "n_nc": 4.0,
+      "coverage": 0.983754512635379,
+      "accuracy_auto": 0.998165137614679,
+      "human_review": 9.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.9956075070306672,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9945848375451264,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.5100999795960008,
+        1.0
+      ],
+      "note": NaN
+    },
+    {
+      "system": "Full - Document/Layout Information",
+      "n": 554,
+      "accuracy": 0.9566787003610109,
+      "macro_f1": 0.5345497891069138,
+      "precision_macro": 0.5291169315768858,
+      "recall_macro": 0.5445946218351878,
+      "recall_nc": 0.25,
+      "precision_nc": 0.16666666666666666,
+      "fn_nc": 3.0,
+      "n_nc": 4.0,
+      "coverage": 1.0,
+      "accuracy_auto": 0.9566787003610109,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.25,
+      "false_alarms": 5.0,
+      "macro_f1_ci": [
+        0.5190119714911514,
+        0.7696294133264713
+      ],
+      "accuracy_ci": [
+        0.9133574007220217,
+        0.9849498327759197
+      ],
+      "recall_nc_ci_wilson": [
+        0.045586062644636216,
+        0.6993639475573634
+      ],
+      "note": NaN
+    },
+    {
+      "system": "Full - Requirement-Type Reasoning",
+      "n": 554,
+      "accuracy": 0.5794223826714802,
+      "macro_f1": 0.3286815471149359,
+      "precision_macro": 0.36239897566565427,
+      "recall_macro": 0.5560141509433962,
+      "recall_nc": 0.75,
+      "precision_nc": 0.03896103896103896,
+      "fn_nc": 1.0,
+      "n_nc": 4.0,
+      "coverage": 1.0,
+      "accuracy_auto": 0.5794223826714802,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.75,
+      "false_alarms": 74.0,
+      "macro_f1_ci": [
+        0.20534740480157995,
+        0.5904736815983079
+      ],
+      "accuracy_ci": [
+        0.26540284360189575,
+        0.7514797507788156
+      ],
+      "recall_nc_ci_wilson": [
+        0.30063605244263664,
+        0.9544139373553638
+      ],
+      "note": NaN
+    },
+    {
+      "system": "Full - Abstention Mechanism",
+      "n": 554,
+      "accuracy": 0.9981949458483754,
+      "macro_f1": 0.9986410108266974,
+      "precision_macro": 0.9978813559322034,
+      "recall_macro": 0.9994103773584906,
+      "recall_nc": 1.0,
+      "precision_nc": 1.0,
+      "fn_nc": 0.0,
+      "n_nc": 4.0,
+      "coverage": 1.0,
+      "accuracy_auto": 0.9981949458483754,
+      "human_review": 0.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.9956075070306672,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9945848375451264,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.5100999795960008,
+        1.0
+      ],
+      "note": NaN
+    }
+  ],
+  "estratificado": [
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "familia",
+      "valor": "Bomba de infusion",
+      "n": 392,
+      "accuracy": 0.9974489795918368,
+      "macro_f1": 0.9979561694143947,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "familia",
+      "valor": "Monitor",
+      "n": 162,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": 1.0
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "type",
+      "valor": "Categorical",
+      "n": 285,
+      "accuracy": 0.9964912280701754,
+      "macro_f1": 0.9860365469439194,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "type",
+      "valor": "Documentary",
+      "n": 28,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "type",
+      "valor": "Functional",
+      "n": 80,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "type",
+      "valor": "Numeric",
+      "n": 161,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": 1.0
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "evidence_type",
+      "valor": "AUSENTE",
+      "n": 117,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "evidence_type",
+      "valor": "COPIA_LITERAL",
+      "n": 210,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_EXPLICITO",
+      "n": 22,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": 1.0
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_GLOBAL",
+      "n": 96,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_IMPLICITO",
+      "n": 44,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "TenderVision (Full)",
+      "estrato": "evidence_type",
+      "valor": "DIRECTA",
+      "n": 65,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.995575221238938,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "familia",
+      "valor": "Bomba de infusion",
+      "n": 392,
+      "accuracy": 0.7244897959183674,
+      "macro_f1": 0.4885957483457017,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "familia",
+      "valor": "Monitor",
+      "n": 162,
+      "accuracy": 0.12962962962962962,
+      "macro_f1": 0.20699815837937385,
+      "recall_nc": 0.25
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "type",
+      "valor": "Categorical",
+      "n": 285,
+      "accuracy": 0.5368421052631579,
+      "macro_f1": 0.26800407230001505,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "type",
+      "valor": "Documentary",
+      "n": 28,
+      "accuracy": 0.6428571428571429,
+      "macro_f1": 0.4024767801857585,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "type",
+      "valor": "Functional",
+      "n": 80,
+      "accuracy": 0.5625,
+      "macro_f1": 0.3847506042627994,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "type",
+      "valor": "Numeric",
+      "n": 161,
+      "accuracy": 0.5527950310559007,
+      "macro_f1": 0.4251089324618736,
+      "recall_nc": 0.25
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "evidence_type",
+      "valor": "AUSENTE",
+      "n": 117,
+      "accuracy": 0.8803418803418803,
+      "macro_f1": 0.9363636363636364,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "evidence_type",
+      "valor": "COPIA_LITERAL",
+      "n": 210,
+      "accuracy": 0.6761904761904762,
+      "macro_f1": 0.8068181818181819,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_EXPLICITO",
+      "n": 22,
+      "accuracy": 0.7272727272727273,
+      "macro_f1": 0.41111111111111115,
+      "recall_nc": 0.25
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_GLOBAL",
+      "n": 96,
+      "accuracy": 0.020833333333333332,
+      "macro_f1": 0.04081632653061225,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_IMPLICITO",
+      "n": 44,
+      "accuracy": 0.06818181818181818,
+      "macro_f1": 0.1276595744680851,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "estrato": "evidence_type",
+      "valor": "DIRECTA",
+      "n": 65,
+      "accuracy": 0.6,
+      "macro_f1": 0.38613861386138615,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "familia",
+      "valor": "Bomba de infusion",
+      "n": 392,
+      "accuracy": 0.6785714285714286,
+      "macro_f1": 0.2699137493658042,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "familia",
+      "valor": "Monitor",
+      "n": 162,
+      "accuracy": 0.043209876543209874,
+      "macro_f1": 0.02828282828282828,
+      "recall_nc": 0.0
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "type",
+      "valor": "Categorical",
+      "n": 285,
+      "accuracy": 0.7719298245614035,
+      "macro_f1": 0.29042904290429045,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "type",
+      "valor": "Documentary",
+      "n": 28,
+      "accuracy": 0.25,
+      "macro_f1": 0.13333333333333333,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "type",
+      "valor": "Functional",
+      "n": 80,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "type",
+      "valor": "Numeric",
+      "n": 161,
+      "accuracy": 0.2857142857142857,
+      "macro_f1": 0.15181518151815182,
+      "recall_nc": 0.0
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "evidence_type",
+      "valor": "AUSENTE",
+      "n": 117,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "evidence_type",
+      "valor": "COPIA_LITERAL",
+      "n": 210,
+      "accuracy": 0.9952380952380953,
+      "macro_f1": 0.9976133651551313,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_EXPLICITO",
+      "n": 22,
+      "accuracy": 0.3181818181818182,
+      "macro_f1": 0.18666666666666668,
+      "recall_nc": 0.0
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_GLOBAL",
+      "n": 96,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "evidence_type",
+      "valor": "DICTAMEN_IMPLICITO",
+      "n": 44,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "recall_nc": NaN
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "estrato": "evidence_type",
+      "valor": "DIRECTA",
+      "n": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.4672131147540984,
+      "recall_nc": NaN
+    }
+  ],
+  "contraste": [
+    {
+      "system": "TenderVision (Full)",
+      "n": 73,
+      "accuracy": 0.958904109589041,
+      "macro_f1": 0.898358721304441,
+      "precision_macro": 0.8555555555555556,
+      "recall_macro": 0.975609756097561,
+      "recall_nc": 0.926829268292683,
+      "precision_nc": 1.0,
+      "fn_nc": 3,
+      "n_nc": 41,
+      "coverage": 1.0,
+      "accuracy_auto": 0.958904109589041,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.926829268292683,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.7634427022841657,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9041095890410958,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.8057225998278871,
+        0.9748026267474359
+      ]
+    },
+    {
+      "system": "Full - Deterministic Numeric Reasoning",
+      "n": 73,
+      "accuracy": 0.547945205479452,
+      "macro_f1": 0.5760720018344415,
+      "precision_macro": 0.6944444444444445,
+      "recall_macro": 0.7317073170731708,
+      "recall_nc": 0.1951219512195122,
+      "precision_nc": 1.0,
+      "fn_nc": 33,
+      "n_nc": 41,
+      "coverage": 1.0,
+      "accuracy_auto": 0.547945205479452,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.1951219512195122,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.4123613503260015,
+        0.6949378597592883
+      ],
+      "accuracy_ci": [
+        0.4246575342465753,
+        0.6575342465753424
+      ],
+      "recall_nc_ci_wilson": [
+        0.1023431574920593,
+        0.34013882352556724
+      ]
+    },
+    {
+      "system": "Full - Dense Retrieval",
+      "n": 73,
+      "accuracy": 0.958904109589041,
+      "macro_f1": 0.898358721304441,
+      "precision_macro": 0.8555555555555556,
+      "recall_macro": 0.975609756097561,
+      "recall_nc": 0.926829268292683,
+      "precision_nc": 1.0,
+      "fn_nc": 3,
+      "n_nc": 41,
+      "coverage": 1.0,
+      "accuracy_auto": 0.958904109589041,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.926829268292683,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.7634427022841657,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9041095890410958,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.8057225998278871,
+        0.9748026267474359
+      ]
+    },
+    {
+      "system": "Full - Document/Layout Information",
+      "n": 73,
+      "accuracy": 0.958904109589041,
+      "macro_f1": 0.898358721304441,
+      "precision_macro": 0.8555555555555556,
+      "recall_macro": 0.975609756097561,
+      "recall_nc": 0.926829268292683,
+      "precision_nc": 1.0,
+      "fn_nc": 3,
+      "n_nc": 41,
+      "coverage": 1.0,
+      "accuracy_auto": 0.958904109589041,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.926829268292683,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.7634427022841657,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9041095890410958,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.8057225998278871,
+        0.9748026267474359
+      ]
+    },
+    {
+      "system": "Full - Requirement-Type Reasoning",
+      "n": 73,
+      "accuracy": 0.3561643835616438,
+      "macro_f1": 0.3260968879630137,
+      "precision_macro": 0.4920216362407032,
+      "recall_macro": 0.4678067470329876,
+      "recall_nc": 0.21951219512195122,
+      "precision_nc": 0.9,
+      "fn_nc": 32,
+      "n_nc": 41,
+      "coverage": 1.0,
+      "accuracy_auto": 0.3561643835616438,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.21951219512195122,
+      "false_alarms": 1.0,
+      "macro_f1_ci": [
+        0.23097934541807297,
+        0.4422387997298427
+      ],
+      "accuracy_ci": [
+        0.2465753424657534,
+        0.4657534246575342
+      ],
+      "recall_nc_ci_wilson": [
+        0.12003040155386345,
+        0.36705302098235293
+      ]
+    },
+    {
+      "system": "Full - Abstention Mechanism",
+      "n": 73,
+      "accuracy": 0.958904109589041,
+      "macro_f1": 0.898358721304441,
+      "precision_macro": 0.8555555555555556,
+      "recall_macro": 0.975609756097561,
+      "recall_nc": 0.926829268292683,
+      "precision_nc": 1.0,
+      "fn_nc": 3,
+      "n_nc": 41,
+      "coverage": 1.0,
+      "accuracy_auto": 0.958904109589041,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.926829268292683,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.7634427022841657,
+        1.0
+      ],
+      "accuracy_ci": [
+        0.9041095890410958,
+        1.0
+      ],
+      "recall_nc_ci_wilson": [
+        0.8057225998278871,
+        0.9748026267474359
+      ]
+    },
+    {
+      "system": "B1 Lexical + Rule-Based",
+      "n": 73,
+      "accuracy": 0.2876712328767123,
+      "macro_f1": 0.27231624357059897,
+      "precision_macro": 0.3953216374269006,
+      "recall_macro": 0.40360713951967103,
+      "recall_nc": 0.2682926829268293,
+      "precision_nc": 0.7333333333333333,
+      "fn_nc": 30,
+      "n_nc": 41,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.18025874729537325,
+        0.3905734167670258
+      ],
+      "accuracy_ci": [
+        0.1917808219178082,
+        0.3972602739726027
+      ],
+      "recall_nc_ci_wilson": [
+        0.15694805281336685,
+        0.41933825276002934
+      ]
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "n": 73,
+      "accuracy": 0.4383561643835616,
+      "macro_f1": 0.3939963545226703,
+      "precision_macro": 0.5134920634920636,
+      "recall_macro": 0.5233155779833659,
+      "recall_nc": 0.3170731707317073,
+      "precision_nc": 0.8666666666666667,
+      "fn_nc": 28,
+      "n_nc": 41,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.2891551961040425,
+        0.5300208855472012
+      ],
+      "accuracy_ci": [
+        0.3150684931506849,
+        0.5616438356164384
+      ],
+      "recall_nc_ci_wilson": [
+        0.19564433205311735,
+        0.4698448565574586
+      ]
+    },
+    {
+      "system": "B3 Dense Retrieval + Classifier",
+      "n": 73,
+      "accuracy": 0.0410958904109589,
+      "macro_f1": 0.038492381716118684,
+      "precision_macro": 0.1787878787878788,
+      "recall_macro": 0.23035230352303523,
+      "recall_nc": 0.024390243902439025,
+      "precision_nc": 0.5,
+      "fn_nc": 40,
+      "n_nc": 41,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.0,
+        0.08613771733893925
+      ],
+      "accuracy_ci": [
+        0.0,
+        0.0958904109589041
+      ],
+      "recall_nc_ci_wilson": [
+        0.004318420270716478,
+        0.12595347011678087
+      ]
+    }
+  ],
+  "recuperacion": [
+    {
+      "config": "R1 BM25 (texto plano)",
+      "Recall@1": 0.4279176201372998,
+      "Recall@3": 0.6521739130434783,
+      "Recall@5": 0.7070938215102975,
+      "MRR": 0.5420653081980313,
+      "n": 437
+    },
+    {
+      "config": "R2 TF-IDF coseno (texto plano)",
+      "Recall@1": 0.2951945080091533,
+      "Recall@3": 0.4439359267734554,
+      "Recall@5": 0.5469107551487414,
+      "MRR": 0.39541244415386295,
+      "n": 437
+    },
+    {
+      "config": "R3 Denso LSA (texto plano)",
+      "Recall@1": 0.18993135011441648,
+      "Recall@3": 0.37528604118993136,
+      "Recall@5": 0.4965675057208238,
+      "MRR": 0.3218017870763866,
+      "n": 437
+    },
+    {
+      "config": "R4 Hibrido RRF + expansion (texto plano)",
+      "Recall@1": 0.3157894736842105,
+      "Recall@3": 0.5606407322654462,
+      "Recall@5": 0.6475972540045767,
+      "MRR": 0.45534215974719405,
+      "n": 437
+    },
+    {
+      "config": "R5 Hibrido + estructura documental",
+      "Recall@1": 0.7848970251716247,
+      "Recall@3": 0.8672768878718535,
+      "Recall@5": 0.9176201372997712,
+      "MRR": 0.8416766554066325,
+      "n": 437
+    },
+    {
+      "config": "R6 TenderVision: hibrido + estructura + rerank por caracteristica",
+      "Recall@1": 0.7940503432494279,
+      "Recall@3": 0.8649885583524027,
+      "Recall@5": 0.9176201372997712,
+      "MRR": 0.8455668155896989,
+      "n": 437
+    },
+    {
+      "config": "R6b sin denso: BM25 + estructura + rerank",
+      "Recall@1": 0.6910755148741419,
+      "Recall@3": 0.8787185354691075,
+      "Recall@5": 0.9061784897025171,
+      "MRR": 0.8046338672768879,
+      "n": 437
+    }
+  ],
+  "extraccion": [
+    {
+      "expediente": "SIE-HGNGC-2023-144",
+      "gold": 49,
+      "extraidos": 49,
+      "tp": 44,
+      "fp": 5,
+      "fn": 5,
+      "precision": 0.8979591836734694,
+      "recall": 0.8979591836734694,
+      "f1": 0.8979591836734694,
+      "numericos_emparejados": 9,
+      "exactitud_operador_valor": 0.8888888888888888
+    },
+    {
+      "expediente": "SIE-HGSF-2025-058",
+      "gold": 98,
+      "extraidos": 122,
+      "tp": 86,
+      "fp": 36,
+      "fn": 12,
+      "precision": 0.7049180327868853,
+      "recall": 0.8775510204081632,
+      "f1": 0.7818181818181819,
+      "numericos_emparejados": 18,
+      "exactitud_operador_valor": 0.8888888888888888
+    },
+    {
+      "expediente": "SIE-MIMG-057-2022",
+      "gold": 54,
+      "extraidos": 46,
+      "tp": 46,
+      "fp": 0,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.8518518518518519,
+      "f1": 0.92,
+      "numericos_emparejados": 15,
+      "exactitud_operador_valor": 0.7333333333333333
+    },
+    {
+      "expediente": "TOTAL",
+      "gold": 201,
+      "extraidos": 217,
+      "tp": 176,
+      "fp": 41,
+      "fn": 25,
+      "precision": 0.8110599078341014,
+      "recall": 0.8756218905472637,
+      "f1": 0.8421052631578947,
+      "numericos_emparejados": 42,
+      "exactitud_operador_valor": 0.8333333333333334
+    }
+  ],
+  "errores_full": [
+    {
+      "conjunto": "piloto",
+      "pair_id": "P0477",
+      "req_id": "H2-07",
+      "offer_id": "HGSF-FRESENIUS",
+      "gold": "COMPLIANT",
+      "pred": "NOT_FOUND",
+      "regla": "no_encontrado",
+      "normalizacion": "no se localizo evidencia de la caracteristica",
+      "evidencia": "",
+      "variante": ""
+    },
+    {
+      "conjunto": "contraste",
+      "pair_id": "CS035",
+      "req_id": "H2-02",
+      "offer_id": "CS-035",
+      "gold": "NON_COMPLIANT",
+      "pred": "NOT_FOUND",
+      "regla": "no_encontrado",
+      "normalizacion": "no se localizo evidencia de la caracteristica",
+      "evidencia": "",
+      "variante": "con DEHP"
+    },
+    {
+      "conjunto": "contraste",
+      "pair_id": "CS036",
+      "req_id": "H4-03",
+      "offer_id": "CS-036",
+      "gold": "NON_COMPLIANT",
+      "pred": "NOT_FOUND",
+      "regla": "no_encontrado",
+      "normalizacion": "no se localizo evidencia de la caracteristica",
+      "evidencia": "",
+      "variante": "contiene látex"
+    },
+    {
+      "conjunto": "contraste",
+      "pair_id": "CS037",
+      "req_id": "H2-12",
+      "offer_id": "CS-037",
+      "gold": "NON_COMPLIANT",
+      "pred": "COMPLIANT",
+      "regla": "mencion",
+      "normalizacion": "caracteristica declarada",
+      "evidencia": " conector luer lock, libre de latex, no esteril, descartable.",
+      "variante": "no estéril"
+    }
+  ]
+}

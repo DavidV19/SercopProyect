@@ -1,0 +1,43 @@
+{
+  "n": 149,
+  "acuerdo_observado": 0.5436241610738255,
+  "kappa": 0.18078913324708934,
+  "objetivo": "kappa >= 0.80",
+  "cumple_objetivo": false,
+  "matriz": [
+    [
+      71,
+      1,
+      30,
+      23
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      6
+    ]
+  ],
+  "etiquetas": [
+    "COMPLIANT",
+    "NON_COMPLIANT",
+    "NOT_FOUND",
+    "AMBIGUOUS"
+  ],
+  "kappa_Categorical": 0.11153846153846148,
+  "kappa_Documentary": 0.2222222222222221,
+  "kappa_Functional": -0.03125,
+  "kappa_Numeric": 0.1660201706749419
+}

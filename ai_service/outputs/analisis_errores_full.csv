@@ -1,0 +1,5 @@
+conjunto,pair_id,req_id,offer_id,gold,pred,regla,normalizacion,evidencia,variante
+piloto,P0477,H2-07,HGSF-FRESENIUS,COMPLIANT,NOT_FOUND,no_encontrado,no se localizo evidencia de la caracteristica,,
+contraste,CS035,H2-02,CS-035,NON_COMPLIANT,NOT_FOUND,no_encontrado,no se localizo evidencia de la caracteristica,,con DEHP
+contraste,CS036,H4-03,CS-036,NON_COMPLIANT,NOT_FOUND,no_encontrado,no se localizo evidencia de la caracteristica,,contiene látex
+contraste,CS037,H2-12,CS-037,NON_COMPLIANT,COMPLIANT,mencion,caracteristica declarada," conector luer lock, libre de latex, no esteril, descartable.",no estéril

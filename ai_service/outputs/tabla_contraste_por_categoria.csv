@@ -1,0 +1,127 @@
+system,categoria,n,accuracy
+TenderVision (Full),conjunto,4,1.0
+TenderVision (Full),decimal_coma,1,1.0
+TenderVision (Full),limite,5,1.0
+TenderVision (Full),mencion,1,1.0
+TenderVision (Full),negacion,7,0.8571428571428571
+TenderVision (Full),numero_en_palabras,2,1.0
+TenderVision (Full),omision,3,1.0
+TenderVision (Full),polaridad_sin_negacion,2,0.0
+TenderVision (Full),rango,4,1.0
+TenderVision (Full),tolerancia,4,1.0
+TenderVision (Full),unidad_equivalente,16,1.0
+TenderVision (Full),unidad_trampa,2,1.0
+TenderVision (Full),violacion_otra_unidad,7,1.0
+TenderVision (Full),violacion_valor,15,1.0
+Full - Deterministic Numeric Reasoning,conjunto,4,1.0
+Full - Deterministic Numeric Reasoning,decimal_coma,1,1.0
+Full - Deterministic Numeric Reasoning,limite,5,0.6
+Full - Deterministic Numeric Reasoning,mencion,1,1.0
+Full - Deterministic Numeric Reasoning,negacion,7,0.8571428571428571
+Full - Deterministic Numeric Reasoning,numero_en_palabras,2,0.5
+Full - Deterministic Numeric Reasoning,omision,3,1.0
+Full - Deterministic Numeric Reasoning,polaridad_sin_negacion,2,0.0
+Full - Deterministic Numeric Reasoning,rango,4,0.5
+Full - Deterministic Numeric Reasoning,tolerancia,4,0.5
+Full - Deterministic Numeric Reasoning,unidad_equivalente,16,1.0
+Full - Deterministic Numeric Reasoning,unidad_trampa,2,0.0
+Full - Deterministic Numeric Reasoning,violacion_otra_unidad,7,0.0
+Full - Deterministic Numeric Reasoning,violacion_valor,15,0.06666666666666667
+Full - Dense Retrieval,conjunto,4,1.0
+Full - Dense Retrieval,decimal_coma,1,1.0
+Full - Dense Retrieval,limite,5,1.0
+Full - Dense Retrieval,mencion,1,1.0
+Full - Dense Retrieval,negacion,7,0.8571428571428571
+Full - Dense Retrieval,numero_en_palabras,2,1.0
+Full - Dense Retrieval,omision,3,1.0
+Full - Dense Retrieval,polaridad_sin_negacion,2,0.0
+Full - Dense Retrieval,rango,4,1.0
+Full - Dense Retrieval,tolerancia,4,1.0
+Full - Dense Retrieval,unidad_equivalente,16,1.0
+Full - Dense Retrieval,unidad_trampa,2,1.0
+Full - Dense Retrieval,violacion_otra_unidad,7,1.0
+Full - Dense Retrieval,violacion_valor,15,1.0
+Full - Document/Layout Information,conjunto,4,1.0
+Full - Document/Layout Information,decimal_coma,1,1.0
+Full - Document/Layout Information,limite,5,1.0
+Full - Document/Layout Information,mencion,1,1.0
+Full - Document/Layout Information,negacion,7,0.8571428571428571
+Full - Document/Layout Information,numero_en_palabras,2,1.0
+Full - Document/Layout Information,omision,3,1.0
+Full - Document/Layout Information,polaridad_sin_negacion,2,0.0
+Full - Document/Layout Information,rango,4,1.0
+Full - Document/Layout Information,tolerancia,4,1.0
+Full - Document/Layout Information,unidad_equivalente,16,1.0
+Full - Document/Layout Information,unidad_trampa,2,1.0
+Full - Document/Layout Information,violacion_otra_unidad,7,1.0
+Full - Document/Layout Information,violacion_valor,15,1.0
+Full - Requirement-Type Reasoning,conjunto,4,0.5
+Full - Requirement-Type Reasoning,decimal_coma,1,0.0
+Full - Requirement-Type Reasoning,limite,5,0.4
+Full - Requirement-Type Reasoning,mencion,1,1.0
+Full - Requirement-Type Reasoning,negacion,7,0.8571428571428571
+Full - Requirement-Type Reasoning,numero_en_palabras,2,0.5
+Full - Requirement-Type Reasoning,omision,3,0.6666666666666666
+Full - Requirement-Type Reasoning,polaridad_sin_negacion,2,0.5
+Full - Requirement-Type Reasoning,rango,4,0.5
+Full - Requirement-Type Reasoning,tolerancia,4,0.5
+Full - Requirement-Type Reasoning,unidad_equivalente,16,0.25
+Full - Requirement-Type Reasoning,unidad_trampa,2,0.0
+Full - Requirement-Type Reasoning,violacion_otra_unidad,7,0.0
+Full - Requirement-Type Reasoning,violacion_valor,15,0.2
+Full - Abstention Mechanism,conjunto,4,1.0
+Full - Abstention Mechanism,decimal_coma,1,1.0
+Full - Abstention Mechanism,limite,5,1.0
+Full - Abstention Mechanism,mencion,1,1.0
+Full - Abstention Mechanism,negacion,7,0.8571428571428571
+Full - Abstention Mechanism,numero_en_palabras,2,1.0
+Full - Abstention Mechanism,omision,3,1.0
+Full - Abstention Mechanism,polaridad_sin_negacion,2,0.0
+Full - Abstention Mechanism,rango,4,1.0
+Full - Abstention Mechanism,tolerancia,4,1.0
+Full - Abstention Mechanism,unidad_equivalente,16,1.0
+Full - Abstention Mechanism,unidad_trampa,2,1.0
+Full - Abstention Mechanism,violacion_otra_unidad,7,1.0
+Full - Abstention Mechanism,violacion_valor,15,1.0
+B1 Lexical + Rule-Based,conjunto,4,0.5
+B1 Lexical + Rule-Based,decimal_coma,1,0.0
+B1 Lexical + Rule-Based,limite,5,0.4
+B1 Lexical + Rule-Based,mencion,1,1.0
+B1 Lexical + Rule-Based,negacion,7,0.0
+B1 Lexical + Rule-Based,numero_en_palabras,2,0.0
+B1 Lexical + Rule-Based,omision,3,0.6666666666666666
+B1 Lexical + Rule-Based,polaridad_sin_negacion,2,0.0
+B1 Lexical + Rule-Based,rango,4,0.75
+B1 Lexical + Rule-Based,tolerancia,4,0.0
+B1 Lexical + Rule-Based,unidad_equivalente,16,0.0625
+B1 Lexical + Rule-Based,unidad_trampa,2,0.0
+B1 Lexical + Rule-Based,violacion_otra_unidad,7,0.2857142857142857
+B1 Lexical + Rule-Based,violacion_valor,15,0.5333333333333333
+B2 TF-IDF/BM25 + Numeric Rules,conjunto,4,0.5
+B2 TF-IDF/BM25 + Numeric Rules,decimal_coma,1,1.0
+B2 TF-IDF/BM25 + Numeric Rules,limite,5,0.6
+B2 TF-IDF/BM25 + Numeric Rules,mencion,1,1.0
+B2 TF-IDF/BM25 + Numeric Rules,negacion,7,0.0
+B2 TF-IDF/BM25 + Numeric Rules,numero_en_palabras,2,1.0
+B2 TF-IDF/BM25 + Numeric Rules,omision,3,0.6666666666666666
+B2 TF-IDF/BM25 + Numeric Rules,polaridad_sin_negacion,2,0.0
+B2 TF-IDF/BM25 + Numeric Rules,rango,4,0.5
+B2 TF-IDF/BM25 + Numeric Rules,tolerancia,4,0.5
+B2 TF-IDF/BM25 + Numeric Rules,unidad_equivalente,16,0.375
+B2 TF-IDF/BM25 + Numeric Rules,unidad_trampa,2,1.0
+B2 TF-IDF/BM25 + Numeric Rules,violacion_otra_unidad,7,0.2857142857142857
+B2 TF-IDF/BM25 + Numeric Rules,violacion_valor,15,0.4666666666666667
+B3 Dense Retrieval + Classifier,conjunto,4,0.0
+B3 Dense Retrieval + Classifier,decimal_coma,1,0.0
+B3 Dense Retrieval + Classifier,limite,5,0.0
+B3 Dense Retrieval + Classifier,mencion,1,0.0
+B3 Dense Retrieval + Classifier,negacion,7,0.0
+B3 Dense Retrieval + Classifier,numero_en_palabras,2,0.0
+B3 Dense Retrieval + Classifier,omision,3,0.6666666666666666
+B3 Dense Retrieval + Classifier,polaridad_sin_negacion,2,0.0
+B3 Dense Retrieval + Classifier,rango,4,0.0
+B3 Dense Retrieval + Classifier,tolerancia,4,0.0
+B3 Dense Retrieval + Classifier,unidad_equivalente,16,0.0
+B3 Dense Retrieval + Classifier,unidad_trampa,2,0.0
+B3 Dense Retrieval + Classifier,violacion_otra_unidad,7,0.0
+B3 Dense Retrieval + Classifier,violacion_valor,15,0.06666666666666667

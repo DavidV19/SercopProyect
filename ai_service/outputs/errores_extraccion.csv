@@ -1,0 +1,67 @@
+expediente,item,feature,_merge,clause
+SIE-HGNGC-2023-144,1-Equipo infusion 250-300 cm,camara_cuentagotas_transparente,right_only,
+SIE-HGNGC-2023-144,1-Equipo infusion 250-300 cm,linea_transparente,right_only,
+SIE-HGNGC-2023-144,1-Equipo infusion 250-300 cm,segmento_silicona_presente,left_only,segmento de bombeo de silicona de 8 a 10 cm
+SIE-HGNGC-2023-144,2-Equipo infusion fotosensible,camara_cuentagotas_transparente,right_only,
+SIE-HGNGC-2023-144,2-Equipo infusion fotosensible,segmento_silicona_presente,left_only,segmento de bombeo de silicona de 8 cm a 10 cm
+SIE-HGNGC-2023-144,3-Equipo microgotero,regulador_flujo,left_only,regulador de flujo roller
+SIE-HGNGC-2023-144,3-Equipo microgotero,segmento_silicona_presente,left_only,con segmento de silicon de 8 a 10 cm
+SIE-HGNGC-2023-144,B-Bombas (apoyo tecnologico),equipo_backup,right_only,
+SIE-HGNGC-2023-144,B-Bombas (apoyo tecnologico),soporte_24_7,right_only,
+SIE-HGNGC-2023-144,B-Bombas (apoyo tecnologico),terapia_enteral,left_only,nutricion enteral
+SIE-HGSF-2025-058,1-Bolsa nutricion enteral,regulador_flujo,left_only,regulador de flujo roller
+SIE-HGSF-2025-058,1-Bolsa nutricion enteral,segmento_silicona_presente,left_only,con segmento de silicon de 8 a 9 cm
+SIE-HGSF-2025-058,1-Bolsa nutricion enteral,terapia_enteral,left_only,bolsa para nutricion enteral
+SIE-HGSF-2025-058,2-Equipo infusion 250-350 cm,camara_cuentagotas_transparente,right_only,
+SIE-HGSF-2025-058,2-Equipo infusion 250-350 cm,conector_luer,left_only,inyector lateral en y con conector luer lock
+SIE-HGSF-2025-058,2-Equipo infusion 250-350 cm,linea_transparente,right_only,
+SIE-HGSF-2025-058,2-Equipo infusion 250-350 cm,segmento_silicona_presente,left_only,segmento de bombeo de silicona de 8 a 10 cm
+SIE-HGSF-2025-058,3-Equipo infusion fotosensible,camara_cuentagotas_transparente,right_only,
+SIE-HGSF-2025-058,3-Equipo infusion fotosensible,segmento_silicona_presente,left_only,segmento de bombeo de silicona de 8 cm a 10 cm
+SIE-HGSF-2025-058,4-Equipo microgotero,regulador_flujo,left_only,regulador de flujo roller
+SIE-HGSF-2025-058,4-Equipo microgotero,segmento_silicona_presente,left_only,con segmento de silicon de 8 a 10 cm
+SIE-HGSF-2025-058,5-Equipo transfusion sanguinea,linea_transparente,right_only,
+SIE-HGSF-2025-058,5-Equipo transfusion sanguinea,regulador_flujo,left_only,regulador de flujo roller
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),apilamiento,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),bombas_cantidad,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),cables_4en1_cantidad,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),deteccion_aire,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),mantenimiento_correctivo,left_only,el mantenimiento correctivo debera realizarlo sin costo alguno durante la utilizacion de los equipos entregados
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),perfusores_cantidad,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),portasueros_cantidad,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),torres_cantidad,right_only,
+SIE-HGSF-2025-058,B-Bombas (apoyo tecnologico),volumen_rango,right_only,
+SIE-HGSF-2025-058,,abrazadera_seguridad,left_only,abrazadera de seguridad
+SIE-HGSF-2025-058,,camara_cuentagotas_transparente,left_only,con camara cuentagotas transparente
+SIE-HGSF-2025-058,,capacidad_bolsa,left_only,bolsa de 1000 ml - revisar punto 1007 u 1000 ml - 1500 ml para bomba 1500 ml
+SIE-HGSF-2025-058,,cert_fda_ce,left_only,fda
+SIE-HGSF-2025-058,,cert_iso13485,left_only,u otras certificaciones que acrediten la calidad del producto (iso 13485
+SIE-HGSF-2025-058,,clip_seguridad,left_only,clip de seguridad para la bomba
+SIE-HGSF-2025-058,,color_ambar,left_only,de 9.2.1 de color ambar
+SIE-HGSF-2025-058,,conector_enteral,left_only,conector adaptable a la sonda para alimentacion
+SIE-HGSF-2025-058,,conector_luer,left_only,conector luer lock
+SIE-HGSF-2025-058,,descartable,left_only,descartable
+SIE-HGSF-2025-058,,distribuidor_autorizado,left_only,el contratista que resulte adjudicado dentro del proceso debera presentar el certificado de distribucion autorizado o subdistribuidor autorizado (vigente)
+SIE-HGSF-2025-058,,esteril,left_only,esteril
+SIE-HGSF-2025-058,,filtro_sangre,left_only,filtro de sangre de 200 micras
+SIE-HGSF-2025-058,,funda_fotosensible,left_only,funda fotosensible para cubrir la
+SIE-HGSF-2025-058,,libre_latex,left_only,libre de latex
+SIE-HGSF-2025-058,,linea_extension,left_only,linea de extencion longitud
+SIE-HGSF-2025-058,,longitud_linea,left_only,linea especificacione total de infusion de s tecnicas 225 cm a 250 cm
+SIE-HGSF-2025-058,,material,left_only,de pvc grado medico
+SIE-HGSF-2025-058,,puerto_sin_aguja,left_only,puerto de inyeccion libre de aguja
+SIE-HGSF-2025-058,,regulador_flujo,left_only,regulador de flujo
+SIE-HGSF-2025-058,,regulador_roller,left_only,regulador de flujo roller
+SIE-HGSF-2025-058,,segmento_silicona,left_only,s tecnicas segmento de bombeo de silicona de 8 cm a 10 cm
+SIE-HGSF-2025-058,,segmento_silicona_presente,left_only,s tecnicas segmento de bombeo de silicona de 8 cm a 10 cm
+SIE-HGSF-2025-058,,sin_puerto_inyeccion,left_only,sin puerto de inyeccion
+SIE-HGSF-2025-058,,tapa_distal,left_only,con tapa en extremo superior distal
+SIE-HGSF-2025-058,,terapia_enteral,left_only,86000/100000 centavos) 2.3 especificaciones tecnicas: las especificaciones tecnicas para la presente contratacion se detallan a continuacion: 1.1 bolsa para nutricion enteral
+SIE-MIMG-057-2022,Monitor,distribuidor_autorizado,right_only,
+SIE-MIMG-057-2022,Monitor,ecg_ganancia_auto,right_only,
+SIE-MIMG-057-2022,Monitor,fc_rango,right_only,
+SIE-MIMG-057-2022,Monitor,permiso_funcionamiento,right_only,
+SIE-MIMG-057-2022,Monitor,resp_rango_adulto,right_only,
+SIE-MIMG-057-2022,Monitor,resp_rango_neonatal,right_only,
+SIE-MIMG-057-2022,Monitor,temp_canales,right_only,
+SIE-MIMG-057-2022,Monitor,tipo_paciente,right_only,

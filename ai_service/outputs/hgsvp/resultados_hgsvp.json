@@ -1,0 +1,234 @@
+{
+  "tabla": [
+    {
+      "system": "TenderVision (Full)",
+      "n": 160,
+      "accuracy": 0.925,
+      "macro_f1": 0.40833333333333327,
+      "precision_macro": 0.36802721088435375,
+      "recall_macro": 0.5869281045751634,
+      "recall_nc": 1.0,
+      "precision_nc": 0.2,
+      "fn_nc": 0,
+      "n_nc": 1,
+      "coverage": 0.95625,
+      "accuracy_auto": 0.954248366013072,
+      "human_review": 7.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 4.0,
+      "macro_f1_ci": [
+        0.3227816192921603,
+        0.7857918758557735
+      ],
+      "accuracy_ci": [
+        0.875,
+        0.9673255665902725
+      ]
+    },
+    {
+      "system": "Full - Deterministic Numeric Reasoning",
+      "n": 160,
+      "accuracy": 0.9375,
+      "macro_f1": 0.24193548387096778,
+      "precision_macro": 0.23885350318471338,
+      "recall_macro": 0.24509803921568626,
+      "recall_nc": 0.0,
+      "precision_nc": 0.0,
+      "fn_nc": 1,
+      "n_nc": 1,
+      "coverage": 0.9875,
+      "accuracy_auto": 0.9493670886075949,
+      "human_review": 2.0,
+      "nc_safety_recall": 0.0,
+      "false_alarms": 0.0,
+      "macro_f1_ci": [
+        0.23674481822278087,
+        0.490008064516129
+      ],
+      "accuracy_ci": [
+        0.8954157588961511,
+        0.974030163385002
+      ]
+    },
+    {
+      "system": "Full - Dense Retrieval",
+      "n": 160,
+      "accuracy": 0.925,
+      "macro_f1": 0.40833333333333327,
+      "precision_macro": 0.36802721088435375,
+      "recall_macro": 0.5869281045751634,
+      "recall_nc": 1.0,
+      "precision_nc": 0.2,
+      "fn_nc": 0,
+      "n_nc": 1,
+      "coverage": 0.95625,
+      "accuracy_auto": 0.954248366013072,
+      "human_review": 7.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 4.0,
+      "macro_f1_ci": [
+        0.3227816192921603,
+        0.7857918758557735
+      ],
+      "accuracy_ci": [
+        0.875,
+        0.9673255665902725
+      ]
+    },
+    {
+      "system": "Full - Document/Layout Information",
+      "n": 160,
+      "accuracy": 0.61875,
+      "macro_f1": 0.2622789115646258,
+      "precision_macro": 0.2846180880974695,
+      "recall_macro": 0.5552287581699347,
+      "recall_nc": 1.0,
+      "precision_nc": 0.09090909090909091,
+      "fn_nc": 0,
+      "n_nc": 1,
+      "coverage": 0.725,
+      "accuracy_auto": 0.8275862068965517,
+      "human_review": 44.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 10.0,
+      "macro_f1_ci": [
+        0.23351640136179613,
+        0.48031926406926406
+      ],
+      "accuracy_ci": [
+        0.5256024096385542,
+        0.7125967363518576
+      ]
+    },
+    {
+      "system": "Full - Requirement-Type Reasoning",
+      "n": 160,
+      "accuracy": 0.725,
+      "macro_f1": 0.22451159951159952,
+      "precision_macro": 0.2467261904761905,
+      "recall_macro": 0.43790849673202614,
+      "recall_nc": 0.0,
+      "precision_nc": 0.0,
+      "fn_nc": 1,
+      "n_nc": 1,
+      "coverage": 1.0,
+      "accuracy_auto": 0.725,
+      "human_review": 0.0,
+      "nc_safety_recall": 0.0,
+      "false_alarms": 5.0,
+      "macro_f1_ci": [
+        0.2129613095238095,
+        0.4336159752155172
+      ],
+      "accuracy_ci": [
+        0.6363636363636364,
+        0.8143876985912567
+      ]
+    },
+    {
+      "system": "Full - Abstention Mechanism",
+      "n": 160,
+      "accuracy": 0.925,
+      "macro_f1": 0.40833333333333327,
+      "precision_macro": 0.36802721088435375,
+      "recall_macro": 0.5869281045751634,
+      "recall_nc": 1.0,
+      "precision_nc": 0.2,
+      "fn_nc": 0,
+      "n_nc": 1,
+      "coverage": 1.0,
+      "accuracy_auto": 0.925,
+      "human_review": 0.0,
+      "nc_safety_recall": 1.0,
+      "false_alarms": 4.0,
+      "macro_f1_ci": [
+        0.3227816192921603,
+        0.7857918758557735
+      ],
+      "accuracy_ci": [
+        0.875,
+        0.9673255665902725
+      ]
+    },
+    {
+      "system": "B1 Lexical + Rule-Based",
+      "n": 160,
+      "accuracy": 0.84375,
+      "macro_f1": 0.22959183673469385,
+      "precision_macro": 0.2393617021276596,
+      "recall_macro": 0.22058823529411764,
+      "recall_nc": 0.0,
+      "precision_nc": 0.0,
+      "fn_nc": 1,
+      "n_nc": 1,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.22006678227258286,
+        0.47058823529411764
+      ],
+      "accuracy_ci": [
+        0.7721434032792456,
+        0.9064571150097466
+      ]
+    },
+    {
+      "system": "B2 TF-IDF/BM25 + Numeric Rules",
+      "n": 160,
+      "accuracy": 0.925,
+      "macro_f1": 0.24025974025974028,
+      "precision_macro": 0.23870967741935484,
+      "recall_macro": 0.24183006535947713,
+      "recall_nc": 0.0,
+      "precision_nc": 0.0,
+      "fn_nc": 1,
+      "n_nc": 1,
+      "coverage": NaN,
+      "accuracy_auto": NaN,
+      "human_review": NaN,
+      "nc_safety_recall": NaN,
+      "false_alarms": NaN,
+      "macro_f1_ci": [
+        0.23448275862068968,
+        0.4875076219512195
+      ],
+      "accuracy_ci": [
+        0.8807547002088981,
+        0.9636363636363636
+      ]
+    }
+  ],
+  "distribucion": [
+    {
+      "offer_id": "HGSVP-ALEM",
+      "COMPLIANT": 126,
+      "HUMAN_REVIEW": 4,
+      "NON_COMPLIANT": 7,
+      "NOT_FOUND": 1
+    },
+    {
+      "offer_id": "HGSVP-DT-MEDICAL",
+      "COMPLIANT": 134,
+      "HUMAN_REVIEW": 0,
+      "NON_COMPLIANT": 3,
+      "NOT_FOUND": 1
+    },
+    {
+      "offer_id": "HGSVP-FIRTS",
+      "COMPLIANT": 125,
+      "HUMAN_REVIEW": 8,
+      "NON_COMPLIANT": 5,
+      "NOT_FOUND": 0
+    },
+    {
+      "offer_id": "HGSVP-MEDICORSA",
+      "COMPLIANT": 129,
+      "HUMAN_REVIEW": 1,
+      "NON_COMPLIANT": 5,
+      "NOT_FOUND": 3
+    }
+  ]
+}

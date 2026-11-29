@@ -1,0 +1,24 @@
+{
+  "expedientes": [
+    {
+      "expediente": "EXP-ee1245bf-6edd-4097-b0f1-70b7d1b6a2f2",
+      "entidad": "Hospital General San Francisco",
+      "objeto": "SIE-PRUEBA-001",
+      "familia": "Bomba de infusion",
+      "documentos": [
+        {
+          "doc_id": "DOC001",
+          "file": "pliego.pdf",
+          "role": "PLIEGO"
+        },
+        {
+          "doc_id": "DOC002",
+          "file": "oferta.pdf",
+          "role": "PROFORMA",
+          "offer_id": "OFFER001",
+          "supplier": "GILSI S.A."
+        }
+      ]
+    }
+  ]
+}

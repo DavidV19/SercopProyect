@@ -1,0 +1,143 @@
+"""Ontologia de caracteristicas tecnicas (ES/EN) para monitores, bombas de infusion,
+desfibriladores y sus consumibles.
+
+Cada caracteristica canonica define:
+  type      : Numeric | Categorical | Functional | Documentary
+  dim       : dimension fisica esperada (ver units.py) para requisitos numericos
+  patterns  : expresiones regulares (texto normalizado) que indican mencion de la caracteristica
+  expand    : terminos para expansion de consulta (recuperacion)
+  conflict  : menciones que indican una alternativa distinta a la solicitada (-> AMBIGUOUS)
+  partial   : patrones que solo cubren parcialmente la caracteristica (-> AMBIGUOUS)
+  excl      : patrones que NO cuentan como mencion (p.ej. 'clip' dentro de otro termino)
+
+Esta ontologia es conocimiento de dominio de Ingenieria Clinica escrito a mano; ampliarla es la
+via principal para cubrir nuevas familias de equipos (ver docs/guia_extension.md).
+"""
+
+F = {}
+
+
+def feat(name, type_, patterns, dim=None, expand="", conflict=(), partial=(), excl=(), family="any"):
+    F[name] = dict(type=type_, dim=dim, patterns=list(patterns), expand=expand,
+                   conflict=list(conflict), partial=list(partial), excl=list(excl), family=family)
+
+
+# ---------------------------------------------------------------- Monitores
+feat("pantalla_tamano", "Numeric", [r"pantalla", r"display", r"screen"], dim="pulgadas", expand="pantalla pulgadas display")
+feat("pantalla_tipo", "Categorical", [r"pantalla[^.;]{0,30}\b(led|lcd|tft)\b", r"\bled\b[^.;]{0,10}color"], expand="pantalla led color")
+feat("tipo_paciente", "Categorical", [r"adulto[^.;]{0,25}pediatric[^.;]{0,25}neonat", r"neonatal[^.;]{0,30}pediatric"], expand="pacientes adulto pediatrico neonatal")
+feat("conectividad_lan", "Functional", [r"\blan\b", r"ethernet", r"\brj-?45\b"], expand="conectividad red lan ethernet")
+feat("conectividad_wifi", "Functional", [r"wi-?fi", r"inalambric", r"wireless", r"802\.11"], expand="wifi inalambrico conectividad")
+feat("ecg_cable_leads", "Categorical", [r"cable de (?:ecg|ekg)?\s*(?:de )?3\s*(?:o|/|y)\s*5", r"3\s*o\s*5\s*leads", r"3/5\s*(?:leads|derivaciones)"], expand="ecg cable 3 5 leads derivaciones")
+feat("ecg_proteccion_electrobisturi", "Functional", [r"electro\s*quirurgic", r"electrobisturi", r"electrocirugia"], expand="proteccion descargas electroquirurgicas")
+feat("ecg_proteccion_desfibrilacion", "Functional", [r"proteccion[^.;]{0,60}desfibri", r"desfibrinacion", r"defibrillat"], expand="proteccion desfibrilacion")
+feat("ecg_analisis_st", "Functional", [r"segmento st", r"\bst\b[^.;]{0,10}analisis", r"analisis[^.;]{0,15}\bst\b"], expand="analisis segmento st")
+feat("ecg_arritmias", "Functional", [r"arritmia"], expand="arritmias bradicardia taquicardia asistole")
+feat("ecg_derivaciones", "Categorical", [r"seleccion de leads", r"derivaciones", r"\bavr\b"], expand="seleccion leads derivaciones avr avl avf v1")
+feat("ecg_ganancia", "Numeric", [r"ganancia", r"\bgain\b"], dim="ganancia", expand="seleccion ganancia ecg ekg x0.125")
+feat("ecg_ganancia_auto", "Functional", [r"ganancia[^.;]{0,60}\bauto", r"auto\s*gain"], expand="ganancia automatica auto")
+feat("ecg_velocidad_barrido", "Numeric", [r"(?:ecg|ekg)[^.;]{0,40}velocidad", r"seleccion velocidad", r"velocidad de (?:ecg|ekg)"], dim="velocidad_barrido", expand="velocidad ecg ekg mm/s barrido")
+feat("fc_rango", "Numeric", [r"frec(?:uencia|\.)? cardiaca", r"\bfc\b", r"heart rate"], dim="frecuencia", expand="rango frecuencia cardiaca bpm")
+feat("alarmas_audiovisuales", "Functional", [r"alarmas? (?:audibles? y visuales?|audiovisuales?|visuales? y audibles?)"], expand="alarmas audibles visuales audiovisuales")
+feat("resp_metodo", "Categorical", [r"impedancia"], expand="respiracion metodo impedancia transtoracica")
+feat("resp_rango_adulto", "Numeric", [r"resp(?:/min|iracion)?[^.;]{0,40}adulto", r"rango de medida[^.;]{0,20}resp"], dim="frecuencia_resp", expand="rango respiracion rpm adulto")
+feat("resp_rango_neonatal", "Numeric", [r"rpm[^.;]{0,20}neonat", r"neonat[^.;]{0,30}resp"], dim="frecuencia_resp", expand="rango respiracion rpm neonatos pediatricos")
+feat("resp_alarma_apnea", "Functional", [r"apnea"], expand="alarma apnea")
+feat("resp_velocidad_barrido", "Numeric", [r"barrido[^.;]{0,30}resp", r"resp[^.;]{0,40}barrido", r"^velocidad de barrido", r"velocidad de barrido"], dim="velocidad_barrido", expand="velocidad barrido respiracion mm/s")
+feat("pani_metodo", "Categorical", [r"oscilometric"], expand="pani presion arterial no invasiva oscilometrico")
+feat("pani_presiones", "Functional", [r"sistolica[^.;]{0,20}diastolica[^.;]{0,20}media"], expand="presiones sistolica diastolica media")
+feat("pani_alarmas", "Functional", [r"alarmas? sistolica"], expand="alarmas sistolica diastolica media programables")
+feat("pani_precision", "Numeric", [r"presicion \+/- 3", r"precision[^.;]{0,20}mmhg", r"\+/- ?3 (?:lmp|mmhg)"], dim="presion", expand="precision pani mmhg")
+feat("spo2_rango", "Numeric", [r"oximetr[^.;]{0,60}rango", r"rango de medida 0 - 100", r"spo2[^.;]{0,20}rango"], dim="porcentaje", expand="oximetria spo2 rango medida %")
+feat("spo2_pletismografia", "Functional", [r"pletismograf", r"plestimograf"], expand="onda pletismografica spo2 pulso")
+feat("spo2_precision", "Numeric", [r"(?:presicion|precision) 100 a 70", r"\+/-\s*2 digitos", r"spo2[^.;]{0,20}precision"], dim="porcentaje", expand="precision spo2 70 100 digitos")
+feat("spo2_rango_alarma", "Numeric", [r"rango de alarma"], dim="porcentaje", expand="rango alarma spo2")
+feat("pulso_rango", "Numeric", [r"frecuencia de pulso", r"pulse rate"], dim="frecuencia", expand="frecuencia de pulso bpm")
+feat("temp_canales", "Numeric", [r"doble canal", r"\bt1\s*/\s*t2\b", r"2 canales"], dim="canales", expand="temperatura doble canal t1 t2")
+feat("temp_rango", "Numeric", [r"temperatura[^.;]{0,60}rango", r"rango de medida 0 - 50"], dim="temperatura", expand="temperatura rango medida c")
+feat("temp_precision", "Numeric", [r"\+/-\s*0[.,]1\s*deg", r"temperatura[^.;]{0,40}precision"], dim="temperatura", expand="precision temperatura 0.1 c")
+feat("temp_rango_alarma", "Numeric", [r"alarmas 0 - 50"], dim="temperatura", expand="alarmas temperatura")
+feat("bateria_autonomia", "Numeric", [r"bateria", r"battery", r"autonomia"], dim="tiempo", expand="bateria autonomia horas duracion litio capacidad")
+feat("acc_cable_ecg", "Categorical", [r"\b1 cable de ecg", r"cable de ecg 3/5"], expand="cable ecg accesorio")
+feat("acc_manguera_pani", "Categorical", [r"manguera"], expand="manguera pani")
+feat("acc_brazalete_adulto", "Categorical", [r"brazalete reutilizable adulto(?! grande)"], expand="brazalete adulto")
+feat("acc_brazalete_adulto_grande", "Categorical", [r"brazalete[^.;]{0,25}adulto grande"], expand="brazalete adulto grande")
+feat("acc_extensor_spo2", "Categorical", [r"extensor spo2", r"cable extensor"], expand="cable extensor spo2")
+feat("acc_sensor_spo2", "Categorical", [r"sensor de oximetria"], expand="sensor oximetria adulto")
+feat("acc_sensor_temp", "Categorical", [r"sensor de temperatura"], expand="sensor temperatura piel")
+feat("acc_bateria_litio", "Categorical", [r"\b1 bateria litt?ium", r"bateria litt?ium"], expand="bateria litio")
+feat("acc_brazo_pared", "Categorical", [r"brazo de pared"], expand="brazo pared canastilla")
+feat("acc_manual", "Documentary", [r"manual de operacion", r"manual de usuario"], expand="manual operacion")
+feat("instalacion_sin_costo", "Documentary", [r"instalacion sin costo"], expand="instalacion sin costo")
+feat("garantia_tecnica", "Numeric", [r"garantia tecnica", r"formulario de garantia"], dim="duracion_larga", expand="garantia tecnica meses formulario")
+feat("mantenimiento_preventivo", "Documentary", [r"mantenimiento preventivo"], expand="mantenimiento preventivo cuatrimestral")
+feat("mantenimiento_correctivo", "Documentary", [r"mantenimiento correctivo"], expand="mantenimiento correctivo repuestos")
+feat("repuestos_disponibilidad", "Numeric", [r"disponibilidad de repuestos", r"provision de repuestos", r"garantia repuestos"], dim="duracion_larga", expand="repuestos piezas partes anos provision")
+feat("cert_fda_ce", "Documentary", [r"\bfda\b"], expand="aprobado fda ce")
+feat("cert_iso13485", "Documentary", [r"iso\s*13485"], expand="certificacion ce iso 13485")
+feat("permiso_funcionamiento", "Documentary", [r"permiso de funcionamiento"], expand="permiso funcionamiento vigente arcsa")
+feat("distribuidor_autorizado", "Documentary", [r"distribuidor autorizado", r"certificado de distribuidor", r"certificado de distribucion"], expand="certificado distribuidor autorizado")
+
+# ---------------------------------------------------------------- Consumibles de infusion
+feat("capacidad_bolsa", "Numeric", [r"\bbolsa\b"], dim="volumen", expand="bolsa capacidad ml")
+feat("libre_dehp", "Categorical", [r"libre de (?:latex y )?dehp", r"dehp[- ]free", r"sin dehp"], expand="libre de dehp")
+feat("libre_latex", "Categorical", [r"libre de (?:dehp y )?latex", r"latex[- ]free", r"sin latex"], expand="libre de latex")
+feat("longitud_linea", "Numeric", [r"\blinea\b", r"tubuladura", r"longitud", r"\btubo\b"], dim="longitud", expand="linea tubuladura longitud cm largo")
+feat("material", "Categorical", [r"\bpvc\b", r"poliuretano", r"\bpur\b", r"polivinil"], expand="material pvc poliuretano grado medico")
+feat("tapa_distal", "Categorical", [r"tapa en extremo", r"extremo superior distal"], expand="tapa extremo distal tapon", partial=[r"\btapon\b"])
+feat("camara_cuentagotas_transparente", "Categorical", [r"cuentagotas,? transparente", r"camara cuentagotas transparente", r"cuentagotas[^.;]{0,15}transparente"], expand="camara cuentagotas transparente", conflict=[r"cuentagotas fotoprotector"])
+feat("regulador_roller", "Categorical", [r"regulador (?:de flujo )?(?:tipo )?roller", r"roller clamp", r"clamp roller"], expand="regulador de flujo roller", conflict=[r"\babrazadera\b"])
+feat("regulador_flujo", "Categorical", [r"regulador de flujo", r"regulador roller"], expand="regulador de flujo roller")
+feat("segmento_silicona", "Numeric", [r"segmento de (?:bombeo de )?silicon"], dim="longitud", expand="segmento bombeo silicona cm")
+feat("segmento_silicona_presente", "Categorical", [r"segmento de (?:bombeo de )?silicon"], expand="segmento bombeo silicona")
+feat("clip_seguridad", "Categorical", [r"clip de seguridad"], expand="clip de seguridad bomba", partial=[r"clamp de seguridad"])
+feat("puerto_sin_aguja", "Categorical", [r"(?:puerto|acceso|inyector)[^.;]{0,25}(?:libre de agujas?|sin agujas?)", r"needle-?free"], expand="puerto inyeccion libre de aguja", partial=[r"puerto luer lock", r"puerto[^.;]{0,15}medicacion"])
+feat("conector_enteral", "Categorical", [r"conector adaptable a la sonda", r"\benfit\b", r"\benlock\b", r"adaptador universal"], expand="conector enteral enfit enlock sonda")
+feat("esteril", "Categorical", [r"\besteril\b"], expand="esteril")
+feat("descartable", "Categorical", [r"descartable", r"desechable", r"single use", r"un solo uso"], expand="descartable desechable")
+feat("linea_transparente", "Categorical", [r"(?:linea|tubuladura|tubo|latex),? transparente", r"(?:pvc|poliuretano)[^.;]{0,40}\btransparente"], expand="transparente linea", partial=[r"cuentagotas,? transparente"])
+feat("entrada_aire_filtro", "Categorical", [r"entrada de aire con filtro"], expand="entrada de aire filtro antibacterial tapa")
+feat("inyector_y_luer", "Categorical", [r"(?:inyector lateral|acceso|puerto) en y"], expand="inyector lateral en y luer lock")
+feat("color_ambar", "Categorical", [r"\bambar\b"], expand="color ambar fotosensible", conflict=[r"\bamarill", r"\bnaranja\b"])
+feat("sin_puerto_inyeccion", "Categorical", [r"sin puerto de inyeccion"], expand="sin puerto de inyeccion")
+feat("conector_luer", "Categorical", [r"luer[- ]?lock"], expand="conector luer lock")
+feat("funda_fotosensible", "Categorical", [r"funda fotosensible", r"funda fotoprotector"], expand="funda fotosensible cubrir solucion")
+feat("capacidad_bureta", "Numeric", [r"bureta"], dim="volumen", expand="bureta ml graduada")
+feat("filtro_sangre", "Numeric", [r"filtro (?:de|para) sangre"], dim="micras", expand="filtro sangre micras")
+feat("abrazadera_seguridad", "Categorical", [r"abrazadera", r"clamp de seguridad"], expand="abrazadera de seguridad clamp")
+feat("linea_extension", "Categorical", [r"linea de exten", r"extension"], expand="linea de extension")
+
+# ---------------------------------------------------------------- Bombas de infusion
+feat("bombas_cantidad", "Numeric", [r"bombas de infusion volumetrica"], dim="conteo", expand="bombas infusion volumetrica cantidad equipo minimo")
+feat("torres_cantidad", "Numeric", [r"torres de monitoreo"], dim="conteo", expand="torres monitoreo")
+feat("perfusores_cantidad", "Numeric", [r"perfusores"], dim="conteo", expand="perfusores jeringa")
+feat("cables_4en1_cantidad", "Numeric", [r"cables cuatro en uno", r"cables 4 en 1"], dim="conteo", expand="cables cuatro en uno")
+feat("portasueros_cantidad", "Numeric", [r"porta ?sueros"], dim="conteo", expand="porta sueros garruchas")
+feat("operativo_24h", "Functional", [r"operativo 24 horas"], expand="operativo 24 horas")
+feat("tiempo_respuesta", "Numeric", [r"parada total", r"tiempo de respuesta"], dim="tiempo", expand="respuesta parada total horas")
+feat("biblioteca_farmacos", "Functional", [r"lista de medicamentos", r"biblioteca de (?:farmacos|medicamentos)", r"drug library"], expand="software biblioteca medicamentos")
+feat("terapia_parenteral", "Functional", [r"terapias parenterales", r"nutricion parenteral"], expand="terapias parenterales")
+feat("terapia_enteral", "Functional", [r"terapias enterales", r"nutricion enteral"], expand="terapias enterales")
+feat("flujo_rango", "Numeric", [r"flujos? de infusion", r"rango de flujo"], dim="caudal", expand="rango flujo infusion ml/h")
+feat("volumen_rango", "Numeric", [r"volumen a infundir"], dim="volumen", expand="volumen a infundir ml")
+feat("precision_flujo", "Numeric", [r"porcentaje de error", r"precision de flujo"], dim="porcentaje", expand="precision error porcentaje")
+feat("tiempo_infusion_rango", "Numeric", [r"tiempo para infundir"], dim="tiempo", expand="tiempo infundir volumen")
+feat("bloqueo_pantalla", "Functional", [r"bloqueo de pantalla", r"bloqueo de teclado"], expand="bloqueo pantalla")
+feat("deteccion_aire", "Numeric", [r"(?:detecta|deteccion de) (?:el )?aire", r"burbujas"], dim="volumen_micro", expand="deteccion aire burbujas ul alarma")
+feat("alarma_oclusion", "Functional", [r"oclusion"], expand="alarma presion oclusion", excl=[r"oclusion de libre flujo"])
+feat("alarmas_otras", "Functional", [r"error de flujo", r"puerta[^.;]{0,15}abierta", r"bateria baja"], expand="alarmas error flujo puerta abierta bateria baja")
+feat("standby", "Functional", [r"standby", r"modo de espera"], expand="standby modo espera")
+feat("purgado", "Functional", [r"purgado"], expand="purgado manual automatico")
+feat("anti_flujo_libre", "Functional", [r"libre flujo", r"flujo libre", r"anti-?free-?flow"], expand="oclusion libre flujo")
+feat("registro_datos", "Numeric", [r"registro de datos", r"historial"], dim="tiempo", expand="registro datos horas")
+feat("apilamiento", "Numeric", [r"apilar"], dim="conteo", expand="apilar bombas peso liviano")
+feat("cable_poder", "Categorical", [r"cable de poder", r"cable de alimentacion"], expand="cable de poder")
+feat("asa_sujecion", "Categorical", [r"asa de sujecion", r"\basa\b"], expand="asa sujecion")
+feat("tecnologia_peristaltica", "Categorical", [r"peristaltic"], expand="volumetricos peristaltica")
+feat("conexion_un_cable", "Functional", [r"solo cable", r"conexion entre si"], expand="conexion un solo cable red electrica")
+feat("operativo_entrega", "Functional", [r"operativas en el momento de la entrega"], expand="operativas entrega")
+feat("equipo_backup", "Documentary", [r"back ?up"], expand="equipo back up")
+feat("soporte_24_7", "Documentary", [r"soporte tecnico 24"], expand="soporte tecnico 24 horas 7 dias")
+
+NEGATION = r"(?:no cuenta con|no cuentan con|no incluye|no tiene|no posee|no presenta|no dispone de|no cumple con|carece de|sin)"
+UNCERTAIN = r"(?:no se especifica|no se indica|no se confirma|no se menciona|por confirmar)"

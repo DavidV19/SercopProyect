@@ -1,0 +1,977 @@
+{
+  "description": "Manifiesto de expedientes del piloto TenderVision AI. role: PLIEGO | ESPECIFICACION_TECNICA | INFORME_EVALUACION | PROFORMA | ACTA_EVALUACION. Los documentos de rol requisito (PLIEGO / ESPECIFICACION_TECNICA) se usan para extraer requisitos; los de evidencia (INFORME_EVALUACION / PROFORMA) se asocian a un proveedor (offer_id).",
+  "expedientes": [
+    {
+      "expediente": "SIE-MIMG-057-2022",
+      "entidad": "GAD Municipal de Guayaquil",
+      "objeto": "Adquisicion de 22 unidades de monitores multiparametros para el Plan Mas Salud",
+      "familia": "Monitor",
+      "anio": 2022,
+      "documentos": [
+        {
+          "doc_id": "28289957",
+          "file": "28289957.doc",
+          "role": "PLIEGO"
+        },
+        {
+          "doc_id": "28643458",
+          "file": "28643458.pdf",
+          "role": "INFORME_EVALUACION",
+          "offer_id": "MIMG-BIOTOP",
+          "supplier": "BIOTOP PHARMACEUTICAL S.A."
+        },
+        {
+          "doc_id": "28643451",
+          "file": "28643451.txt",
+          "role": "INFORME_EVALUACION",
+          "offer_id": "MIMG-BIODEVICE",
+          "supplier": "BIO-DEVICE C.A."
+        },
+        {
+          "doc_id": "28547021",
+          "file": "28547021.txt",
+          "role": "INFORME_EVALUACION",
+          "offer_id": "MIMG-KIMBERLY",
+          "supplier": "KIMBERLY GISELLE ASTUDILLO ECHEVERRIA"
+        }
+      ]
+    },
+    {
+      "expediente": "SIE-HGSF-2025-058",
+      "entidad": "Hospital General San Francisco (IESS)",
+      "objeto": "Adquisicion de varios equipos de bomba de infusion (consumibles con apoyo tecnologico)",
+      "familia": "Bomba de infusion",
+      "anio": 2025,
+      "documentos": [
+        {
+          "doc_id": "45038321",
+          "file": "45038321.pdf",
+          "role": "ESPECIFICACION_TECNICA"
+        },
+        {
+          "doc_id": "45037298",
+          "file": "45037298.pdf",
+          "role": "PLIEGO"
+        },
+        {
+          "doc_id": "45038035",
+          "file": "45038035.pdf",
+          "role": "PROFORMA",
+          "offer_id": "HGSF-GILSI",
+          "supplier": "GILSI S.A. (marca B. Braun)"
+        },
+        {
+          "doc_id": "45038040",
+          "file": "45038040.pdf",
+          "role": "PROFORMA",
+          "offer_id": "HGSF-EXPORTNEGOS",
+          "supplier": "EXPORTNEGOS S.A."
+        },
+        {
+          "doc_id": "45038043",
+          "file": "45038043.pdf",
+          "role": "PROFORMA",
+          "offer_id": "HGSF-PHARMAHISPANA",
+          "supplier": "PHARMAHISPANA S.A."
+        },
+        {
+          "doc_id": "45038049",
+          "file": "45038049.pdf",
+          "role": "PROFORMA",
+          "offer_id": "HGSF-FRESENIUS",
+          "supplier": "Fresenius Kabi (proforma MEDTECH)"
+        },
+        {
+          "doc_id": "45370202",
+          "file": "45370202.pdf",
+          "role": "ACTA_EVALUACION"
+        }
+      ]
+    },
+    {
+      "expediente": "SIE-HGNGC-2023-144",
+      "entidad": "Hospital General del Norte de Guayaquil Los Ceibos (IESS)",
+      "objeto": "Adquisicion de equipos de bomba de infusion para el area de enfermeria",
+      "familia": "Bomba de infusion",
+      "anio": 2023,
+      "documentos": [
+        {
+          "doc_id": "36101926",
+          "file": "36101926.pdf",
+          "role": "ESPECIFICACION_TECNICA"
+        },
+        {
+          "doc_id": "36102683",
+          "file": "36102683.pdf",
+          "role": "PLIEGO"
+        }
+      ]
+    },
+    {
+      "expediente": "SIE-HGSVP-2026-06",
+      "entidad": "Hospital General San Vicente de Paul (Ibarra)",
+      "objeto": "Adquisicion de equipos biomedicos para centro quirurgico: electrobisturi, lampara cielitica y mesas de cirugia",
+      "familia": "Centro quirurgico",
+      "anio": 2026,
+      "documentos": [
+        {
+          "doc_id": "ALEM-001",
+          "file": "ALEM/1_ITEM1_CartaFabricacionMedtronic.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "ALEM-002",
+          "file": "ALEM/1_ITEM2_CertificadoDragerLamparaCielitica.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-003",
+          "file": "ALEM/1_ITEM3-4_CERTIFICADODEANODEFABRICACIONDEEQUIPOS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-004",
+          "file": "ALEM/2_ITEM1_CertificadoBPFWEMIng-Jul2026.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "ALEM-005",
+          "file": "ALEM/2_ITEM3-4_CertificadosdecalidadMesadeoperaciones.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-006",
+          "file": "ALEM/50 Chicaiza Polaris.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-007",
+          "file": "ALEM/59 Certificado Drager Ulloa Polaris.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-008",
+          "file": "ALEM/5_ITEM1_EspecificacionestecnicasELE-01-R16.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "ALEM-009",
+          "file": "ALEM/5_ITEM1_RS3895-DME-0418WEMEquiposyAccesorios-Abr2028.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "ALEM-010",
+          "file": "ALEM/5_ITEM2_FICHATECNICAUNI11R13POLARISCOMFORT.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-011",
+          "file": "ALEM/5_ITEM2_RS12333-DME-1021Mod_2LamparasPolaris600100-200Drager-Oct2026.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-012",
+          "file": "ALEM/5_ITEM3-4_RS10287-DME-1020MesasdeoperacionMediland-Oct2030.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-013",
+          "file": "ALEM/5_ITEM3_MES-22-R14MESAPARACIRUGIAGENERAL.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "ALEM-014",
+          "file": "ALEM/5_ITEM4_ETMES-76-R09MESATRAUMA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "ALEM-015",
+          "file": "ALEM/7CARTACOMPROMISOGARANTIA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-016",
+          "file": "ALEM/CARTACOMPROMISOGARANTIAFABRICA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-017",
+          "file": "ALEM/CARTAVIGENCIAGARANTIAFABRICA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-018",
+          "file": "ALEM/CATALOGO_ITEM1_WEMSS-501SX_ES.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "ALEM-019",
+          "file": "ALEM/CATALOGO_ITEM2_POLARISCOMFORT.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-020",
+          "file": "ALEM/CATALOGO_ITEM3_MesaCgeneral.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "ALEM-021",
+          "file": "ALEM/CATALOGO_ITEM4_MesaTraumatologia.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "ALEM-022",
+          "file": "ALEM/Certificados Fabrica 4 Tecnico Mesa.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-023",
+          "file": "ALEM/ENREFERENCIAALOSMANUALES.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-024",
+          "file": "ALEM/FERNANDO JACOME -DRAGER-POLARIS 600.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-025",
+          "file": "ALEM/GARANTIATECNICA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM"
+        },
+        {
+          "doc_id": "ALEM-026",
+          "file": "ALEM/GARCIA VASCONEZ ANDREA PATRICIA-CERTIFICADO LAMPARAS HOSPITAL MILITAR.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "ALEM-027",
+          "file": "ALEM/MANUAL_ITEM1_MU_SS501LXSX_TRI_07_1ED.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-ALEM",
+          "supplier": "ALEM",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-028",
+          "file": "DT-MEDICAL/16925738202200000003P SYMMETRY SURGICAL RS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-029",
+          "file": "DT-MEDICAL/ACCESORIOS PARA TRAUMATOLOGIA UZUMCU MES-76-R09.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "DT-M-030",
+          "file": "DT-MEDICAL/CAT_ Electrobisturi IDS-310 Bovie Aaron espanol.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-031",
+          "file": "DT-MEDICAL/CAT_ELECTROBISTURI_BOVIE_IDS 310.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-032",
+          "file": "DT-MEDICAL/CAT_LAM_11_LAMPARA_QUIRURGICA_DL66D.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "DT-M-033",
+          "file": "DT-MEDICAL/CAT_MESA_CIRUGIA_GENERAL_OP_2P_SP_UZUMCU.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "DT-M-034",
+          "file": "DT-MEDICAL/CERTIFICADO CE LAMPARA DE OPERACIONES.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "DT-M-035",
+          "file": "DT-MEDICAL/CERTIFICADO CE MESAS DE CIRUGIA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-036",
+          "file": "DT-MEDICAL/ELE_01_R16_ELECTROBISTURI_MONOPOLAR_BIPOLAR_BOVI_IDS310.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-037",
+          "file": "DT-MEDICAL/FDA BOVIE.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-038",
+          "file": "DT-MEDICAL/ISO_13485_Certificate_BovieMedicalCorp.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-039",
+          "file": "DT-MEDICAL/LAM_11_R13_LAMPARA_CIELITICA_DOS_CUPULAS_ DL_66D_UZUMCU.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "DT-M-040",
+          "file": "DT-MEDICAL/MANUAL USUARIO OM_6N OP-2P  OP-2V ESPANOL.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "DT-M-041",
+          "file": "DT-MEDICAL/MANUAL_ELECTROBISTURI_IDS-310.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "DT-M-042",
+          "file": "DT-MEDICAL/MANUAL_USUARIO_LAM_11_DL66L.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "DT-M-043",
+          "file": "DT-MEDICAL/MES-76-R09_MESAS_PARA_CIRUGIA_PARA_TRAUMATOLOGIA_con_marcas.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "DT-M-044",
+          "file": "DT-MEDICAL/MES_22_R14_MESA_PARA_CIRUGIA_GENERAL_UZUMCU_OP_2P.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "DT-M-045",
+          "file": "DT-MEDICAL/Registration Activation Confirmation FDA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-046",
+          "file": "DT-MEDICAL/UZUMCU RS 15704-DME-1223 Mesas de operaciones_.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-047",
+          "file": "DT-MEDICAL/UZUMCU RS 16010-DME-0124 Luces de Operacion.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A.",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "DT-M-048",
+          "file": "DT-MEDICAL/Uzumcu 2024 - FDA Display All Listings.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-049",
+          "file": "DT-MEDICAL/b__ESPECIFICACIONES_TECNICAS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-050",
+          "file": "DT-MEDICAL/l_Carta_compromiso_entrega_Manuales.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-051",
+          "file": "DT-MEDICAL/m_1_Carta_Garantia_Fabrica_Oferente_DT_Medical.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-052",
+          "file": "DT-MEDICAL/m_2_Detalle_Repuestos_en_Garantia.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "DT-M-053",
+          "file": "DT-MEDICAL/m_3_Consumibles_ Accesorios_Piezas.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-DT-MEDICAL",
+          "supplier": "D.T. MEDICAL S.A."
+        },
+        {
+          "doc_id": "FIRT-054",
+          "file": "FIRTS/ESPECIFICACIONES TECNICAS OFERTADAS - SIE-HGSVP-2026-06.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL"
+        },
+        {
+          "doc_id": "FIRT-055",
+          "file": "FIRTS/MINDRAY - CE LAMPARAS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "FIRT-056",
+          "file": "FIRTS/MINDRAY - CE MESA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL"
+        },
+        {
+          "doc_id": "FIRT-057",
+          "file": "FIRTS/MINDRAY - ISO 13485 - ELECTROBISTURI.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "FIRT-058",
+          "file": "FIRTS/MINDRAY - ISO 13485 - LAMPARAS Y MESAS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "FIRT-059",
+          "file": "FIRTS/MINDRAY - ITEM 1 - CATALOGO ACCESORIOS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "FIRT-060",
+          "file": "FIRTS/MINDRAY - ITEM 1 - FICHA TECNICA COMPARATIVA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "FIRT-061",
+          "file": "FIRTS/MINDRAY - ITEM 1 - FICHA TECNICA UP700.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "FIRT-062",
+          "file": "FIRTS/MINDRAY - ITEM 1 - MANUAL DE USO.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "FIRT-063",
+          "file": "FIRTS/MINDRAY - ITEM 1 - REGISTRO SANITARIO 9554-DME-0925.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "FIRT-064",
+          "file": "FIRTS/MINDRAY - ITEM 2 - CATALOGO HYLED C5-C5.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "FIRT-065",
+          "file": "FIRTS/MINDRAY - ITEM 2 - FICHA TECNICA COMPARATIVA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "FIRT-066",
+          "file": "FIRTS/MINDRAY - ITEM 2 - MANUAL DE USO HYLED C5-C5.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "FIRT-067",
+          "file": "FIRTS/MINDRAY - ITEM 2 - REGISTRO SANITARIO 16360-DME-0424.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "FIRT-068",
+          "file": "FIRTS/MINDRAY - ITEM 3 - CATALOGO - HYBASE 6100 PLUS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "FIRT-069",
+          "file": "FIRTS/MINDRAY - ITEM 3 - CATALOGO ACCESORIOS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "FIRT-070",
+          "file": "FIRTS/MINDRAY - ITEM 3 - FICHA TECNICA COMPARATIVA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "FIRT-071",
+          "file": "FIRTS/MINDRAY - ITEM 3 - MANUAL DE USO - HYBASE 6100 PLIS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "FIRT-072",
+          "file": "FIRTS/MINDRAY - ITEM 3 - REGISTRO SANITARIO 15557-DME-1123.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "FIRT-073",
+          "file": "FIRTS/MINDRAY - ITEM 4 - ACCESORIOS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "FIRT-074",
+          "file": "FIRTS/MINDRAY - ITEM 4 - CATALOGO - HYBASE 6100 PLUS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "FIRT-075",
+          "file": "FIRTS/MINDRAY - ITEM 4 - FICHA TECNICA COMPARATIVA.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "FIRT-076",
+          "file": "FIRTS/MINDRAY - ITEM 4 - MANUAL DE USO - HYBASE 6100 PLUS.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "FIRT-077",
+          "file": "FIRTS/MINDRAY - ITEM 4 - REGISTRO SANITARIO 15557-DME-1123.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-FIRTS",
+          "supplier": "FIRST MEDICAL",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-078",
+          "file": "MEDICORSA/CARTA MINDRAY GARANTIA FABRICA EQUIPO NUEVO ANIO DE FABRIC signed.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA"
+        },
+        {
+          "doc_id": "MEDI-079",
+          "file": "MEDICORSA/CE ELE-01 2024_03_13_Zertifikat_50954-60-01-00_EN_mit_Anlage.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-080",
+          "file": "MEDICORSA/CE LAM-11 LED surgical light.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "MEDI-081",
+          "file": "MEDICORSA/CE-MES-22 Operating table-CE update.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-082",
+          "file": "MEDICORSA/CE-MES-76 Operating table-CE update.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-083",
+          "file": "MEDICORSA/ELE-01-R16 Accesorios.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-084",
+          "file": "MEDICORSA/ELE-01-R16 ELECTROBISTURI MONPOLAR BIPOLAR.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-085",
+          "file": "MEDICORSA/ELE-01-R16 ESPECIFICACIONES VIO_300_S.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-086",
+          "file": "MEDICORSA/ELE-01-R16 Electrodos_monopolares.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-087",
+          "file": "MEDICORSA/ELE-01-R16 Electrodos_neutros.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-088",
+          "file": "MEDICORSA/ELE-01-R16 Mangos_porta-electrodos_monopolares.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-089",
+          "file": "MEDICORSA/ELE-01-R16 Pinzas_bipolares.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-090",
+          "file": "MEDICORSA/GARANTIA TECNICA EQUIPOS BIOMEDICOS PARA LOS SERVICIOS DE CENTRO-S IE-HGSVP-2026-06.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA"
+        },
+        {
+          "doc_id": "MEDI-091",
+          "file": "MEDICORSA/ISO 13485 ELE-01 13485_DEKRA_EN_bis_03_04_2027.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-092",
+          "file": "MEDICORSA/ISO 13485 LAM-11 CERTIFICACION ISO 13485.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "MEDI-093",
+          "file": "MEDICORSA/ISO 13485 MES-22 CERTIFICACION ISO 13485.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-094",
+          "file": "MEDICORSA/ISO 13485 MES-76 CERTIFICACION ISO 13485.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-095",
+          "file": "MEDICORSA/LAM-11-R13 CATALOGO C5.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "MEDI-096",
+          "file": "MEDICORSA/LAM-11-R13-MSP-MINDRAY C5.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "MEDI-097",
+          "file": "MEDICORSA/MES-22 R14 ESPECIFICACIONES HyBase V5 Pro.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-098",
+          "file": "MEDICORSA/MES-22-R14 Accessorios HYBASE V5 PRO.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-099",
+          "file": "MEDICORSA/MES-22-R14 CATALOGO HyBase V5 Pro.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-100",
+          "file": "MEDICORSA/MES-22-R14 MANUAL HyBase V5 Pro.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-101",
+          "file": "MEDICORSA/MES-22-R14-MSP-MINDRAY V5 PRO.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-102",
+          "file": "MEDICORSA/MES-76 R09 ESPECIFICACIONES HyBase V5 Pro.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-103",
+          "file": "MEDICORSA/MES-76-R07-MSP-MINDRAY V5 PRO.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-104",
+          "file": "MEDICORSA/MES-76-R09 Accessorios V5 PRO.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-105",
+          "file": "MEDICORSA/MES-76-R09 CATALOGO HyBase V5 Pro.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-106",
+          "file": "MEDICORSA/MES-76-R09 MANUAL HyBase V5 Pro.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        },
+        {
+          "doc_id": "MEDI-107",
+          "file": "MEDICORSA/RS ELE-01 07073-DME-0519.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "1-Electrobisturi monopolar-bipolar"
+        },
+        {
+          "doc_id": "MEDI-108",
+          "file": "MEDICORSA/RS LAM-11 16360-DME-0424 - 402P - QVAHZ28EOHK0668.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "2-Lampara cielitica dos cupulas"
+        },
+        {
+          "doc_id": "MEDI-109",
+          "file": "MEDICORSA/RS MES-22 17660-DME-1124 - 279P - ZCGFC12LGFU1998.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "3-Mesa cirugia general"
+        },
+        {
+          "doc_id": "MEDI-110",
+          "file": "MEDICORSA/RS MES-76 17660-DME-1124 - 279P - ZCGFC12LGFU1998.pdf",
+          "role": "OFERTA_TECNICA",
+          "offer_id": "HGSVP-MEDICORSA",
+          "supplier": "MEDICORSA",
+          "item": "4-Mesa cirugia traumatologia"
+        }
+      ]
+    }
+  ]
+}

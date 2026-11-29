@@ -1,0 +1,74 @@
+pair_id,expediente,req_id,offer_id,familia,type,gold,evidence_type,pred,confidence,evidence_chunk,categoria,texto_variante
+CS001,CONTRASTE,H1-04,CS-001,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,unidad_equivalente,tubuladura de 2500 mm
+CS002,CONTRASTE,H1-04,CS-002,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,unidad_equivalente,tubuladura de 2.5 m
+CS003,CONTRASTE,H1-04,CS-003,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_valor,tubuladura de 300cm
+CS004,CONTRASTE,H1-04,CS-004,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_otra_unidad,tubuladura de 3000 mm
+CS005,CONTRASTE,H1-04,CS-005,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_valor,tubuladura de 200cm
+CS006,CONTRASTE,H1-01,CS-006,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|006,unidad_equivalente,de 1.5 L
+CS007,CONTRASTE,H1-01,CS-007,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|007,violacion_valor,de 2000ml
+CS008,CONTRASTE,H1-01,CS-008,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|008,violacion_otra_unidad,de 2 L
+CS009,CONTRASTE,H2-05,CS-009,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,unidad_equivalente,2850 mm longitud
+CS010,CONTRASTE,H2-05,CS-010,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,unidad_equivalente,2.85 m longitud
+CS011,CONTRASTE,H2-05,CS-011,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_valor,380cm longitud
+CS012,CONTRASTE,H2-05,CS-012,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_otra_unidad,3800 mm longitud
+CS013,CONTRASTE,H2-05,CS-013,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,limite,350cm longitud
+CS014,CONTRASTE,H2-06,CS-014,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|014,unidad_equivalente,silicona de 100 mm
+CS015,CONTRASTE,H2-06,CS-015,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|015,violacion_valor,silicona de 12cm
+CS016,CONTRASTE,H2-06,CS-016,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|016,violacion_otra_unidad,silicona de 120 mm
+CS017,CONTRASTE,H2-06,CS-017,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|017,unidad_equivalente,silicona de 0.1 m
+CS018,CONTRASTE,H4-04,CS-018,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|018,unidad_equivalente,bureta de 0.15 L
+CS019,CONTRASTE,H4-04,CS-019,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|019,violacion_valor,bureta de 200ml
+CS020,CONTRASTE,H4-04,CS-020,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|020,violacion_valor,bureta de 60 ml
+CS021,CONTRASTE,H4-07,CS-021,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,unidad_equivalente,3 m longitud
+CS022,CONTRASTE,H4-07,CS-022,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_valor,320cm longitud
+CS023,CONTRASTE,H4-07,CS-023,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_otra_unidad,3200 mm longitud
+CS024,CONTRASTE,H5-05,CS-024,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,unidad_equivalente,2.9 m longitud
+CS025,CONTRASTE,H5-05,CS-025,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,limite,295cm longitud
+CS026,CONTRASTE,H5-05,CS-026,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,violacion_otra_unidad,2950 mm longitud
+CS027,CONTRASTE,H5-07,CS-027,Bomba de infusion,Numeric,COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|027,unidad_equivalente,200 µm
+CS028,CONTRASTE,H5-07,CS-028,Bomba de infusion,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|028,violacion_valor,170 micras
+CS029,CONTRASTE,H2-09,CS-029,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|029,negacion,sin regulador de flujo
+CS030,CONTRASTE,H2-09,CS-030,Bomba de infusion,Categorical,NOT_FOUND,SINTETICO,NOT_FOUND,0.6,,omision,"[omitido: regulador de flujo roller, ]"
+CS031,CONTRASTE,H4-09,CS-031,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|031,negacion,no incluye regulador de flujo roller
+CS032,CONTRASTE,H2-10,CS-032,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|032,negacion,protector de espiga sin clip de seguridad
+CS033,CONTRASTE,H2-11,CS-033,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|033,negacion,no cuenta con inyector lateral en Y
+CS034,CONTRASTE,H2-11,CS-034,Bomba de infusion,Categorical,NOT_FOUND,SINTETICO,COMPLIANT,0.7,CS|034,omision,"[omitido: inyector lateral en Y libre de agujas, ]"
+CS035,CONTRASTE,H2-02,CS-035,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|035,polaridad_sin_negacion,con DEHP
+CS036,CONTRASTE,H4-03,CS-036,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|036,polaridad_sin_negacion,contiene látex
+CS037,CONTRASTE,H2-12,CS-037,Bomba de infusion,Categorical,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|037,negacion,no estéril
+CS038,CONTRASTE,M35,CS-038,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|038,unidad_trampa,Bateria de litio recargable con autonomia de 150 min.
+CS039,CONTRASTE,M35,CS-039,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|039,unidad_trampa,Bateria de litio recargable con autonomia de 240 minutos.
+CS040,CONTRASTE,M35,CS-040,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|040,unidad_equivalente,Bateria de litio recargable con autonomia de 420 min.
+CS041,CONTRASTE,M35,CS-041,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|041,decimal_coma,"Bateria de litio recargable con autonomia de 7,5 horas."
+CS042,CONTRASTE,M35,CS-042,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|042,violacion_valor,Bateria de litio recargable con autonomia de 6 h.
+CS043,CONTRASTE,M35,CS-043,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|043,unidad_equivalente,Bateria de litio recargable con autonomia de 8 hrs.
+CS044,CONTRASTE,M35,CS-044,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|044,numero_en_palabras,Bateria de litio recargable con autonomia de cuatro horas.
+CS045,CONTRASTE,M35,CS-045,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|045,numero_en_palabras,Bateria de litio recargable con autonomia de siete (7) horas.
+CS046,CONTRASTE,M01,CS-046,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|046,limite,"Pantalla LED color de 12""."
+CS047,CONTRASTE,M01,CS-047,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|047,violacion_valor,"Pantalla LED color de 15""."
+CS048,CONTRASTE,M01,CS-048,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|048,unidad_equivalente,Pantalla LED color de 10.4 pulgadas.
+CS049,CONTRASTE,M01,CS-049,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|049,violacion_valor,Pantalla LED color de 8 pulgadas.
+CS050,CONTRASTE,M01,CS-050,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|050,limite,"Pantalla LED color de 12,1""."
+CS051,CONTRASTE,M15,CS-051,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|051,rango,Rango de frecuencia cardiaca: 15 a 300 bpm.
+CS052,CONTRASTE,M15,CS-052,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|052,rango,Rango de frecuencia cardiaca: 20 - 250 lpm.
+CS053,CONTRASTE,M15,CS-053,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|053,rango,Rango de frecuencia cardiaca: 15-350 bpm.
+CS054,CONTRASTE,M15,CS-054,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|054,rango,Rango de frecuencia cardiaca: 30 a 300 bpm.
+CS055,CONTRASTE,M28,CS-055,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,tolerancia,SpO2 con precision de +/- 2% (70-100%).
+CS056,CONTRASTE,M28,CS-056,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,tolerancia,SpO2 con precision de +/- 3% (70-100%).
+CS057,CONTRASTE,M33,CS-057,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,,tolerancia,"Temperatura de doble canal, precision +/- 0.1 ºC."
+CS058,CONTRASTE,M33,CS-058,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,,tolerancia,"Temperatura de doble canal, precision +/- 0.2 ºC."
+CS059,CONTRASTE,M47,CS-059,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|059,limite,Garantia tecnica de 24 meses.
+CS060,CONTRASTE,M47,CS-060,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|060,unidad_equivalente,Garantia tecnica de 2 años.
+CS061,CONTRASTE,M47,CS-061,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|061,violacion_valor,Garantia tecnica de 12 meses.
+CS062,CONTRASTE,M47,CS-062,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|062,violacion_otra_unidad,Garantia tecnica de 1 año.
+CS063,CONTRASTE,M50,CS-063,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|063,violacion_valor,Disponibilidad de repuestos por 10 años.
+CS064,CONTRASTE,M50,CS-064,Monitor,Numeric,NON_COMPLIANT,SINTETICO,NON_COMPLIANT,0.7,CS|064,violacion_valor,Disponibilidad de repuestos por 5 años.
+CS065,CONTRASTE,M50,CS-065,Monitor,Numeric,COMPLIANT,SINTETICO,NOT_FOUND,0.6,CS|065,unidad_equivalente,Disponibilidad de repuestos por 72 meses.
+CS066,CONTRASTE,M14,CS-066,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|066,conjunto,"Velocidad de ECG seleccionable: 6.25, 12.5, 25 y 50 mm/s."
+CS067,CONTRASTE,M14,CS-067,Monitor,Numeric,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|067,conjunto,"Velocidad de ECG seleccionable: 12.5, 25 y 50 mm/s."
+CS068,CONTRASTE,M12,CS-068,Monitor,Numeric,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|068,conjunto,"Seleccion de ganancia ECG: x0.125, x0.25, x0.5, x1, x2, auto."
+CS069,CONTRASTE,M12,CS-069,Monitor,Numeric,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|069,conjunto,"Seleccion de ganancia ECG: x0.25, x0.5, x1, x2."
+CS070,CONTRASTE,M04,CS-070,Monitor,Functional,NOT_FOUND,SINTETICO,NOT_FOUND,0.6,CS|070,omision,Conectividad: Wi-Fi integrado.
+CS071,CONTRASTE,M04,CS-071,Monitor,Functional,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|071,negacion,"Conectividad Wi-Fi integrada, sin puerto LAN."
+CS072,CONTRASTE,M20,CS-072,Monitor,Functional,NON_COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|072,negacion,No cuenta con alarma de apnea.
+CS073,CONTRASTE,M20,CS-073,Monitor,Functional,COMPLIANT,SINTETICO,COMPLIANT,0.7,CS|073,mencion,Alarma de apnea configurable.
