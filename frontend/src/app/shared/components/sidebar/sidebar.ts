@@ -1,9 +1,85 @@
 import { Component } from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
+
+import {
+  LucideAngularModule,
+  ScanText,
+  LayoutDashboard,
+  FolderOpen,
+  CirclePlus,
+  Files,
+  ClipboardCheck,
+  ChartColumn,
+  History,
+  Settings
+} from 'lucide-angular';
 
 @Component({
   selector: 'app-sidebar',
-  imports: [],
+  imports: [
+    RouterLink,
+    RouterLinkActive,
+    LucideAngularModule
+  ],
   templateUrl: './sidebar.html',
-  styleUrl: './sidebar.scss',
+  styleUrl: './sidebar.scss'
 })
-export class Sidebar {}
+export class Sidebar {
+
+  protected readonly ScanText = ScanText;
+  protected readonly Settings = Settings;
+
+  protected readonly generalItems = [
+    {
+      label: 'Inicio',
+      icon: LayoutDashboard,
+      route: '/dashboard',
+      enabled: false
+    },
+    {
+      label: 'Expedientes',
+      icon: FolderOpen,
+      route: '/procurement',
+      enabled: false
+    },
+    {
+      label: 'Nueva evaluación',
+      icon: CirclePlus,
+      route: '/evaluations/new',
+      enabled: true
+    }
+  ];
+
+  protected readonly analysisItems = [
+    {
+      label: 'Extracción de requisitos',
+      icon: ScanText,
+      route: '/requirements',
+      enabled: false
+    },
+    {
+      label: 'Evidencias técnicas',
+      icon: Files,
+      route: '/evidence',
+      enabled: false
+    },
+    {
+      label: 'Cumplimiento',
+      icon: ClipboardCheck,
+      route: '/compliance',
+      enabled: false
+    },
+    {
+      label: 'Reportes',
+      icon: ChartColumn,
+      route: '/reports',
+      enabled: false
+    },
+    {
+      label: 'Historial',
+      icon: History,
+      route: '/history',
+      enabled: false
+    }
+  ];
+}

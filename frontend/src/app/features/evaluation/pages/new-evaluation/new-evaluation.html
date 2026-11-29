@@ -1,331 +1,687 @@
 <main class="evaluation-page">
 
   <header class="page-header">
-    <span class="brand">TenderVision AI</span>
+
     <h1>Nueva evaluación</h1>
+
     <p>Plataforma de evaluación técnica biomédica</p>
+
   </header>
 
-  <section class="panel">
+  <!-- INDICADOR DE ETAPAS -->
 
-    <span class="step">01 — DATOS DEL EXPEDIENTE</span>
+  <div class="stepper">
 
-    <div class="form-grid">
+    @for (step of steps; track step.number) {
 
-      <label>
-        Código del expediente
-        <input
-          [(ngModel)]="expediente"
-          placeholder="SIE-2026-001"
-          [disabled]="loading()"
-        />
-      </label>
+      <div
+        class="step-item"
+        [class.active]="currentStep() === step.number"
+        [class.completed]="currentStep() > step.number"
+        [attr.aria-current]="currentStep() === step.number ? 'step' : null">
 
-      <label>
-        Entidad contratante
-        <input
-          [(ngModel)]="entidad"
-          placeholder="Nombre de la institución"
-          [disabled]="loading()"
-        />
-      </label>
+        <div class="step-circle">
 
-      <label>
-        Familia de equipo
-        <input
-          [(ngModel)]="familia"
-          placeholder="Bomba de infusión"
-          [disabled]="loading()"
-        />
-      </label>
+          @if (currentStep() > step.number) {
+            ✓
+          } @else {
+            {{ step.number }}
+          }
 
-      <label>
-        Proveedor
-        <input
-          [(ngModel)]="proveedor"
-          placeholder="Nombre del proveedor"
-          [disabled]="loading()"
-        />
-      </label>
+        </div>
 
-    </div>
-
-    <hr />
-
-    <span class="step">02 — DOCUMENTOS TÉCNICOS</span>
-
-    <div class="upload-grid">
-
-      <div class="upload-zone">
-
-        <div class="upload-icon">↑</div>
-
-        <strong>Pliego de especificaciones</strong>
-
-        <input
-          #pliegoInput
-          type="file"
-          accept=".pdf,application/pdf"
-          (change)="selectFile($event, 'pliego')"
-          [disabled]="loading()"
-          hidden
-        />
-
-        <button
-          class="select-button"
-          [disabled]="loading()"
-          (click)="pliegoInput.click()">
-          Seleccionar PDF
-        </button>
-
-        @if (pliego(); as file) {
-          <span class="selected-file">
-            {{ file.name }}
-          </span>
-        } @else {
-          <small>PDF · Máximo 25 MB</small>
-        }
+        <span>{{ step.label }}</span>
 
       </div>
 
-      <div class="upload-zone">
+      @if (step.number < steps.length) {
 
-        <div class="upload-icon">↑</div>
+        <div
+          class="step-line"
+          [class.completed]="currentStep() > step.number">
+        </div>
 
-        <strong>Oferta técnica del proveedor</strong>
-
-        <input
-          #ofertaInput
-          type="file"
-          accept=".pdf,application/pdf"
-          (change)="selectFile($event, 'oferta')"
-          [disabled]="loading()"
-          hidden
-        />
-
-        <button
-          class="select-button"
-          [disabled]="loading()"
-          (click)="ofertaInput.click()">
-          Seleccionar PDF
-        </button>
-
-        @if (oferta(); as file) {
-          <span class="selected-file">
-            {{ file.name }}
-          </span>
-        } @else {
-          <small>PDF · Máximo 25 MB</small>
-        }
-
-      </div>
-
-    </div>
-
-    @if (error()) {
-      <p class="error">{{ error() }}</p>
-    }
-
-    <button
-      class="analyze-button"
-      [disabled]="loading() || !pliego() || !oferta()"
-      (click)="analyze()">
-
-      @if (loading()) {
-        Procesando documentos...
-      } @else {
-        Iniciar evaluación técnica
       }
 
-    </button>
-
-    @if (loading()) {
-      <div class="loading-panel">
-        <div class="spinner"></div>
-        <p>La IA está analizando los documentos.</p>
-      </div>
     }
 
-  </section>
+  </div>
 
-  @if (result(); as response) {
+  <!-- PASO 1: DATOS DEL EXPEDIENTE -->
 
-    <section class="panel results-panel">
+  @if (currentStep() === 1) {
 
-      <span class="step">03 — RESULTADOS</span>
+    <section class="panel">
 
-      <h2>Evaluación de cumplimiento</h2>
+      <span class="step">
+        01 — DATOS DEL EXPEDIENTE
+      </span>
 
-      <p>
-        {{ response.expediente }} |
-        {{ response.proveedor }}
+      <h2>Información general</h2>
+
+      <p class="step-description">
+        Ingresa la información del proceso de contratación
+        que deseas evaluar.
       </p>
 
-      <div class="stats-grid">
-
-        <div class="stat">
-          <small>Total de evaluaciones</small>
-          <strong>{{ response.total_results }}</strong>
-        </div>
-
-        <div class="stat compliant">
-          <small>Cumple</small>
-          <strong>
-            {{ response.summary['COMPLIANT'] ?? 0 }}
-          </strong>
-        </div>
-
-        <div class="stat non-compliant">
-          <small>No cumple</small>
-          <strong>
-            {{ response.summary['NON_COMPLIANT'] ?? 0 }}
-          </strong>
-        </div>
-
-        <div class="stat not-found">
-          <small>No encontrado</small>
-          <strong>
-            {{ response.summary['NOT_FOUND'] ?? 0 }}
-          </strong>
-        </div>
-
-        <div class="stat not-found">
-          <small>Ambiguos</small>
-          <strong>
-            {{ response.summary['AMBIGUOUS'] ?? 0 }}
-          </strong>
-        </div>
-
-        <div class="stat not-found">
-          <small>Revisión humana</small>
-          <strong>
-            {{ response.summary['HUMAN_REVIEW'] ?? 0 }}
-          </strong>
-        </div>
-
-      </div>
-
-      <p class="disclaimer">
-        Resultados automáticos sujetos a revisión humana.
-      </p>
-
-      <div class="filters">
+      <div class="form-grid">
 
         <label>
-          Filtrar por estado
-
-          <select
-            [ngModel]="filter()"
-            (ngModelChange)="filter.set($event)">
-
-            <option value="ALL">Todos</option>
-            <option value="COMPLIANT">Cumple</option>
-            <option value="NON_COMPLIANT">No cumple</option>
-            <option value="NOT_FOUND">No encontrado</option>
-            <option value="AMBIGUOUS">Ambiguo</option>
-            <option value="HUMAN_REVIEW">Revisión humana</option>
-
-          </select>
-
+          Código del expediente
+          <input
+            [(ngModel)]="expediente"
+            placeholder="SIE-2026-001"
+            [disabled]="loading()"
+            required
+          />
         </label>
 
-        <span>
-          {{ filteredResults().length }} resultados
-        </span>
+        <label>
+          Entidad contratante
+          <input
+            [(ngModel)]="entidad"
+            placeholder="Nombre de la institución"
+            [disabled]="loading()"
+            required
+          />
+        </label>
+
+        <label>
+          Familia de equipo
+          <input
+            [(ngModel)]="familia"
+            placeholder="Bomba de infusión"
+            [disabled]="loading()"
+            required
+          />
+        </label>
+
+        <label>
+          Proveedor
+          <input
+            [(ngModel)]="proveedor"
+            placeholder="Nombre del proveedor"
+            [disabled]="loading()"
+            required
+          />
+        </label>
 
       </div>
 
-      <div class="table-container">
+      @if (error()) {
 
-        <table>
+        <p class="error" role="alert">
+          {{ error() }}
+        </p>
 
-          <thead>
-            <tr>
-              <th>ID</th>
-              <th>Requisito técnico</th>
-              <th>Tipo</th>
-              <th>Estado</th>
-              <th>Confianza</th>
-              <th>Evidencia</th>
-            </tr>
-          </thead>
+      }
 
-          <tbody>
+      <div class="wizard-actions">
 
-            @for (
-              row of filteredResults();
-              track row.offer_id + '-' + row.req_id
-            ) {
+        <button
+          type="button"
+          class="analyze-button"
+          (click)="nextStep()">
 
-              <tr>
+          Continuar →
 
-                <td>{{ row.req_id }}</td>
-
-                <td>
-                  <strong>{{ row.requisito }}</strong>
-                  <small>{{ row.item }}</small>
-                </td>
-
-                <td>{{ row.type }}</td>
-
-                <td>
-                  <span
-                    class="status"
-                    [class]="row.final">
-
-                    {{ statusLabel(row.final) }}
-
-                  </span>
-                </td>
-
-                <td>{{ row.confidence * 100 }}%</td>
-
-                <td>
-
-                  @if (row.evidence_text) {
-
-                    <details>
-
-                      <summary>
-                        Ver evidencia
-                      </summary>
-
-                      <p>{{ row.evidence_text }}</p>
-
-                      <small>
-                        Documento: {{ row.evidence_doc }}
-                        | Página: {{ row.evidence_page }}
-                      </small>
-
-                      <p>{{ row.normalization }}</p>
-
-                      <small>Regla: {{ row.rule }}</small>
-
-                    </details>
-
-                  } @else {
-                    Sin evidencia recuperada
-                  }
-
-                </td>
-
-              </tr>
-
-            } @empty {
-              <tr>
-                <td colspan="6">
-                  No hay resultados para este filtro.
-                </td>
-              </tr>
-            }
-
-          </tbody>
-
-        </table>
+        </button>
 
       </div>
 
     </section>
+
+  }
+
+  <!-- PASO 2: CARGA DOCUMENTAL -->
+
+  @if (currentStep() === 2) {
+
+    <section class="panel">
+
+      <span class="step">
+        02 — DOCUMENTOS TÉCNICOS
+      </span>
+
+      <h2>Carga de documentos</h2>
+
+      <p class="step-description">
+        Selecciona el pliego de especificaciones técnicas
+        y la oferta del proveedor.
+      </p>
+
+      <!-- RESUMEN DEL EXPEDIENTE -->
+
+      <div class="expediente-summary">
+
+        <div>
+          <small>Expediente</small>
+          <strong>{{ expediente }}</strong>
+        </div>
+
+        <div>
+          <small>Entidad contratante</small>
+          <strong>{{ entidad }}</strong>
+        </div>
+
+        <div>
+          <small>Familia de equipo</small>
+          <strong>{{ familia }}</strong>
+        </div>
+
+        <div>
+          <small>Proveedor</small>
+          <strong>{{ proveedor }}</strong>
+        </div>
+
+      </div>
+
+      <div class="upload-grid">
+
+        <!-- PLIEGO -->
+
+        <div
+          class="upload-zone"
+          [class.file-ready]="!!pliego()">
+
+          <div class="upload-icon">
+
+            @if (pliego()) {
+              ✓
+            } @else {
+              ↑
+            }
+
+          </div>
+
+          <strong>Pliego de especificaciones</strong>
+
+          <small>
+            Documento de requisitos técnicos
+            de la entidad contratante.
+          </small>
+
+          <input
+            #pliegoInput
+            type="file"
+            accept=".pdf,application/pdf"
+            (change)="selectFile($event, 'pliego')"
+            [disabled]="loading()"
+            hidden
+          />
+
+          <button
+            type="button"
+            class="select-button"
+            [disabled]="loading()"
+            (click)="pliegoInput.click()">
+
+            @if (pliego()) {
+              Cambiar PDF
+            } @else {
+              Seleccionar PDF
+            }
+
+          </button>
+
+          @if (pliego(); as file) {
+
+            <span class="selected-file">
+              {{ file.name }}
+            </span>
+
+            <small>Documento seleccionado</small>
+
+          } @else {
+
+            <small>PDF · Máximo 25 MB</small>
+
+          }
+
+        </div>
+
+        <!-- OFERTA TÉCNICA -->
+
+        <div
+          class="upload-zone"
+          [class.file-ready]="!!oferta()">
+
+          <div class="upload-icon">
+
+            @if (oferta()) {
+              ✓
+            } @else {
+              ↑
+            }
+
+          </div>
+
+          <strong>Oferta técnica del proveedor</strong>
+
+          <small>
+            Documento con las características
+            del producto ofertado.
+          </small>
+
+          <input
+            #ofertaInput
+            type="file"
+            accept=".pdf,application/pdf"
+            (change)="selectFile($event, 'oferta')"
+            [disabled]="loading()"
+            hidden
+          />
+
+          <button
+            type="button"
+            class="select-button"
+            [disabled]="loading()"
+            (click)="ofertaInput.click()">
+
+            @if (oferta()) {
+              Cambiar PDF
+            } @else {
+              Seleccionar PDF
+            }
+
+          </button>
+
+          @if (oferta(); as file) {
+
+            <span class="selected-file">
+              {{ file.name }}
+            </span>
+
+            <small>Documento seleccionado</small>
+
+          } @else {
+
+            <small>PDF · Máximo 25 MB</small>
+
+          }
+
+        </div>
+
+      </div>
+
+      <!-- MENSAJES DE ERROR -->
+
+      @if (error()) {
+
+        <p class="error" role="alert">
+          {{ error() }}
+        </p>
+
+      }
+
+      <!-- INDICADOR DE PROCESAMIENTO -->
+
+      @if (loading()) {
+
+        <div class="loading-panel" role="status">
+
+          <div class="spinner"></div>
+
+          <h3>Procesando documentación</h3>
+
+          <p>
+            TenderVision AI está analizando los documentos.
+          </p>
+
+          <small>
+            Extrayendo requisitos, recuperando evidencias
+            y evaluando el cumplimiento técnico.
+          </small>
+
+        </div>
+
+      }
+
+      <!-- BOTONES DE NAVEGACIÓN -->
+
+      <div class="wizard-actions">
+
+        <button
+          type="button"
+          class="secondary-button"
+          [disabled]="loading()"
+          (click)="previousStep()">
+
+          ← Anterior
+
+        </button>
+
+        <button
+          type="button"
+          class="analyze-button"
+          [disabled]="loading() || !pliego() || !oferta()"
+          (click)="analyze()">
+
+          @if (loading()) {
+
+            Procesando documentos...
+
+          } @else {
+
+            Iniciar evaluación técnica →
+
+          }
+
+        </button>
+
+      </div>
+
+    </section>
+
+  }
+
+  <!-- PASO 3: RESULTADOS -->
+
+  @if (currentStep() === 3) {
+
+    @if (result(); as response) {
+
+      <section class="panel results-panel">
+
+        <span class="step">
+          03 — RESULTADOS
+        </span>
+
+        <h2>Evaluación de cumplimiento</h2>
+
+        <p>
+          {{ response.expediente }} |
+          {{ response.proveedor }}
+        </p>
+
+        <div class="analysis-completed">
+
+          <span>✓</span>
+
+          <div>
+
+            <strong>Análisis completado</strong>
+
+            <small>
+              El motor de inteligencia artificial ha
+              finalizado el procesamiento documental.
+            </small>
+
+          </div>
+
+        </div>
+
+        <!-- TARJETAS ESTADÍSTICAS -->
+
+        <div class="stats-grid">
+
+          <div class="stat">
+
+            <small>Total de evaluaciones</small>
+
+            <strong>
+              {{ response.total_results }}
+            </strong>
+
+          </div>
+
+          <div class="stat compliant">
+
+            <small>Cumple</small>
+
+            <strong>
+              {{ response.summary['COMPLIANT'] ?? 0 }}
+            </strong>
+
+          </div>
+
+          <div class="stat non-compliant">
+
+            <small>No cumple</small>
+
+            <strong>
+              {{ response.summary['NON_COMPLIANT'] ?? 0 }}
+            </strong>
+
+          </div>
+
+          <div class="stat not-found">
+
+            <small>No encontrado</small>
+
+            <strong>
+              {{ response.summary['NOT_FOUND'] ?? 0 }}
+            </strong>
+
+          </div>
+
+          <div class="stat not-found">
+
+            <small>Ambiguos</small>
+
+            <strong>
+              {{ response.summary['AMBIGUOUS'] ?? 0 }}
+            </strong>
+
+          </div>
+
+          <div class="stat not-found">
+
+            <small>Revisión humana</small>
+
+            <strong>
+              {{ response.summary['HUMAN_REVIEW'] ?? 0 }}
+            </strong>
+
+          </div>
+
+        </div>
+
+        <p class="disclaimer">
+          Resultados automáticos sujetos a revisión humana.
+          La ausencia de evidencia no implica necesariamente
+          un incumplimiento técnico.
+        </p>
+
+        <!-- FILTROS -->
+
+        <div class="filters">
+
+          <label>
+
+            Filtrar por estado
+
+            <select
+              [ngModel]="filter()"
+              (ngModelChange)="filter.set($event)">
+
+              <option value="ALL">
+                Todos
+              </option>
+
+              <option value="COMPLIANT">
+                Cumple
+              </option>
+
+              <option value="NON_COMPLIANT">
+                No cumple
+              </option>
+
+              <option value="NOT_FOUND">
+                No encontrado
+              </option>
+
+              <option value="AMBIGUOUS">
+                Ambiguo
+              </option>
+
+              <option value="HUMAN_REVIEW">
+                Revisión humana
+              </option>
+
+            </select>
+
+          </label>
+
+          <span>
+            {{ filteredResults().length }} resultados
+          </span>
+
+        </div>
+
+        <!-- MATRIZ DE CUMPLIMIENTO -->
+
+        <div class="table-container">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>ID</th>
+
+                <th>Requisito técnico</th>
+
+                <th>Tipo</th>
+
+                <th>Estado</th>
+
+                <th>Confianza</th>
+
+                <th>Evidencia</th>
+
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+              @for (
+                row of filteredResults();
+                track row.offer_id + '-' + row.req_id
+              ) {
+
+                <tr>
+
+                  <td>
+                    {{ row.req_id }}
+                  </td>
+
+                  <td>
+
+                    <strong>
+                      {{ row.requisito }}
+                    </strong>
+
+                    <small>
+                      {{ row.item }}
+                    </small>
+
+                  </td>
+
+                  <td>
+                    {{ row.type }}
+                  </td>
+
+                  <td>
+
+                    <span
+                      class="status"
+                      [class]="row.final">
+
+                      {{ statusLabel(row.final) }}
+
+                    </span>
+
+                  </td>
+
+                  <td>
+
+                    {{ row.confidence * 100 }}%
+
+                  </td>
+
+                  <td>
+
+                    @if (row.evidence_text) {
+
+                      <details>
+
+                        <summary>
+                          Ver evidencia
+                        </summary>
+
+                        <p>
+                          {{ row.evidence_text }}
+                        </p>
+
+                        <small>
+
+                          Documento: {{ row.evidence_doc }}
+
+                          | Página: {{ row.evidence_page }}
+
+                        </small>
+
+                        <p>
+                          {{ row.normalization }}
+                        </p>
+
+                        <small>
+                          Regla: {{ row.rule }}
+                        </small>
+
+                      </details>
+
+                    } @else {
+
+                      Sin evidencia recuperada
+
+                    }
+
+                  </td>
+
+                </tr>
+
+              } @empty {
+
+                <tr>
+
+                  <td colspan="6">
+
+                    No hay resultados para este filtro.
+
+                  </td>
+
+                </tr>
+
+              }
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+        <!-- NAVEGACIÓN -->
+
+        <div class="wizard-actions">
+
+          <button
+            type="button"
+            class="secondary-button"
+            (click)="previousStep()">
+
+            ← Volver a documentos
+
+          </button>
+
+        </div>
+
+      </section>
+
+    }
 
   }
 

@@ -1,12 +1,11 @@
-.evaluation-page {
-  max-width: 1300px;
-  margin: auto;
-  padding: 40px 24px;
-}
+/* =========================================
+   1. ESTRUCTURA GENERAL
+========================================= */
 
-.brand {
-  color: var(--blue);
-  font-weight: 700;
+.evaluation-page {
+  max-width: 1500px;
+  margin: auto;
+  padding: 8px 0;
 }
 
 .page-header {
@@ -15,10 +14,12 @@
   h1 {
     color: var(--navy);
     margin-bottom: 8px;
+    font-size: 28px;
   }
 
   p {
     color: var(--muted);
+    font-size: 14px;
   }
 }
 
@@ -27,7 +28,14 @@
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 28px;
+  min-width: 0;
   box-shadow: 0 8px 30px rgba(23, 58, 92, 0.07);
+
+  h2 {
+    color: var(--navy);
+    font-size: 22px;
+    margin: 16px 0 8px;
+  }
 }
 
 .step {
@@ -36,6 +44,108 @@
   font-weight: 700;
   letter-spacing: 1px;
 }
+
+.step-description {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+
+/* =========================================
+   2. INDICADOR DE ETAPAS
+========================================= */
+
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.step-item {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  text-align: center;
+  color: var(--muted);
+
+  span {
+    font-size: 13px;
+    font-weight: 500;
+  }
+}
+
+.step-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+
+  background: var(--bg);
+  border: 1px solid var(--border);
+
+  display: grid;
+  place-items: center;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.step-item.active {
+  color: var(--blue);
+
+  span {
+    font-weight: 600;
+  }
+
+  .step-circle {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+    box-shadow: 0 0 0 5px var(--pale);
+  }
+}
+
+.step-item.completed {
+  color: var(--green);
+
+  .step-circle {
+    background: var(--green);
+    border-color: var(--green);
+    color: white;
+  }
+}
+
+.step-line {
+  flex: 1;
+  height: 2px;
+  background: var(--border);
+  margin-top: 20px;
+  transition: background 0.2s;
+}
+
+.step-line.completed {
+  background: var(--green);
+}
+
+
+/* =========================================
+   3. FORMULARIO DEL EXPEDIENTE
+========================================= */
 
 .form-grid,
 .upload-grid {
@@ -49,22 +159,42 @@ label {
   display: flex;
   flex-direction: column;
   gap: 8px;
+
+  color: var(--text);
   font-size: 14px;
   font-weight: 600;
+  min-width: 0;
 }
 
 input,
 select {
+  box-sizing: border-box;
+  min-width: 0;
   padding: 12px;
+
   border: 1px solid var(--border);
   border-radius: 8px;
+
   background: white;
   color: var(--text);
+  font: inherit;
+
+  transition: border-color 0.2s;
 
   &:focus {
     outline: 2px solid var(--blue);
     outline-offset: 1px;
   }
+
+  &:disabled {
+    background: var(--bg);
+    cursor: not-allowed;
+  }
+}
+
+input::placeholder {
+  color: var(--muted);
+  font-weight: 400;
 }
 
 hr {
@@ -72,6 +202,48 @@ hr {
   border-top: 1px solid var(--border);
   margin: 28px 0;
 }
+
+
+/* =========================================
+   4. RESUMEN DEL EXPEDIENTE
+========================================= */
+
+.expediente-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+
+  padding: 22px;
+  margin: 24px 0;
+
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+  }
+
+  small {
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  strong {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+}
+
+
+/* =========================================
+   5. CARGA DE DOCUMENTOS
+========================================= */
 
 .upload-zone {
   padding: 30px 20px;
@@ -87,20 +259,80 @@ hr {
   text-align: center;
   min-width: 0;
 
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+
+  strong {
+    color: var(--navy);
+    font-size: 15px;
+  }
+
   small {
     color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  &:hover {
+    border-color: var(--blue);
   }
 }
 
 .upload-icon {
   background: var(--pale);
   color: var(--blue);
+
   width: 48px;
   height: 48px;
   border-radius: 10px;
+
   display: grid;
   place-items: center;
+
   font-size: 28px;
+  font-weight: 600;
+}
+
+/* Documento seleccionado correctamente */
+
+.upload-zone.file-ready {
+  background: #f3fbf7;
+  border-color: var(--green);
+
+  .upload-icon {
+    background: #e5f7ef;
+    color: var(--green);
+  }
+}
+
+.selected-file {
+  display: block;
+  max-width: 100%;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   6. BOTONES Y NAVEGACIÓN
+========================================= */
+
+.select-button,
+.analyze-button,
+.secondary-button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+
+  transition:
+    background 0.2s,
+    opacity 0.2s;
 }
 
 .select-button,
@@ -108,16 +340,32 @@ hr {
   border: none;
   color: white;
   background: var(--blue);
-  border-radius: 8px;
-  padding: 12px 20px;
-  font-weight: 600;
+
+  &:hover:not(:disabled) {
+    background: #117ab9;
+  }
 }
 
 .analyze-button {
   width: 100%;
   background: var(--navy);
   margin-top: 12px;
-  padding: 16px;
+  padding: 14px 24px;
+
+  &:hover:not(:disabled) {
+    background: #0c2b4b;
+  }
+}
+
+.secondary-button {
+  background: white;
+  color: var(--navy);
+  border: 1px solid var(--border);
+
+  &:hover:not(:disabled) {
+    background: var(--pale);
+    border-color: var(--blue);
+  }
 }
 
 button:disabled {
@@ -125,21 +373,162 @@ button:disabled {
   cursor: not-allowed;
 }
 
-.selected-file {
-  color: var(--green);
-  font-size: 13px;
-  overflow-wrap: anywhere;
+button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
 }
+
+.wizard-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+
+  .analyze-button {
+    width: auto;
+    margin-top: 0;
+  }
+}
+
+
+/* =========================================
+   7. MENSAJES DE ERROR
+========================================= */
 
 .error {
+  padding: 14px 16px;
+  margin: 16px 0;
+
+  background: #fff1f1;
   color: var(--red);
+  border: 1px solid #f4c9c9;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 500;
 }
 
+
+/* =========================================
+   8. PROCESAMIENTO DE LA IA
+========================================= */
+
+.loading-panel {
+  padding: 30px 20px;
+  margin-top: 24px;
+
+  text-align: center;
+  color: var(--muted);
+  background: var(--bg);
+
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 18px 0 8px;
+  }
+
+  p {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  small {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+
+  border: 4px solid var(--border);
+  border-top-color: var(--blue);
+  border-radius: 50%;
+
+  margin: auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================
+   9. CONFIRMACIÓN DEL ANÁLISIS
+========================================= */
+
+.analysis-completed {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  background: #f0faf5;
+  border: 1px solid #c4e8d7;
+  border-radius: 10px;
+
+  padding: 18px;
+  margin: 24px 0;
+
+  > span {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  strong {
+    color: #16825d;
+    font-size: 15px;
+  }
+
+  small {
+    color: #527566;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
+
+
+/* =========================================
+   10. RESULTADOS Y ESTADÍSTICAS
+========================================= */
+
 .results-panel {
-  margin-top: 28px;
+  margin-top: 0;
 
   h2 {
     color: var(--navy);
+  }
+
+  > p {
+    color: var(--muted);
   }
 }
 
@@ -151,77 +540,161 @@ button:disabled {
 }
 
 .stat {
+  min-width: 0;
   padding: 20px;
+
   border: 1px solid var(--border);
   border-radius: 10px;
+  background: var(--white);
 
   small {
     display: block;
     color: var(--muted);
+    font-size: 13px;
     margin-bottom: 12px;
   }
 
   strong {
     font-size: 32px;
     color: var(--navy);
+    font-weight: 700;
   }
 }
 
-.compliant strong {
-  color: var(--green);
+.compliant {
+  border-left: 3px solid var(--green);
+
+  strong {
+    color: var(--green);
+  }
 }
 
-.non-compliant strong {
-  color: var(--red);
+.non-compliant {
+  border-left: 3px solid var(--red);
+
+  strong {
+    color: var(--red);
+  }
 }
 
-.not-found strong {
-  color: var(--amber);
+.not-found {
+  border-left: 3px solid var(--amber);
+
+  strong {
+    color: var(--amber);
+  }
 }
+
+.disclaimer {
+  padding: 14px 16px;
+  border-left: 3px solid var(--amber);
+  background: #fffaf0;
+
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+
+  margin: 20px 0;
+}
+
+
+/* =========================================
+   11. FILTROS
+========================================= */
 
 .filters {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
+
   gap: 16px;
-  margin-bottom: 20px;
+  margin: 24px 0 20px;
+
+  label {
+    min-width: 180px;
+  }
+
+  span {
+    color: var(--muted);
+    font-size: 13px;
+  }
 }
 
+
+/* =========================================
+   12. MATRIZ DE CUMPLIMIENTO
+========================================= */
+
 .table-container {
+  width: 100%;
   overflow-x: auto;
+
+  border: 1px solid var(--border);
+  border-radius: 10px;
 }
 
 table {
   width: 100%;
+  min-width: 800px;
   border-collapse: collapse;
-  font-size: 14px;
+
+  font-size: 13px;
 }
 
 th {
   background: var(--bg);
   color: var(--navy);
+
   text-align: left;
+  font-weight: 600;
   padding: 14px;
+  white-space: nowrap;
 }
 
 td {
   padding: 14px;
   border-bottom: 1px solid var(--border);
+
   vertical-align: top;
+  line-height: 1.6;
 
   small {
     display: block;
     color: var(--muted);
     margin-top: 6px;
   }
+
+  strong {
+    color: var(--text);
+    font-weight: 500;
+  }
 }
+
+tbody tr {
+  transition: background 0.15s;
+
+  &:hover {
+    background: var(--bg);
+  }
+
+  &:last-child td {
+    border-bottom: none;
+  }
+}
+
+
+/* =========================================
+   13. ESTADOS DE CUMPLIMIENTO
+========================================= */
 
 .status {
   display: inline-block;
   padding: 6px 10px;
+
   border-radius: 6px;
   font-size: 12px;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .COMPLIANT {
@@ -234,62 +707,140 @@ td {
   color: #c03939;
 }
 
-.NOT_FOUND,
-.AMBIGUOUS,
-.HUMAN_REVIEW {
+.NOT_FOUND {
   background: #fff5dd;
   color: #966500;
 }
 
-summary {
-  color: var(--blue);
-  cursor: pointer;
+.AMBIGUOUS {
+  background: #f1edff;
+  color: #6941c6;
 }
+
+.HUMAN_REVIEW {
+  background: #eaf4ff;
+  color: #175fa8;
+}
+
+
+/* =========================================
+   14. EVIDENCIAS TÉCNICAS
+========================================= */
 
 details {
   min-width: 140px;
+  max-width: 360px;
+}
+
+summary {
+  color: var(--blue);
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+details[open] {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
 }
 
 details p {
+  margin: 10px 0;
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.6;
   overflow-wrap: anywhere;
 }
 
-.disclaimer {
-  color: var(--muted);
-  font-size: 13px;
-}
 
-.loading-panel {
-  padding: 24px;
-  text-align: center;
-  color: var(--muted);
-}
+/* =========================================
+   15. DISEÑO RESPONSIVE
+========================================= */
 
-.spinner {
-  width: 32px;
-  height: 32px;
-  border: 4px solid var(--border);
-  border-top-color: var(--blue);
-  border-radius: 50%;
-  margin: auto;
-  animation: spin 1s linear infinite;
-}
-
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 700px) {
+
+  .evaluation-page {
+    padding: 0;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .page-header h1 {
+    font-size: 23px;
+  }
+
   .form-grid,
   .upload-grid,
-  .stats-grid {
+  .stats-grid,
+  .expediente-summary {
     grid-template-columns: 1fr;
+  }
+
+  .stepper {
+    padding: 18px 10px;
+  }
+
+  .step-circle {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+
+  .step-line {
+    margin-top: 16px;
+    flex: 0.4;
+  }
+
+  .step-item {
+    gap: 8px;
+
+    span {
+      font-size: 11px;
+    }
   }
 
   .filters {
     align-items: stretch;
     flex-direction: column;
+  }
+
+  .wizard-actions {
+    flex-direction: column;
+
+    button {
+      width: 100%;
+    }
+  }
+
+  .analysis-completed {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .step-circle,
+  .step-line,
+  .upload-zone,
+  button,
+  tbody tr {
+    transition: none;
+  }
+
+  .spinner {
+    animation: none;
   }
 }

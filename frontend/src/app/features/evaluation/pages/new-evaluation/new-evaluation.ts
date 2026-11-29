@@ -14,19 +14,46 @@ export class NewEvaluation {
 
   private readonly analysisService = inject(AnalysisService);
 
+  // Datos del expediente
+
   protected expediente = '';
   protected entidad = '';
   protected familia = '';
   protected proveedor = '';
 
+  // Navegación por etapas
+
+  protected readonly currentStep = signal(1);
+
+  protected readonly steps = [
+    {
+      number: 1,
+      label: 'Datos del expediente'
+    },
+    {
+      number: 2,
+      label: 'Carga documental'
+    },
+    {
+      number: 3,
+      label: 'Resultados'
+    }
+  ];
+
+  // Documentos seleccionados
+
   protected readonly pliego = signal<File | null>(null);
   protected readonly oferta = signal<File | null>(null);
+
+  // Estado de la aplicación
 
   protected readonly loading = signal(false);
   protected readonly error = signal('');
 
   protected readonly result =
     signal<AnalysisResponse | null>(null);
+
+  // Filtros de resultados
 
   protected readonly filter = signal('ALL');
 
@@ -42,6 +69,48 @@ export class NewEvaluation {
       row => row.final === this.filter()
     );
   });
+
+  // Avanzar a la siguiente etapa
+
+  protected nextStep(): void {
+
+    if (this.loading()) {
+      return;
+    }
+
+    if (this.currentStep() === 1) {
+
+      if (
+        !this.expediente.trim() ||
+        !this.entidad.trim() ||
+        !this.familia.trim() ||
+        !this.proveedor.trim()
+      ) {
+        this.error.set('Completa todos los campos');
+        return;
+      }
+
+      this.error.set('');
+      this.currentStep.set(2);
+    }
+  }
+
+  // Regresar a la etapa anterior
+
+  protected previousStep(): void {
+
+    if (this.loading()) {
+      return;
+    }
+
+    if (this.currentStep() > 1) {
+
+      this.error.set('');
+      this.currentStep.update(step => step - 1);
+    }
+  }
+
+  // Seleccionar y validar documentos PDF
 
   protected selectFile(
     event: Event,
@@ -84,6 +153,8 @@ export class NewEvaluation {
     target.set(file);
   }
 
+  // Ejecutar el motor de inteligencia artificial
+
   protected analyze(): void {
 
     if (this.loading()) {
@@ -100,6 +171,7 @@ export class NewEvaluation {
       !this.proveedor.trim()
     ) {
       this.error.set('Completa todos los campos');
+      this.currentStep.set(1);
       return;
     }
 
@@ -123,20 +195,29 @@ export class NewEvaluation {
     ).subscribe({
 
       next: response => {
+
         this.result.set(response);
         this.loading.set(false);
+
+        // Avanzar automáticamente a los resultados
+
+        this.currentStep.set(3);
       },
 
       error: err => {
+
         this.error.set(
           err.error?.message ||
           'No se pudo ejecutar el análisis'
         );
+
         this.loading.set(false);
       }
 
     });
   }
+
+  // Traducir los estados del motor de IA
 
   protected statusLabel(status: string): string {
 

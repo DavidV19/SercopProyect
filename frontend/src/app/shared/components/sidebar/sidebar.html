@@ -1,1 +1,86 @@
-<p>sidebar works!</p>
+<aside class="sidebar">
+
+  <div class="sidebar-brand">
+
+    <div class="brand-icon">
+      <lucide-icon
+        [img]="ScanText"
+        [size]="25">
+      </lucide-icon>
+    </div>
+
+    <div class="brand-info">
+      <strong>TenderVision AI</strong>
+      <small>Evaluación biomédica</small>
+    </div>
+
+  </div>
+
+  <nav class="navigation">
+
+    <span class="section-title">GENERAL</span>
+
+    @for (item of generalItems; track item.route) {
+
+      <a
+        class="nav-item"
+        [class.disabled]="!item.enabled"
+        [attr.aria-disabled]="!item.enabled"
+        [routerLink]="item.enabled ? item.route : null"
+        routerLinkActive="active">
+
+        <lucide-icon
+          [img]="item.icon"
+          [size]="19">
+        </lucide-icon>
+
+        <span>{{ item.label }}</span>
+
+      </a>
+
+    }
+
+    <span class="section-title">
+      ANÁLISIS TÉCNICO
+    </span>
+
+    @for (item of analysisItems; track item.route) {
+
+      <a
+        class="nav-item"
+        [class.disabled]="!item.enabled"
+        [attr.aria-disabled]="!item.enabled"
+        [routerLink]="item.enabled ? item.route : null"
+        routerLinkActive="active">
+
+        <lucide-icon
+          [img]="item.icon"
+          [size]="19">
+        </lucide-icon>
+
+        <span>{{ item.label }}</span>
+
+      </a>
+
+    }
+
+  </nav>
+
+  <footer class="sidebar-footer">
+
+    <div class="nav-item disabled">
+
+      <lucide-icon
+        [img]="Settings"
+        [size]="19">
+      </lucide-icon>
+
+      <span>Configuración</span>
+
+    </div>
+
+    <small>Versión 0.1.0</small>
+
+  </footer>
+
+</aside>

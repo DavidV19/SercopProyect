@@ -1,0 +1,24 @@
+{
+  "expedientes": [
+    {
+      "expediente": "EXP-460b2e84-ca78-4c59-89ec-4d18a049533f",
+      "entidad": "test",
+      "objeto": "sie",
+      "familia": "test",
+      "documentos": [
+        {
+          "doc_id": "DOC001",
+          "file": "pliego.pdf",
+          "role": "PLIEGO"
+        },
+        {
+          "doc_id": "DOC002",
+          "file": "oferta.pdf",
+          "role": "PROFORMA",
+          "offer_id": "OFFER001",
+          "supplier": "test"
+        }
+      ]
+    }
+  ]
+}
